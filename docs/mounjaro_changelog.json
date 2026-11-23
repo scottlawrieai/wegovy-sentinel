@@ -145,16 +145,6 @@
   ]
  },
  {
-  "date": "2026-10-24",
-  "changes": [
-   {
-    "type": "content",
-    "text": "Body copy −96 words (6,152 → 6,056)",
-    "source": "auto"
-   }
-  ]
- },
- {
   "date": "2026-10-25",
   "changes": [
    {
@@ -370,6 +360,16 @@
    {
     "type": "content",
     "text": "Body copy −103 words (6,108 → 6,005)",
+    "source": "auto"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-23",
+  "changes": [
+   {
+    "type": "content",
+    "text": "Body copy −29 words (6,005 → 5,976)",
     "source": "auto"
    }
   ]
