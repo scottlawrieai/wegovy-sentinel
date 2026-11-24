@@ -6,14 +6,14 @@
  "drop:skinny jab": "2026-09-20",
  "page_one:skinny jab": "2026-09-20",
  "cann": "2026-10-30",
- "overtaken:Superdrug:weight loss pills": "2026-10-22",
- "overtaken:Boots:weight loss pills": "2026-10-22",
+ "overtaken:Superdrug:weight loss pills": "2026-11-24",
+ "overtaken:Boots:weight loss pills": "2026-11-24",
  "drop:weight loss treatment": "2026-09-27",
  "overtaken:MedExpress:weight loss treatment": "2026-10-13",
  "overtaken:Chemist4U:weight loss injections uk": "2026-09-30",
  "overtaken:MedExpress:weight loss injections uk": "2026-10-30",
  "overtaken:Superdrug:weight loss jabs": "2026-11-23",
- "overtaken:Chemist4U:weight loss pills": "2026-10-22",
+ "overtaken:Chemist4U:weight loss pills": "2026-11-24",
  "overtaken:Chemist4U:weight loss jabs": "2026-10-16",
  "overtaken:Boots:weight loss jabs": "2026-11-23",
  "overtaken:Superdrug:weight loss medication": "2026-10-12",
@@ -28,5 +28,6 @@
  "overtaken:Chemist4U:weight loss tablets": "2026-10-30",
  "overtaken:Boots:weight loss tablets": "2026-10-30",
  "overtaken:MedExpress:weight loss medication": "2026-11-10",
- "overtaken:Chemist4U:weight loss treatment": "2026-11-11"
+ "overtaken:Chemist4U:weight loss treatment": "2026-11-11",
+ "overtaken:MedExpress:weight loss pills": "2026-11-24"
 }

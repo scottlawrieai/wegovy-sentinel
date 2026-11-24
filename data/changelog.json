@@ -178,5 +178,15 @@
     "source": "auto"
    }
   ]
+ },
+ {
+  "date": "2026-11-24",
+  "changes": [
+   {
+    "type": "content",
+    "text": "Body copy +33 words (7,254 → 7,287)",
+    "source": "auto"
+   }
+  ]
  }
 ]
