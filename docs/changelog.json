@@ -1,15 +1,5 @@
 [
  {
-  "date": "2026-10-27",
-  "changes": [
-   {
-    "type": "content",
-    "text": "Body copy −50 words (7,242 → 7,192)",
-    "source": "auto"
-   }
-  ]
- },
- {
   "date": "2026-10-30",
   "changes": [
    {
@@ -185,6 +175,16 @@
    {
     "type": "content",
     "text": "Body copy +33 words (7,254 → 7,287)",
+    "source": "auto"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-26",
+  "changes": [
+   {
+    "type": "content",
+    "text": "Body copy +127 words (7,264 → 7,391)",
     "source": "auto"
    }
   ]

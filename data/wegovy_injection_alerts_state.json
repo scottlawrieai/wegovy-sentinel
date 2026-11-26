@@ -34,7 +34,10 @@
  "overtaken:Chemist4U:wegovy": "2026-11-25",
  "overtaken:FamilyChemist:wegovy": "2026-11-25",
  "overtaken:MedExpress:wegovy": "2026-11-25",
- "page_one:wegovy price": "2026-10-24",
+ "page_one:wegovy price": "2026-11-26",
  "overtaken:Superdrug:wegovy price": "2026-11-10",
- "overtaken:Boots:wegovy price": "2026-11-10"
+ "overtaken:Boots:wegovy price": "2026-11-10",
+ "drop:wegovy price": "2026-11-26",
+ "overtaken:Chemist4U:wegovy price": "2026-11-26",
+ "overtaken:FamilyChemist:wegovy price": "2026-11-26"
 }

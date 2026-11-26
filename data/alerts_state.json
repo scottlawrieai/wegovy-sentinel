@@ -3,7 +3,7 @@
  "drop:wegovy price uk": "2026-11-15",
  "page_one:wegovy price uk": "2026-11-15",
  "overtaken:Chemist4U:wegovy pill": "2026-10-01",
- "overtaken:Chemist4U:wegovy price": "2026-09-03",
+ "overtaken:Chemist4U:wegovy price": "2026-11-26",
  "overtaken:Chemist4U:wegovy price uk": "2026-10-31",
  "overtaken:Chemist4U:cheapest wegovy uk": "2026-10-21",
  "overtaken:Boots:wegovy pill": "2026-11-20",
@@ -41,9 +41,11 @@
  "overtaken:MedExpress:wegovy pill uk": "2026-10-16",
  "overtaken:MedExpress:wegovy tablets": "2026-11-05",
  "overtaken:FamilyChemist:wegovy pill uk": "2026-10-21",
- "page_one:wegovy price": "2026-10-24",
+ "page_one:wegovy price": "2026-11-26",
  "overtaken:Superdrug:wegovy price": "2026-11-10",
  "overtaken:MedExpress:wegovy price": "2026-11-10",
  "overtaken:MedExpress:wegovy pill": "2026-11-20",
- "overtaken:MedExpress:wegovy pills": "2026-11-21"
+ "overtaken:MedExpress:wegovy pills": "2026-11-21",
+ "drop:wegovy price": "2026-11-26",
+ "overtaken:FamilyChemist:wegovy price": "2026-11-26"
 }
