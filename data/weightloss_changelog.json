@@ -1,15 +1,5 @@
 [
  {
-  "date": "2026-10-27",
-  "changes": [
-   {
-    "type": "content",
-    "text": "Body copy −57 words (2,561 → 2,504)",
-    "source": "auto"
-   }
-  ]
- },
- {
   "date": "2026-10-30",
   "changes": [
    {
@@ -180,6 +170,21 @@
    {
     "type": "content",
     "text": "Body copy +114 words (2,557 → 2,671)",
+    "source": "auto"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-27",
+  "changes": [
+   {
+    "type": "content",
+    "text": "Body copy −29 words (2,671 → 2,642)",
+    "source": "auto"
+   },
+   {
+    "type": "content",
+    "text": "Topic coverage gained: NICE guidance",
     "source": "auto"
    }
   ]
