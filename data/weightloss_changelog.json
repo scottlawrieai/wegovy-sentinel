@@ -188,5 +188,15 @@
     "source": "auto"
    }
   ]
+ },
+ {
+  "date": "2026-11-28",
+  "changes": [
+   {
+    "type": "content",
+    "text": "Topic coverage lost: NICE guidance",
+    "source": "auto"
+   }
+  ]
  }
 ]
