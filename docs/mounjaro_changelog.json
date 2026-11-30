@@ -145,16 +145,6 @@
   ]
  },
  {
-  "date": "2026-10-31",
-  "changes": [
-   {
-    "type": "content",
-    "text": "Body copy −53 words (6,032 → 5,979)",
-    "source": "auto"
-   }
-  ]
- },
- {
   "date": "2026-11-02",
   "changes": [
    {
@@ -390,6 +380,21 @@
    {
     "type": "content",
     "text": "Body copy −28 words (6,072 → 6,044)",
+    "source": "auto"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-30",
+  "changes": [
+   {
+    "type": "seo",
+    "text": "Title tag changed: “Buy Mounjaro UK | Weight Loss Injections From £129Toggle Menu” → “Buy Mounjaro Weight Loss Injections | 12 Month Plan From £114Toggle M…”",
+    "source": "auto"
+   },
+   {
+    "type": "seo",
+    "text": "Meta description changed: “Buy Mounjaro weight loss injections online in the UK from £129, after…” → “Mounjaro from £114 for your first order on a 12 Month Plan. Compare d…”",
     "source": "auto"
    }
   ]
