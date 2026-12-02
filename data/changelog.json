@@ -208,5 +208,105 @@
     "source": "auto"
    }
   ]
+ },
+ {
+  "date": "2026-12-02",
+  "changes": [
+   {
+    "type": "seo",
+    "text": "Title tag changed: “Wegovy Pill UK: Oral Semaglutide Presale | Simple Online PharmacyTogg…” → “Wegovy Pill UK: Buy Wegovy Tablets from £59 | Simple Online”",
+    "source": "auto"
+   },
+   {
+    "type": "seo",
+    "text": "Meta description changed: “Wegovy Pill presale from £59 for your first order on a 12 Month Plan.…” → “Wegovy pill UK: once-daily semaglutide tablets, prescribed online aft…”",
+    "source": "auto"
+   },
+   {
+    "type": "technical",
+    "text": "Robots directive index,follow → index, follow",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section added: “Wegovy pill vs Wegovy injection: quick comparison”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section added: “Reviews”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section added: “Info Leaflet”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section added: “References”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section added: “Who wrote and checked this page”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section added: “More weight loss advice”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section removed: “53,000+ verified customer reviews”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section removed: “Wegovy pill reviews”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section removed: “What our clinical pharmacist says”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section removed: “Our expert team”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section removed: “Guides and related articles”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section removed: “Weight Loss Treatments”",
+    "source": "auto"
+   },
+   {
+    "type": "content",
+    "text": "3 FAQs added: “How do our Wegovy pill prices compare to other UK prov…” +2 more",
+    "source": "auto"
+   },
+   {
+    "type": "content",
+    "text": "3 FAQs removed: “Which Wegovy pill dose would I start on?” +2 more",
+    "source": "auto"
+   },
+   {
+    "type": "content",
+    "text": "Body copy −501 words (7,440 → 6,939)",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "H3 sub-headings 60 → 51",
+    "source": "auto"
+   }
+  ]
  }
 ]

@@ -1,10 +1,10 @@
 {
- "overtaken:FamilyChemist:buy mounjaro": "2026-09-08",
+ "overtaken:FamilyChemist:buy mounjaro": "2026-12-02",
  "overtaken:Chemist4U:tirzepatide uk": "2026-11-04",
  "overtaken:Chemist4U:buy mounjaro uk": "2026-11-28",
  "overtaken:FamilyChemist:buy mounjaro uk": "2026-11-28",
  "overtaken:Superdrug:mounjaro": "2026-11-30",
- "overtaken:Superdrug:buy mounjaro": "2026-09-15",
+ "overtaken:Superdrug:buy mounjaro": "2026-12-02",
  "overtaken:Chemist4U:mounjaro": "2026-11-30",
  "overtaken:MedExpress:mounjaro": "2026-11-30",
  "overtaken:Boots:mounjaro": "2026-11-30",
@@ -44,5 +44,6 @@
  "overtaken:Superdrug:mounjaro price": "2026-11-10",
  "page_one:mounjaro pen": "2026-11-24",
  "drop:mounjaro price": "2026-11-26",
- "overtaken:FamilyChemist:mounjaro price": "2026-11-26"
+ "overtaken:FamilyChemist:mounjaro price": "2026-11-26",
+ "overtaken:Chemist4U:buy mounjaro": "2026-12-02"
 }

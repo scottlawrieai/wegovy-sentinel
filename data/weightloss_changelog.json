@@ -1,15 +1,5 @@
 [
  {
-  "date": "2026-10-31",
-  "changes": [
-   {
-    "type": "content",
-    "text": "Body copy −53 words (2,608 → 2,555)",
-    "source": "auto"
-   }
-  ]
- },
- {
   "date": "2026-11-04",
   "changes": [
    {
@@ -205,6 +195,181 @@
    {
     "type": "content",
     "text": "Body copy +55 words (2,550 → 2,605)",
+    "source": "auto"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-02",
+  "changes": [
+   {
+    "type": "seo",
+    "text": "Title tag changed: “Weight Loss Treatments - Simple Online PharmacyToggle Menu” → “Weight Loss Injections UK from £59 - Simple Online Pharmacy”",
+    "source": "auto"
+   },
+   {
+    "type": "seo",
+    "text": "Meta description changed: “Explore clinically-proven weight loss treatments in the UK, including…” → “Weight loss injections UK from £59: Wegovy, Mounjaro and weight loss …”",
+    "source": "auto"
+   },
+   {
+    "type": "seo",
+    "text": "H1 changed: “Weight Loss Injections and Pills” → “”",
+    "source": "auto"
+   },
+   {
+    "type": "technical",
+    "text": "Robots directive index,follow → index, follow",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section added: “Weight Loss Injections treatment options”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section added: “Weight loss pills treatment options”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section added: “What are Weight Loss Injections?”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section added: “How do they work?”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section added: “Treatment Options”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section added: “Weight Loss Injection Summary”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section added: “Other weight loss medicines”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section added: “Weight loss medicines in development”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section added: “Alternatives”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section added: “FAQ”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section removed: “If weight loss has felt harder than it should, you’re not alone.”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section removed: “Weight loss injections”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section removed: “Mounjaro vs Wegovy at a glance”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section removed: “Side effects, safety and what to expect”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section removed: “How to get started”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section removed: “Why choose Simple Online Pharmacy”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section removed: “Real stories from our patients”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section removed: “53,000+ verified customer reviews”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section removed: “Treatment on your terms”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section removed: “What our expert says”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section removed: “Our expert team”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section removed: “Understanding side effects”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section removed: “It's not willpower. It's biology.”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section removed: “Choosing the right weight loss treatment”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section removed: “Weight loss FAQs”",
+    "source": "auto"
+   },
+   {
+    "type": "content",
+    "text": "30 FAQs added: “What are Weight Loss Injections?” +29 more",
+    "source": "auto"
+   },
+   {
+    "type": "content",
+    "text": "10 FAQs removed: “Injectable vs oral treatments: what's the difference?” +9 more",
+    "source": "auto"
+   },
+   {
+    "type": "content",
+    "text": "Body copy +1,635 words (2,605 → 4,240)",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "H3 sub-headings 26 → 32",
+    "source": "auto"
+   },
+   {
+    "type": "content",
+    "text": "Topic coverage gained: Ozempic, Saxenda, liraglutide, maintenance dose +1 more",
     "source": "auto"
    }
   ]
