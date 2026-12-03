@@ -308,5 +308,90 @@
     "source": "auto"
    }
   ]
+ },
+ {
+  "date": "2026-12-03",
+  "changes": [
+   {
+    "type": "seo",
+    "text": "H1 changed: “Wegovy pill UK” → “Wegovy Pills UK”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section added: “Wegovy Pills Online”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section added: “Wegovy Eligibility”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section added: “Wegovy Pill dosage”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section added: “Wegovy Pill Cost UK”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section added: “Wegovy pill vs Wegovy injection”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section removed: “About Wegovy Pills”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section removed: “How to get started”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section removed: “Eligibility”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section removed: “How to take and dosage”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section removed: “Wegovy tablets pricing key”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section removed: “Storage & travel”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section removed: “Wegovy pill vs Wegovy injection: quick comparison”",
+    "source": "auto"
+   },
+   {
+    "type": "content",
+    "text": "Body copy −153 words (6,939 → 6,786)",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "H3 sub-headings 51 → 43",
+    "source": "auto"
+   },
+   {
+    "type": "content",
+    "text": "Topic coverage gained: vs injection",
+    "source": "auto"
+   }
+  ]
  }
 ]
