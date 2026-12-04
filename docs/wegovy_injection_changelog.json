@@ -113,5 +113,75 @@
     "source": "auto"
    }
   ]
+ },
+ {
+  "date": "2026-12-04",
+  "changes": [
+   {
+    "type": "seo",
+    "text": "Title tag changed: “Wegovy UK: Buy Wegovy Online from £59 | Simple Online” → “Buy Wegovy Weight Loss Injection UK | Simple Online Pharmacy”",
+    "source": "auto"
+   },
+   {
+    "type": "seo",
+    "text": "Meta description changed: “Wegovy UK: buy Wegovy weight loss injections online, prescribed after…” → “Buy Wegovy (semaglutide) weight loss injections online in the UK from…”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section added: “Wegovy Price UK”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section added: “Wegovy Contraindications & Drug Interactions”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section added: “Compare Weight Loss Treatments”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section added: “Wegovy Reviews”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section added: “Wegovy FAQs”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section removed: “Wegovy Prices”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section removed: “Contraindications & Drug Interactions”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section removed: “Compare”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section removed: “Reviews”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section removed: “FAQ”",
+    "source": "auto"
+   },
+   {
+    "type": "content",
+    "text": "Body copy +40 words (3,978 → 4,018)",
+    "source": "auto"
+   }
+  ]
  }
 ]

@@ -373,5 +373,70 @@
     "source": "auto"
    }
   ]
+ },
+ {
+  "date": "2026-12-04",
+  "changes": [
+   {
+    "type": "seo",
+    "text": "Title tag changed: “Weight Loss Injections UK from £59 - Simple Online Pharmacy” → “Buy Weight Loss Injections & Pills UK | Simple Online Pharmacy”",
+    "source": "auto"
+   },
+   {
+    "type": "seo",
+    "text": "Meta description changed: “Weight loss injections UK from £59: Wegovy, Mounjaro and weight loss …” → “Buy weight loss injections and pills online in the UK: Wegovy, Mounja…”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section added: “How Do Weight Loss Injections Work?”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section added: “Alternatives to Weight Loss Injections”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section added: “Weight Loss Injection FAQs”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section removed: “How do they work?”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section removed: “Alternatives”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section removed: “FAQ”",
+    "source": "auto"
+   },
+   {
+    "type": "content",
+    "text": "1 FAQ added: “How Do Weight Loss Injections Work?”",
+    "source": "auto"
+   },
+   {
+    "type": "content",
+    "text": "1 FAQ removed: “How do they work?”",
+    "source": "auto"
+   },
+   {
+    "type": "content",
+    "text": "Body copy +487 words (4,240 → 4,727)",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "H3 sub-headings 32 → 35",
+    "source": "auto"
+   }
+  ]
  }
 ]

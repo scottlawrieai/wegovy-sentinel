@@ -1,15 +1,5 @@
 [
  {
-  "date": "2026-11-03",
-  "changes": [
-   {
-    "type": "content",
-    "text": "Body copy −111 words (7,325 → 7,214)",
-    "source": "auto"
-   }
-  ]
- },
- {
   "date": "2026-11-05",
   "changes": [
    {
@@ -390,6 +380,91 @@
    {
     "type": "content",
     "text": "Topic coverage gained: vs injection",
+    "source": "auto"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-04",
+  "changes": [
+   {
+    "type": "seo",
+    "text": "Title tag changed: “Wegovy Pill UK: Buy Wegovy Tablets from £59 | Simple Online” → “Buy Wegovy Pills (Tablets) UK | Simple Online Pharmacy”",
+    "source": "auto"
+   },
+   {
+    "type": "seo",
+    "text": "Meta description changed: “Wegovy pill UK: once-daily semaglutide tablets, prescribed online aft…” → “Buy the Wegovy pill online in the UK: once-daily semaglutide tablets …”",
+    "source": "auto"
+   },
+   {
+    "type": "seo",
+    "text": "H1 changed: “Wegovy Pills UK” → “Wegovy Pill”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section added: “Wegovy Pills Online UK”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section added: “Wegovy Pill Eligibility”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section added: “Wegovy Pill Results”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section added: “Wegovy Pill FAQs”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section removed: “Wegovy Pills Online”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section removed: “Wegovy pill dosing schedule”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section removed: “Wegovy Eligibility”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section removed: “Results”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section removed: “Wegovy Pill Cost UK”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section removed: “Frequently asked questions”",
+    "source": "auto"
+   },
+   {
+    "type": "content",
+    "text": "Body copy −145 words (6,786 → 6,641)",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "H3 sub-headings 43 → 42",
+    "source": "auto"
+   },
+   {
+    "type": "content",
+    "text": "Topic coverage lost: cardiovascular benefit",
     "source": "auto"
    }
   ]

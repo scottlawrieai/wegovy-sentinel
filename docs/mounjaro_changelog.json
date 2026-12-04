@@ -145,16 +145,6 @@
   ]
  },
  {
-  "date": "2026-11-03",
-  "changes": [
-   {
-    "type": "content",
-    "text": "Body copy −65 words (6,018 → 5,953)",
-    "source": "auto"
-   }
-  ]
- },
- {
   "date": "2026-11-04",
   "changes": [
    {
@@ -660,6 +650,126 @@
    {
     "type": "content",
     "text": "Topic coverage lost: needle",
+    "source": "auto"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-04",
+  "changes": [
+   {
+    "type": "seo",
+    "text": "Title tag changed: “Mounjaro UK: Buy Mounjaro Online from £114 | Simple Online” → “Buy Mounjaro Weight Loss Injection UK | Simple Online Pharmacy”",
+    "source": "auto"
+   },
+   {
+    "type": "seo",
+    "text": "Meta description changed: “Mounjaro UK: buy Mounjaro (tirzepatide) injections online, prescribed…” → “Buy Mounjaro (tirzepatide) weight loss injections online in the UK fr…”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section added: “How Mounjaro Works”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section added: “Is Mounjaro Right for Me?”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section added: “Mounjaro Dosage”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section added: “Mounjaro Price UK”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section added: “Mounjaro Alternatives”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section added: “Compare Weight Loss Treatments”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section added: “Mounjaro Reviews”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section added: “Mounjaro FAQs”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section added: “Mounjaro Warnings”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section removed: “How It Works”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section removed: “Is It For Me?”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section removed: “Dosage”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section removed: “Mounjaro Pricing”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section removed: “Alternatives”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section removed: “Compare”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section removed: “Reviews”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section removed: “Frequently Asked Questions”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section removed: “Warnings”",
+    "source": "auto"
+   },
+   {
+    "type": "content",
+    "text": "1 FAQ added: “Is Mounjaro Right for Me?”",
+    "source": "auto"
+   },
+   {
+    "type": "content",
+    "text": "1 FAQ removed: “Is It For Me?”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "H3 sub-headings 21 → 20",
     "source": "auto"
    }
   ]
