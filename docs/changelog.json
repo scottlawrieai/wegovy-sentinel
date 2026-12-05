@@ -468,5 +468,55 @@
     "source": "auto"
    }
   ]
+ },
+ {
+  "date": "2026-12-05",
+  "changes": [
+   {
+    "type": "seo",
+    "text": "Title tag changed: “Buy Wegovy Pills (Tablets) UK | Simple Online Pharmacy” → “Buy Wegovy Pills Online UK | Simple Online Pharmacy”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section removed: “Important safety information”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section removed: “Switching to or from Wegovy pills”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section removed: “Wegovy pill comparisons”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section removed: “Who wrote and checked this page”",
+    "source": "auto"
+   },
+   {
+    "type": "content",
+    "text": "12 FAQs removed: “Is the Wegovy pill right for me?” +11 more",
+    "source": "auto"
+   },
+   {
+    "type": "content",
+    "text": "Body copy −2,985 words (6,641 → 3,656)",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "H3 sub-headings 42 → 24",
+    "source": "auto"
+   },
+   {
+    "type": "content",
+    "text": "Topic coverage lost: FDA approval, Ozempic, Rybelsus, vs injection",
+    "source": "auto"
+   }
+  ]
  }
 ]

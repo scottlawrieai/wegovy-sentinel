@@ -6,13 +6,6 @@
    "live": "2026-09-07",
    "series": [
     {
-     "d": "2026-09-02",
-     "clicks": 2,
-     "impr": 324,
-     "ctr": 0.62,
-     "pos": 15.6
-    },
-    {
      "d": "2026-09-03",
      "clicks": 0,
      "impr": 327,
@@ -641,44 +634,51 @@
      "impr": 162,
      "ctr": 0.0,
      "pos": 24.6
+    },
+    {
+     "d": "2026-12-02",
+     "clicks": 0,
+     "impr": 130,
+     "ctr": 0.0,
+     "pos": 24.7
     }
    ],
    "queries": [
     {
      "q": "buy cialis online",
-     "clicks": 2,
-     "impr": 540,
-     "ctr": 0.4,
-     "pos": 15.8,
+     "clicks": 1,
+     "impr": 532,
+     "ctr": 0.2,
+     "pos": 16.0,
      "prev": {
-      "clicks": 2,
-      "impr": 531,
-      "ctr": 0.4,
+      "clicks": 3,
+      "impr": 537,
+      "ctr": 0.6,
       "pos": 11.5
      }
     },
     {
      "q": "cialis uk",
      "clicks": 1,
-     "impr": 137,
-     "ctr": 0.7,
-     "pos": 26.8,
+     "impr": 128,
+     "ctr": 0.8,
+     "pos": 27.5,
      "prev": {
-      "clicks": 1,
-      "impr": 155,
-      "ctr": 0.6,
-      "pos": 19.2
+      "clicks": 0,
+      "impr": 165,
+      "ctr": 0.0,
+      "pos": 19.3
      }
     },
     {
      "q": "order cialis online",
      "clicks": 1,
-     "impr": 87,
-     "ctr": 1.1,
+     "impr": 84,
+     "ctr": 1.2,
      "pos": 16.7,
      "prev": {
       "clicks": 0,
-      "impr": 76,
+      "impr": 79,
       "ctr": 0.0,
       "pos": 15.4
      }
@@ -713,12 +713,12 @@
     {
      "q": "buy cialis",
      "clicks": 0,
-     "impr": 604,
+     "impr": 593,
      "ctr": 0.0,
-     "pos": 21.8,
+     "pos": 22.2,
      "prev": {
       "clicks": 0,
-      "impr": 626,
+      "impr": 636,
       "ctr": 0.0,
       "pos": 16.4
      }
@@ -731,19 +731,6 @@
      "pos": 77.4
     },
     {
-     "q": "buy cheap cialis in england",
-     "clicks": 0,
-     "impr": 5,
-     "ctr": 0.0,
-     "pos": 2.2,
-     "prev": {
-      "clicks": 0,
-      "impr": 14,
-      "ctr": 0.0,
-      "pos": 2.3
-     }
-    },
-    {
      "q": "buy 20 mg cialis online",
      "clicks": 0,
      "impr": 4,
@@ -751,16 +738,16 @@
      "pos": 7.0
     },
     {
-     "q": "buy cheap cialis in gb",
+     "q": "buy cheap cialis in england",
      "clicks": 0,
      "impr": 4,
      "ctr": 0.0,
-     "pos": 2.0,
+     "pos": 2.2,
      "prev": {
       "clicks": 0,
-      "impr": 7,
+      "impr": 13,
       "ctr": 0.0,
-      "pos": 2.6
+      "pos": 2.3
      }
     },
     {
@@ -791,9 +778,22 @@
      "pos": 4.3,
      "prev": {
       "clicks": 0,
-      "impr": 14,
+      "impr": 13,
       "ctr": 0.0,
-      "pos": 4.3
+      "pos": 4.5
+     }
+    },
+    {
+     "q": "buy cheap cialis in gb",
+     "clicks": 0,
+     "impr": 3,
+     "ctr": 0.0,
+     "pos": 2.0,
+     "prev": {
+      "clicks": 0,
+      "impr": 7,
+      "ctr": 0.0,
+      "pos": 2.4
      }
     },
     {
@@ -806,12 +806,6 @@
    ],
    "kwseries": {
     "buy cialis online": [
-     {
-      "d": "2026-09-02",
-      "pos": 11.3,
-      "clicks": 0,
-      "impr": 17
-     },
      {
       "d": "2026-09-03",
       "pos": 11.1,
@@ -1351,6 +1345,12 @@
       "pos": 17.9,
       "clicks": 0,
       "impr": 19
+     },
+     {
+      "d": "2026-12-02",
+      "pos": 17.9,
+      "clicks": 0,
+      "impr": 16
      }
     ],
     "cialis uk": [
@@ -1605,15 +1605,15 @@
       "pos": 40.3,
       "clicks": 0,
       "impr": 3
+     },
+     {
+      "d": "2026-12-02",
+      "pos": 36.0,
+      "clicks": 0,
+      "impr": 2
      }
     ],
     "order cialis online": [
-     {
-      "d": "2026-09-02",
-      "pos": 16.0,
-      "clicks": 0,
-      "impr": 8
-     },
      {
       "d": "2026-09-03",
       "pos": 16.5,
@@ -2036,7 +2036,7 @@
     "h1": "Cialis",
     "h2n": 13,
     "faqs": 4,
-    "wc": 3301,
+    "wc": 3316,
     "schema": [
      "AggregateRating",
      "Brand",
@@ -2056,13 +2056,6 @@
    "label": "vaniqa",
    "live": null,
    "series": [
-    {
-     "d": "2026-09-02",
-     "clicks": 1,
-     "impr": 345,
-     "ctr": 0.29,
-     "pos": 8.0
-    },
     {
      "d": "2026-09-03",
      "clicks": 3,
@@ -2692,18 +2685,25 @@
      "impr": 392,
      "ctr": 0.51,
      "pos": 6.6
+    },
+    {
+     "d": "2026-12-02",
+     "clicks": 2,
+     "impr": 385,
+     "ctr": 0.52,
+     "pos": 6.7
     }
    ],
    "queries": [
     {
      "q": "vaniqa cream",
      "clicks": 23,
-     "impr": 5530,
+     "impr": 5581,
      "ctr": 0.4,
      "pos": 5.3,
      "prev": {
       "clicks": 6,
-      "impr": 4300,
+      "impr": 4269,
       "ctr": 0.1,
       "pos": 6.3
      }
@@ -2711,27 +2711,27 @@
     {
      "q": "vaniqa cream price",
      "clicks": 5,
-     "impr": 254,
-     "ctr": 2.0,
+     "impr": 257,
+     "ctr": 1.9,
      "pos": 3.2,
      "prev": {
       "clicks": 5,
-      "impr": 230,
-      "ctr": 2.2,
+      "impr": 221,
+      "ctr": 2.3,
       "pos": 3.4
      }
     },
     {
      "q": "vaniqa",
      "clicks": 3,
-     "impr": 1171,
+     "impr": 1156,
      "ctr": 0.3,
      "pos": 7.8,
      "prev": {
       "clicks": 0,
-      "impr": 442,
+      "impr": 488,
       "ctr": 0.0,
-      "pos": 8.5
+      "pos": 8.4
      }
     },
     {
@@ -2755,33 +2755,33 @@
      "pos": 9.2,
      "prev": {
       "clicks": 1,
-      "impr": 336,
+      "impr": 333,
       "ctr": 0.3,
-      "pos": 7.7
+      "pos": 7.6
      }
     },
     {
      "q": "buy vaniqa",
      "clicks": 1,
-     "impr": 207,
+     "impr": 213,
      "ctr": 0.5,
-     "pos": 7.6,
+     "pos": 7.5,
      "prev": {
       "clicks": 0,
-      "impr": 212,
+      "impr": 208,
       "ctr": 0.0,
-      "pos": 5.0
+      "pos": 4.7
      }
     },
     {
      "q": "vaniqa hair removal cream",
      "clicks": 1,
-     "impr": 116,
+     "impr": 109,
      "ctr": 0.9,
-     "pos": 3.9,
+     "pos": 3.8,
      "prev": {
       "clicks": 0,
-      "impr": 51,
+      "impr": 55,
       "ctr": 0.0,
       "pos": 6.9
      }
@@ -2833,6 +2833,13 @@
      }
     },
     {
+     "q": "vaniga krema",
+     "clicks": 1,
+     "impr": 1,
+     "ctr": 100.0,
+     "pos": 1.0
+    },
+    {
      "q": "which is the cheapest?",
      "clicks": 1,
      "impr": 1,
@@ -2840,24 +2847,11 @@
      "pos": 4.0
     },
     {
-     "q": "buy cheap generic vaniqa online",
-     "clicks": 0,
-     "impr": 5,
-     "ctr": 0.0,
-     "pos": 16.2,
-     "prev": {
-      "clicks": 0,
-      "impr": 4,
-      "ctr": 0.0,
-      "pos": 4.2
-     }
-    },
-    {
      "q": "(vaniqa)",
      "clicks": 0,
-     "impr": 3,
+     "impr": 4,
      "ctr": 0.0,
-     "pos": 5.0,
+     "pos": 5.5,
      "prev": {
       "clicks": 0,
       "impr": 2,
@@ -2866,21 +2860,21 @@
      }
     },
     {
-     "q": "ada tak gambar",
+     "q": "buy cheap generic vaniqa online",
      "clicks": 0,
-     "impr": 1,
+     "impr": 3,
      "ctr": 0.0,
-     "pos": 4.0
+     "pos": 18.3,
+     "prev": {
+      "clicks": 0,
+      "impr": 6,
+      "ctr": 0.0,
+      "pos": 7.2
+     }
     }
    ],
    "kwseries": {
     "vaniqa cream": [
-     {
-      "d": "2026-09-02",
-      "pos": 7.7,
-      "clicks": 0,
-      "impr": 97
-     },
      {
       "d": "2026-09-03",
       "pos": 6.8,
@@ -3420,15 +3414,15 @@
       "pos": 6.1,
       "clicks": 1,
       "impr": 184
+     },
+     {
+      "d": "2026-12-02",
+      "pos": 5.4,
+      "clicks": 0,
+      "impr": 198
      }
     ],
     "vaniqa cream price": [
-     {
-      "d": "2026-09-02",
-      "pos": 4.0,
-      "clicks": 0,
-      "impr": 2
-     },
      {
       "d": "2026-09-03",
       "pos": 3.0,
@@ -3968,15 +3962,15 @@
       "pos": 4.6,
       "clicks": 0,
       "impr": 8
+     },
+     {
+      "d": "2026-12-02",
+      "pos": 4.1,
+      "clicks": 0,
+      "impr": 7
      }
     ],
     "vaniqa cream uk": [
-     {
-      "d": "2026-09-02",
-      "pos": 6.5,
-      "clicks": 0,
-      "impr": 27
-     },
      {
       "d": "2026-09-03",
       "pos": 5.5,
@@ -4510,15 +4504,15 @@
       "pos": 10.0,
       "clicks": 0,
       "impr": 17
+     },
+     {
+      "d": "2026-12-02",
+      "pos": 8.0,
+      "clicks": 0,
+      "impr": 7
      }
     ],
     "vaniqa": [
-     {
-      "d": "2026-09-02",
-      "pos": 18.8,
-      "clicks": 0,
-      "impr": 9
-     },
      {
       "d": "2026-09-03",
       "pos": 18.2,
@@ -5028,6 +5022,12 @@
       "pos": 6.1,
       "clicks": 0,
       "impr": 37
+     },
+     {
+      "d": "2026-12-02",
+      "pos": 8.7,
+      "clicks": 0,
+      "impr": 31
      }
     ],
     "vaniqa 11.5 cream price": [
@@ -5119,7 +5119,7 @@
     "h1": "Vaniqa Cream",
     "h2n": 13,
     "faqs": 1,
-    "wc": 2460,
+    "wc": 2475,
     "schema": [
      "AdministrativeArea",
      "AggregateOffer",
@@ -5139,13 +5139,6 @@
    "label": "sildenafil",
    "live": "2026-09-23",
    "series": [
-    {
-     "d": "2026-09-02",
-     "clicks": 3,
-     "impr": 699,
-     "ctr": 0.43,
-     "pos": 13.4
-    },
     {
      "d": "2026-09-03",
      "clicks": 5,
@@ -5775,106 +5768,126 @@
      "impr": 649,
      "ctr": 1.85,
      "pos": 16.9
+    },
+    {
+     "d": "2026-12-02",
+     "clicks": 7,
+     "impr": 516,
+     "ctr": 1.36,
+     "pos": 16.3
     }
    ],
    "queries": [
     {
      "q": "cheapest sildenafil uk",
      "clicks": 11,
-     "impr": 324,
-     "ctr": 3.4,
-     "pos": 2.6,
+     "impr": 341,
+     "ctr": 3.2,
+     "pos": 2.7,
      "prev": {
       "clicks": 2,
-      "impr": 204,
+      "impr": 200,
       "ctr": 1.0,
-      "pos": 7.4
+      "pos": 7.2
      }
     },
     {
      "q": "cheapest sildenafil online",
      "clicks": 6,
-     "impr": 150,
-     "ctr": 4.0,
-     "pos": 3.8,
+     "impr": 152,
+     "ctr": 3.9,
+     "pos": 3.7,
      "prev": {
       "clicks": 0,
-      "impr": 66,
+      "impr": 61,
       "ctr": 0.0,
-      "pos": 3.5
+      "pos": 3.8
      }
     },
     {
      "q": "sildenafil tablets",
      "clicks": 5,
-     "impr": 462,
+     "impr": 458,
      "ctr": 1.1,
-     "pos": 26.0,
+     "pos": 26.1,
      "prev": {
       "clicks": 1,
-      "impr": 564,
+      "impr": 560,
       "ctr": 0.2,
-      "pos": 22.4
+      "pos": 22.3
      }
     },
     {
      "q": "buy sildenafil",
      "clicks": 4,
-     "impr": 699,
+     "impr": 715,
      "ctr": 0.6,
-     "pos": 16.1,
-     "prev": {
-      "clicks": 1,
-      "impr": 490,
-      "ctr": 0.2,
-      "pos": 16.7
-     }
-    },
-    {
-     "q": "sildenafil online uk",
-     "clicks": 3,
-     "impr": 193,
-     "ctr": 1.6,
-     "pos": 14.3,
+     "pos": 16.2,
      "prev": {
       "clicks": 0,
-      "impr": 159,
+      "impr": 489,
       "ctr": 0.0,
-      "pos": 15.0
+      "pos": 16.6
      }
     },
     {
      "q": "buy sildenafil uk",
      "clicks": 2,
-     "impr": 396,
+     "impr": 404,
      "ctr": 0.5,
-     "pos": 18.3,
+     "pos": 18.5,
      "prev": {
       "clicks": 0,
-      "impr": 265,
+      "impr": 264,
       "ctr": 0.0,
-      "pos": 19.0
+      "pos": 18.8
+     }
+    },
+    {
+     "q": "sildenafil uk",
+     "clicks": 2,
+     "impr": 327,
+     "ctr": 0.6,
+     "pos": 21.2,
+     "prev": {
+      "clicks": 2,
+      "impr": 249,
+      "ctr": 0.8,
+      "pos": 23.6
+     }
+    },
+    {
+     "q": "sildenafil online uk",
+     "clicks": 2,
+     "impr": 197,
+     "ctr": 1.0,
+     "pos": 14.3,
+     "prev": {
+      "clicks": 1,
+      "impr": 156,
+      "ctr": 0.6,
+      "pos": 14.9
      }
     },
     {
      "q": "cheapest sildenafil",
      "clicks": 2,
-     "impr": 128,
-     "ctr": 1.6,
+     "impr": 130,
+     "ctr": 1.5,
      "pos": 4.4,
      "prev": {
       "clicks": 1,
-      "impr": 45,
+      "impr": 46,
       "ctr": 2.2,
-      "pos": 9.4
+      "pos": 8.7
      }
     },
     {
      "q": "sildenafil online pharmacy",
      "clicks": 2,
-     "impr": 44,
-     "ctr": 4.5,
-     "pos": 5.8,
+     "impr": 47,
+     "ctr": 4.3,
+     "pos": 5.9,
      "prev": {
       "clicks": 0,
       "impr": 16,
@@ -5885,9 +5898,9 @@
     {
      "q": "cheap sildenafil 100mg",
      "clicks": 2,
-     "impr": 39,
-     "ctr": 5.1,
-     "pos": 8.3,
+     "impr": 42,
+     "ctr": 4.8,
+     "pos": 7.7,
      "prev": {
       "clicks": 0,
       "impr": 6,
@@ -5898,35 +5911,22 @@
     {
      "q": "sildenafil cheapest online",
      "clicks": 2,
-     "impr": 35,
-     "ctr": 5.7,
-     "pos": 4.4,
+     "impr": 31,
+     "ctr": 6.5,
+     "pos": 4.2,
      "prev": {
       "clicks": 1,
-      "impr": 15,
-      "ctr": 6.7,
-      "pos": 4.7
+      "impr": 19,
+      "ctr": 5.3,
+      "pos": 4.9
      }
     },
     {
      "q": "cheapest erectile dysfunction medication",
      "clicks": 2,
-     "impr": 6,
-     "ctr": 33.3,
+     "impr": 7,
+     "ctr": 28.6,
      "pos": 1.0
-    },
-    {
-     "q": "cheapest sildenafil online uk",
-     "clicks": 2,
-     "impr": 5,
-     "ctr": 40.0,
-     "pos": 2.8,
-     "prev": {
-      "clicks": 0,
-      "impr": 11,
-      "ctr": 0.0,
-      "pos": 5.5
-     }
     },
     {
      "q": "sildenafil 100mg buy online",
@@ -5944,25 +5944,25 @@
     {
      "q": "buy sildenafil online",
      "clicks": 1,
-     "impr": 512,
+     "impr": 519,
      "ctr": 0.2,
      "pos": 18.3,
      "prev": {
       "clicks": 1,
-      "impr": 340,
+      "impr": 335,
       "ctr": 0.3,
-      "pos": 16.5
+      "pos": 16.3
      }
     },
     {
      "q": "cheap sildenafil",
      "clicks": 1,
-     "impr": 331,
+     "impr": 333,
      "ctr": 0.3,
-     "pos": 6.7,
+     "pos": 6.6,
      "prev": {
       "clicks": 1,
-      "impr": 143,
+      "impr": 147,
       "ctr": 0.7,
       "pos": 9.6
      }
@@ -5970,12 +5970,6 @@
    ],
    "kwseries": {
     "cheapest sildenafil uk": [
-     {
-      "d": "2026-09-02",
-      "pos": 5.2,
-      "clicks": 0,
-      "impr": 12
-     },
      {
       "d": "2026-09-03",
       "pos": 4.1,
@@ -6497,15 +6491,557 @@
       "pos": 2.8,
       "clicks": 3,
       "impr": 19
+     },
+     {
+      "d": "2026-12-02",
+      "pos": 3.8,
+      "clicks": 0,
+      "impr": 22
      }
     ],
-    "cheapest sildenafil online": [
+    "buy sildenafil uk": [
      {
-      "d": "2026-09-02",
-      "pos": 4.7,
+      "d": "2026-09-03",
+      "pos": 14.1,
+      "clicks": 1,
+      "impr": 16
+     },
+     {
+      "d": "2026-09-04",
+      "pos": 11.8,
+      "clicks": 0,
+      "impr": 13
+     },
+     {
+      "d": "2026-09-05",
+      "pos": 14.1,
+      "clicks": 0,
+      "impr": 19
+     },
+     {
+      "d": "2026-09-06",
+      "pos": 15.0,
+      "clicks": 0,
+      "impr": 11
+     },
+     {
+      "d": "2026-09-07",
+      "pos": 15.2,
+      "clicks": 2,
+      "impr": 18
+     },
+     {
+      "d": "2026-09-08",
+      "pos": 16.7,
+      "clicks": 0,
+      "impr": 16
+     },
+     {
+      "d": "2026-09-09",
+      "pos": 16.7,
+      "clicks": 1,
+      "impr": 19
+     },
+     {
+      "d": "2026-09-10",
+      "pos": 14.0,
+      "clicks": 0,
+      "impr": 11
+     },
+     {
+      "d": "2026-09-11",
+      "pos": 13.2,
+      "clicks": 0,
+      "impr": 16
+     },
+     {
+      "d": "2026-09-12",
+      "pos": 12.3,
+      "clicks": 0,
+      "impr": 18
+     },
+     {
+      "d": "2026-09-13",
+      "pos": 14.2,
+      "clicks": 0,
+      "impr": 11
+     },
+     {
+      "d": "2026-09-14",
+      "pos": 13.4,
+      "clicks": 0,
+      "impr": 16
+     },
+     {
+      "d": "2026-09-15",
+      "pos": 13.4,
+      "clicks": 0,
+      "impr": 15
+     },
+     {
+      "d": "2026-09-16",
+      "pos": 14.2,
+      "clicks": 1,
+      "impr": 17
+     },
+     {
+      "d": "2026-09-17",
+      "pos": 14.7,
+      "clicks": 0,
+      "impr": 3
+     },
+     {
+      "d": "2026-09-18",
+      "pos": 13.0,
+      "clicks": 0,
+      "impr": 2
+     },
+     {
+      "d": "2026-09-19",
+      "pos": 17.6,
+      "clicks": 0,
+      "impr": 14
+     },
+     {
+      "d": "2026-09-20",
+      "pos": 14.9,
+      "clicks": 0,
+      "impr": 7
+     },
+     {
+      "d": "2026-09-21",
+      "pos": 17.2,
+      "clicks": 0,
+      "impr": 15
+     },
+     {
+      "d": "2026-09-22",
+      "pos": 14.9,
+      "clicks": 1,
+      "impr": 29
+     },
+     {
+      "d": "2026-09-23",
+      "pos": 14.2,
+      "clicks": 0,
+      "impr": 14
+     },
+     {
+      "d": "2026-09-24",
+      "pos": 15.3,
+      "clicks": 0,
+      "impr": 9
+     },
+     {
+      "d": "2026-09-25",
+      "pos": 16.0,
+      "clicks": 0,
+      "impr": 9
+     },
+     {
+      "d": "2026-09-26",
+      "pos": 13.0,
+      "clicks": 0,
+      "impr": 12
+     },
+     {
+      "d": "2026-09-27",
+      "pos": 15.6,
+      "clicks": 0,
+      "impr": 14
+     },
+     {
+      "d": "2026-09-28",
+      "pos": 16.7,
+      "clicks": 0,
+      "impr": 17
+     },
+     {
+      "d": "2026-09-29",
+      "pos": 16.4,
+      "clicks": 0,
+      "impr": 7
+     },
+     {
+      "d": "2026-09-30",
+      "pos": 15.4,
+      "clicks": 0,
+      "impr": 11
+     },
+     {
+      "d": "2026-10-01",
+      "pos": 17.3,
+      "clicks": 0,
+      "impr": 12
+     },
+     {
+      "d": "2026-10-02",
+      "pos": 15.0,
+      "clicks": 0,
+      "impr": 10
+     },
+     {
+      "d": "2026-10-03",
+      "pos": 17.4,
+      "clicks": 0,
+      "impr": 9
+     },
+     {
+      "d": "2026-10-04",
+      "pos": 18.3,
       "clicks": 0,
       "impr": 6
      },
+     {
+      "d": "2026-10-05",
+      "pos": 19.1,
+      "clicks": 0,
+      "impr": 10
+     },
+     {
+      "d": "2026-10-06",
+      "pos": 19.5,
+      "clicks": 0,
+      "impr": 8
+     },
+     {
+      "d": "2026-10-07",
+      "pos": 19.5,
+      "clicks": 0,
+      "impr": 11
+     },
+     {
+      "d": "2026-10-08",
+      "pos": 17.3,
+      "clicks": 0,
+      "impr": 11
+     },
+     {
+      "d": "2026-10-09",
+      "pos": 19.1,
+      "clicks": 0,
+      "impr": 11
+     },
+     {
+      "d": "2026-10-10",
+      "pos": 20.1,
+      "clicks": 0,
+      "impr": 10
+     },
+     {
+      "d": "2026-10-11",
+      "pos": 21.3,
+      "clicks": 0,
+      "impr": 7
+     },
+     {
+      "d": "2026-10-12",
+      "pos": 18.4,
+      "clicks": 0,
+      "impr": 15
+     },
+     {
+      "d": "2026-10-13",
+      "pos": 19.7,
+      "clicks": 0,
+      "impr": 7
+     },
+     {
+      "d": "2026-10-14",
+      "pos": 20.0,
+      "clicks": 0,
+      "impr": 4
+     },
+     {
+      "d": "2026-10-15",
+      "pos": 19.5,
+      "clicks": 0,
+      "impr": 10
+     },
+     {
+      "d": "2026-10-16",
+      "pos": 19.4,
+      "clicks": 0,
+      "impr": 8
+     },
+     {
+      "d": "2026-10-17",
+      "pos": 19.9,
+      "clicks": 0,
+      "impr": 14
+     },
+     {
+      "d": "2026-10-18",
+      "pos": 20.2,
+      "clicks": 0,
+      "impr": 10
+     },
+     {
+      "d": "2026-10-19",
+      "pos": 19.4,
+      "clicks": 0,
+      "impr": 12
+     },
+     {
+      "d": "2026-10-20",
+      "pos": 20.1,
+      "clicks": 0,
+      "impr": 9
+     },
+     {
+      "d": "2026-10-21",
+      "pos": 20.1,
+      "clicks": 0,
+      "impr": 15
+     },
+     {
+      "d": "2026-10-22",
+      "pos": 20.2,
+      "clicks": 0,
+      "impr": 13
+     },
+     {
+      "d": "2026-10-23",
+      "pos": 19.8,
+      "clicks": 0,
+      "impr": 5
+     },
+     {
+      "d": "2026-10-25",
+      "pos": 19.7,
+      "clicks": 0,
+      "impr": 9
+     },
+     {
+      "d": "2026-10-26",
+      "pos": 19.8,
+      "clicks": 0,
+      "impr": 13
+     },
+     {
+      "d": "2026-10-27",
+      "pos": 19.9,
+      "clicks": 0,
+      "impr": 8
+     },
+     {
+      "d": "2026-10-28",
+      "pos": 18.3,
+      "clicks": 0,
+      "impr": 7
+     },
+     {
+      "d": "2026-10-29",
+      "pos": 17.6,
+      "clicks": 0,
+      "impr": 9
+     },
+     {
+      "d": "2026-10-30",
+      "pos": 15.6,
+      "clicks": 0,
+      "impr": 5
+     },
+     {
+      "d": "2026-10-31",
+      "pos": 15.4,
+      "clicks": 0,
+      "impr": 11
+     },
+     {
+      "d": "2026-11-01",
+      "pos": 15.0,
+      "clicks": 0,
+      "impr": 8
+     },
+     {
+      "d": "2026-11-02",
+      "pos": 15.0,
+      "clicks": 0,
+      "impr": 5
+     },
+     {
+      "d": "2026-11-03",
+      "pos": 14.2,
+      "clicks": 0,
+      "impr": 9
+     },
+     {
+      "d": "2026-11-04",
+      "pos": 14.2,
+      "clicks": 0,
+      "impr": 8
+     },
+     {
+      "d": "2026-11-05",
+      "pos": 13.5,
+      "clicks": 0,
+      "impr": 6
+     },
+     {
+      "d": "2026-11-06",
+      "pos": 14.5,
+      "clicks": 0,
+      "impr": 11
+     },
+     {
+      "d": "2026-11-07",
+      "pos": 27.4,
+      "clicks": 0,
+      "impr": 12
+     },
+     {
+      "d": "2026-11-08",
+      "pos": 25.6,
+      "clicks": 0,
+      "impr": 11
+     },
+     {
+      "d": "2026-11-09",
+      "pos": 23.6,
+      "clicks": 0,
+      "impr": 16
+     },
+     {
+      "d": "2026-11-10",
+      "pos": 14.4,
+      "clicks": 0,
+      "impr": 11
+     },
+     {
+      "d": "2026-11-11",
+      "pos": 28.5,
+      "clicks": 0,
+      "impr": 10
+     },
+     {
+      "d": "2026-11-12",
+      "pos": 17.6,
+      "clicks": 0,
+      "impr": 14
+     },
+     {
+      "d": "2026-11-13",
+      "pos": 17.3,
+      "clicks": 0,
+      "impr": 6
+     },
+     {
+      "d": "2026-11-14",
+      "pos": 16.6,
+      "clicks": 0,
+      "impr": 13
+     },
+     {
+      "d": "2026-11-15",
+      "pos": 16.5,
+      "clicks": 0,
+      "impr": 11
+     },
+     {
+      "d": "2026-11-16",
+      "pos": 16.5,
+      "clicks": 0,
+      "impr": 13
+     },
+     {
+      "d": "2026-11-17",
+      "pos": 16.4,
+      "clicks": 0,
+      "impr": 11
+     },
+     {
+      "d": "2026-11-18",
+      "pos": 16.4,
+      "clicks": 0,
+      "impr": 10
+     },
+     {
+      "d": "2026-11-19",
+      "pos": 17.1,
+      "clicks": 0,
+      "impr": 15
+     },
+     {
+      "d": "2026-11-20",
+      "pos": 30.9,
+      "clicks": 0,
+      "impr": 23
+     },
+     {
+      "d": "2026-11-21",
+      "pos": 17.1,
+      "clicks": 0,
+      "impr": 10
+     },
+     {
+      "d": "2026-11-22",
+      "pos": 17.0,
+      "clicks": 0,
+      "impr": 15
+     },
+     {
+      "d": "2026-11-23",
+      "pos": 16.9,
+      "clicks": 2,
+      "impr": 28
+     },
+     {
+      "d": "2026-11-24",
+      "pos": 17.2,
+      "clicks": 0,
+      "impr": 18
+     },
+     {
+      "d": "2026-11-25",
+      "pos": 16.1,
+      "clicks": 0,
+      "impr": 12
+     },
+     {
+      "d": "2026-11-26",
+      "pos": 15.7,
+      "clicks": 0,
+      "impr": 15
+     },
+     {
+      "d": "2026-11-27",
+      "pos": 15.8,
+      "clicks": 0,
+      "impr": 12
+     },
+     {
+      "d": "2026-11-28",
+      "pos": 16.2,
+      "clicks": 0,
+      "impr": 19
+     },
+     {
+      "d": "2026-11-29",
+      "pos": 16.3,
+      "clicks": 0,
+      "impr": 12
+     },
+     {
+      "d": "2026-11-30",
+      "pos": 16.2,
+      "clicks": 0,
+      "impr": 23
+     },
+     {
+      "d": "2026-12-01",
+      "pos": 17.0,
+      "clicks": 0,
+      "impr": 22
+     },
+     {
+      "d": "2026-12-02",
+      "pos": 18.8,
+      "clicks": 0,
+      "impr": 17
+     }
+    ],
+    "cheapest sildenafil online": [
      {
       "d": "2026-09-03",
       "pos": 3.4,
@@ -6949,15 +7485,15 @@
       "pos": 3.2,
       "clicks": 1,
       "impr": 5
+     },
+     {
+      "d": "2026-12-02",
+      "pos": 2.2,
+      "clicks": 0,
+      "impr": 5
      }
     ],
     "buy sildenafil": [
-     {
-      "d": "2026-09-02",
-      "pos": 12.0,
-      "clicks": 0,
-      "impr": 35
-     },
      {
       "d": "2026-09-03",
       "pos": 11.5,
@@ -7497,15 +8033,15 @@
       "pos": 13.7,
       "clicks": 2,
       "impr": 39
+     },
+     {
+      "d": "2026-12-02",
+      "pos": 14.7,
+      "clicks": 0,
+      "impr": 33
      }
     ],
     "sildenafil tablets": [
-     {
-      "d": "2026-09-02",
-      "pos": 23.6,
-      "clicks": 0,
-      "impr": 27
-     },
      {
       "d": "2026-09-03",
       "pos": 22.0,
@@ -8045,548 +8581,12 @@
       "pos": 28.8,
       "clicks": 0,
       "impr": 17
-     }
-    ],
-    "sildenafil online uk": [
-     {
-      "d": "2026-09-02",
-      "pos": 9.2,
-      "clicks": 0,
-      "impr": 11
      },
      {
-      "d": "2026-09-03",
-      "pos": 9.5,
-      "clicks": 0,
-      "impr": 17
-     },
-     {
-      "d": "2026-09-04",
-      "pos": 9.0,
-      "clicks": 0,
-      "impr": 8
-     },
-     {
-      "d": "2026-09-05",
-      "pos": 10.1,
+      "d": "2026-12-02",
+      "pos": 26.8,
       "clicks": 0,
       "impr": 14
-     },
-     {
-      "d": "2026-09-06",
-      "pos": 10.8,
-      "clicks": 0,
-      "impr": 16
-     },
-     {
-      "d": "2026-09-07",
-      "pos": 10.8,
-      "clicks": 0,
-      "impr": 10
-     },
-     {
-      "d": "2026-09-08",
-      "pos": 10.2,
-      "clicks": 0,
-      "impr": 13
-     },
-     {
-      "d": "2026-09-09",
-      "pos": 18.0,
-      "clicks": 0,
-      "impr": 15
-     },
-     {
-      "d": "2026-09-10",
-      "pos": 10.8,
-      "clicks": 0,
-      "impr": 9
-     },
-     {
-      "d": "2026-09-11",
-      "pos": 8.3,
-      "clicks": 0,
-      "impr": 6
-     },
-     {
-      "d": "2026-09-12",
-      "pos": 10.8,
-      "clicks": 0,
-      "impr": 15
-     },
-     {
-      "d": "2026-09-13",
-      "pos": 10.9,
-      "clicks": 0,
-      "impr": 16
-     },
-     {
-      "d": "2026-09-14",
-      "pos": 10.9,
-      "clicks": 0,
-      "impr": 8
-     },
-     {
-      "d": "2026-09-15",
-      "pos": 8.7,
-      "clicks": 0,
-      "impr": 19
-     },
-     {
-      "d": "2026-09-16",
-      "pos": 9.6,
-      "clicks": 0,
-      "impr": 8
-     },
-     {
-      "d": "2026-09-17",
-      "pos": 9.2,
-      "clicks": 0,
-      "impr": 6
-     },
-     {
-      "d": "2026-09-18",
-      "pos": 11.0,
-      "clicks": 0,
-      "impr": 2
-     },
-     {
-      "d": "2026-09-19",
-      "pos": 9.9,
-      "clicks": 0,
-      "impr": 14
-     },
-     {
-      "d": "2026-09-20",
-      "pos": 10.4,
-      "clicks": 0,
-      "impr": 49
-     },
-     {
-      "d": "2026-09-21",
-      "pos": 9.3,
-      "clicks": 0,
-      "impr": 12
-     },
-     {
-      "d": "2026-09-22",
-      "pos": 11.8,
-      "clicks": 0,
-      "impr": 13
-     },
-     {
-      "d": "2026-09-23",
-      "pos": 10.6,
-      "clicks": 0,
-      "impr": 8
-     },
-     {
-      "d": "2026-09-24",
-      "pos": 12.0,
-      "clicks": 0,
-      "impr": 3
-     },
-     {
-      "d": "2026-09-25",
-      "pos": 15.4,
-      "clicks": 0,
-      "impr": 8
-     },
-     {
-      "d": "2026-09-26",
-      "pos": 12.9,
-      "clicks": 0,
-      "impr": 8
-     },
-     {
-      "d": "2026-09-27",
-      "pos": 13.3,
-      "clicks": 0,
-      "impr": 6
-     },
-     {
-      "d": "2026-09-28",
-      "pos": 15.0,
-      "clicks": 0,
-      "impr": 3
-     },
-     {
-      "d": "2026-09-29",
-      "pos": 16.0,
-      "clicks": 0,
-      "impr": 2
-     },
-     {
-      "d": "2026-09-30",
-      "pos": 15.5,
-      "clicks": 0,
-      "impr": 2
-     },
-     {
-      "d": "2026-10-01",
-      "pos": 13.2,
-      "clicks": 0,
-      "impr": 5
-     },
-     {
-      "d": "2026-10-02",
-      "pos": 12.7,
-      "clicks": 0,
-      "impr": 3
-     },
-     {
-      "d": "2026-10-03",
-      "pos": 15.5,
-      "clicks": 0,
-      "impr": 4
-     },
-     {
-      "d": "2026-10-04",
-      "pos": 15.8,
-      "clicks": 0,
-      "impr": 6
-     },
-     {
-      "d": "2026-10-05",
-      "pos": 16.0,
-      "clicks": 0,
-      "impr": 5
-     },
-     {
-      "d": "2026-10-06",
-      "pos": 15.2,
-      "clicks": 0,
-      "impr": 6
-     },
-     {
-      "d": "2026-10-07",
-      "pos": 16.0,
-      "clicks": 0,
-      "impr": 7
-     },
-     {
-      "d": "2026-10-08",
-      "pos": 16.6,
-      "clicks": 0,
-      "impr": 5
-     },
-     {
-      "d": "2026-10-09",
-      "pos": 15.7,
-      "clicks": 0,
-      "impr": 7
-     },
-     {
-      "d": "2026-10-10",
-      "pos": 15.8,
-      "clicks": 0,
-      "impr": 6
-     },
-     {
-      "d": "2026-10-11",
-      "pos": 15.0,
-      "clicks": 0,
-      "impr": 5
-     },
-     {
-      "d": "2026-10-12",
-      "pos": 15.2,
-      "clicks": 0,
-      "impr": 6
-     },
-     {
-      "d": "2026-10-13",
-      "pos": 15.0,
-      "clicks": 0,
-      "impr": 4
-     },
-     {
-      "d": "2026-10-14",
-      "pos": 15.3,
-      "clicks": 0,
-      "impr": 3
-     },
-     {
-      "d": "2026-10-15",
-      "pos": 14.9,
-      "clicks": 0,
-      "impr": 8
-     },
-     {
-      "d": "2026-10-16",
-      "pos": 14.0,
-      "clicks": 0,
-      "impr": 3
-     },
-     {
-      "d": "2026-10-17",
-      "pos": 14.8,
-      "clicks": 0,
-      "impr": 6
-     },
-     {
-      "d": "2026-10-18",
-      "pos": 15.1,
-      "clicks": 0,
-      "impr": 7
-     },
-     {
-      "d": "2026-10-19",
-      "pos": 15.2,
-      "clicks": 0,
-      "impr": 5
-     },
-     {
-      "d": "2026-10-20",
-      "pos": 16.6,
-      "clicks": 0,
-      "impr": 10
-     },
-     {
-      "d": "2026-10-21",
-      "pos": 15.8,
-      "clicks": 0,
-      "impr": 6
-     },
-     {
-      "d": "2026-10-22",
-      "pos": 16.1,
-      "clicks": 0,
-      "impr": 7
-     },
-     {
-      "d": "2026-10-23",
-      "pos": 16.0,
-      "clicks": 0,
-      "impr": 2
-     },
-     {
-      "d": "2026-10-25",
-      "pos": 15.5,
-      "clicks": 0,
-      "impr": 4
-     },
-     {
-      "d": "2026-10-26",
-      "pos": 15.7,
-      "clicks": 0,
-      "impr": 3
-     },
-     {
-      "d": "2026-10-27",
-      "pos": 15.6,
-      "clicks": 0,
-      "impr": 7
-     },
-     {
-      "d": "2026-10-28",
-      "pos": 15.7,
-      "clicks": 0,
-      "impr": 3
-     },
-     {
-      "d": "2026-10-29",
-      "pos": 16.4,
-      "clicks": 0,
-      "impr": 7
-     },
-     {
-      "d": "2026-10-30",
-      "pos": 12.5,
-      "clicks": 0,
-      "impr": 4
-     },
-     {
-      "d": "2026-10-31",
-      "pos": 11.7,
-      "clicks": 0,
-      "impr": 7
-     },
-     {
-      "d": "2026-11-01",
-      "pos": 11.5,
-      "clicks": 0,
-      "impr": 10
-     },
-     {
-      "d": "2026-11-02",
-      "pos": 11.8,
-      "clicks": 0,
-      "impr": 6
-     },
-     {
-      "d": "2026-11-03",
-      "pos": 11.0,
-      "clicks": 1,
-      "impr": 2
-     },
-     {
-      "d": "2026-11-04",
-      "pos": 10.8,
-      "clicks": 1,
-      "impr": 6
-     },
-     {
-      "d": "2026-11-05",
-      "pos": 8.7,
-      "clicks": 1,
-      "impr": 10
-     },
-     {
-      "d": "2026-11-06",
-      "pos": 11.2,
-      "clicks": 0,
-      "impr": 8
-     },
-     {
-      "d": "2026-11-07",
-      "pos": 10.0,
-      "clicks": 0,
-      "impr": 4
-     },
-     {
-      "d": "2026-11-08",
-      "pos": 33.1,
-      "clicks": 0,
-      "impr": 7
-     },
-     {
-      "d": "2026-11-09",
-      "pos": 11.8,
-      "clicks": 0,
-      "impr": 5
-     },
-     {
-      "d": "2026-11-10",
-      "pos": 11.7,
-      "clicks": 0,
-      "impr": 6
-     },
-     {
-      "d": "2026-11-11",
-      "pos": 12.5,
-      "clicks": 0,
-      "impr": 4
-     },
-     {
-      "d": "2026-11-12",
-      "pos": 14.8,
-      "clicks": 0,
-      "impr": 5
-     },
-     {
-      "d": "2026-11-13",
-      "pos": 13.6,
-      "clicks": 0,
-      "impr": 5
-     },
-     {
-      "d": "2026-11-14",
-      "pos": 14.0,
-      "clicks": 0,
-      "impr": 6
-     },
-     {
-      "d": "2026-11-15",
-      "pos": 13.5,
-      "clicks": 0,
-      "impr": 6
-     },
-     {
-      "d": "2026-11-16",
-      "pos": 13.9,
-      "clicks": 0,
-      "impr": 7
-     },
-     {
-      "d": "2026-11-17",
-      "pos": 13.6,
-      "clicks": 0,
-      "impr": 5
-     },
-     {
-      "d": "2026-11-18",
-      "pos": 13.8,
-      "clicks": 0,
-      "impr": 4
-     },
-     {
-      "d": "2026-11-19",
-      "pos": 12.2,
-      "clicks": 0,
-      "impr": 4
-     },
-     {
-      "d": "2026-11-20",
-      "pos": 49.8,
-      "clicks": 0,
-      "impr": 4
-     },
-     {
-      "d": "2026-11-21",
-      "pos": 13.9,
-      "clicks": 0,
-      "impr": 8
-     },
-     {
-      "d": "2026-11-22",
-      "pos": 14.7,
-      "clicks": 0,
-      "impr": 6
-     },
-     {
-      "d": "2026-11-23",
-      "pos": 12.9,
-      "clicks": 0,
-      "impr": 13
-     },
-     {
-      "d": "2026-11-24",
-      "pos": 14.3,
-      "clicks": 0,
-      "impr": 6
-     },
-     {
-      "d": "2026-11-25",
-      "pos": 13.4,
-      "clicks": 0,
-      "impr": 9
-     },
-     {
-      "d": "2026-11-26",
-      "pos": 12.0,
-      "clicks": 0,
-      "impr": 5
-     },
-     {
-      "d": "2026-11-27",
-      "pos": 12.8,
-      "clicks": 0,
-      "impr": 6
-     },
-     {
-      "d": "2026-11-28",
-      "pos": 12.9,
-      "clicks": 0,
-      "impr": 10
-     },
-     {
-      "d": "2026-11-29",
-      "pos": 12.6,
-      "clicks": 0,
-      "impr": 5
-     },
-     {
-      "d": "2026-11-30",
-      "pos": 13.1,
-      "clicks": 0,
-      "impr": 15
-     },
-     {
-      "d": "2026-12-01",
-      "pos": 13.8,
-      "clicks": 0,
-      "impr": 12
      }
     ]
    },
@@ -8618,13 +8618,6 @@
    "label": "wegovy injection (reverted to legacy)",
    "live": "2026-09-28",
    "series": [
-    {
-     "d": "2026-09-02",
-     "clicks": 38,
-     "impr": 3154,
-     "ctr": 1.2,
-     "pos": 13.1
-    },
     {
      "d": "2026-09-03",
      "clicks": 21,
@@ -9254,213 +9247,630 @@
      "impr": 0,
      "ctr": 0.0,
      "pos": 0.0
+    },
+    {
+     "d": "2026-12-02",
+     "clicks": 0,
+     "impr": 2,
+     "ctr": 0.0,
+     "pos": 2.0
     }
    ],
    "queries": [
     {
-     "q": "wegovy injections cost",
-     "clicks": 8,
-     "impr": 23,
-     "ctr": 34.8,
-     "pos": 30.7,
-     "prev": {
-      "clicks": 4,
-      "impr": 50,
-      "ctr": 8.0,
-      "pos": 11.2
-     }
-    },
-    {
-     "q": "wegovy 1mg in stock",
-     "clicks": 8,
-     "impr": 20,
-     "ctr": 40.0,
-     "pos": 10.3,
-     "prev": {
-      "clicks": 4,
-      "impr": 58,
-      "ctr": 6.9,
-      "pos": 8.8
-     }
-    },
-    {
      "q": "simple online pharmacy wegovy",
-     "clicks": 7,
-     "impr": 114,
-     "ctr": 6.1,
-     "pos": 6.8,
+     "clicks": 6,
+     "impr": 94,
+     "ctr": 6.4,
+     "pos": 5.2,
      "prev": {
       "clicks": 33,
-      "impr": 294,
-      "ctr": 11.2,
-      "pos": 1.4
-     }
-    },
-    {
-     "q": "wegovy injection price",
-     "clicks": 7,
-     "impr": 85,
-     "ctr": 8.2,
-     "pos": 23.0,
-     "prev": {
-      "clicks": 4,
-      "impr": 601,
-      "ctr": 0.7,
-      "pos": 10.0
-     }
-    },
-    {
-     "q": "wegovy injection cost",
-     "clicks": 6,
-     "impr": 50,
-     "ctr": 12.0,
-     "pos": 23.4,
-     "prev": {
-      "clicks": 3,
-      "impr": 200,
-      "ctr": 1.5,
-      "pos": 12.4
-     }
-    },
-    {
-     "q": "wegovy cost per month",
-     "clicks": 5,
-     "impr": 106,
-     "ctr": 4.7,
-     "pos": 18.9,
-     "prev": {
-      "clicks": 4,
-      "impr": 275,
-      "ctr": 1.5,
-      "pos": 9.8
+      "impr": 304,
+      "ctr": 10.9,
+      "pos": 2.3
      }
     },
     {
      "q": "simple online pharmacy wegovy prices",
      "clicks": 5,
-     "impr": 46,
-     "ctr": 10.9,
-     "pos": 1.4,
+     "impr": 39,
+     "ctr": 12.8,
+     "pos": 1.5,
      "prev": {
-      "clicks": 17,
+      "clicks": 15,
       "impr": 117,
-      "ctr": 14.5,
-      "pos": 1.7
+      "ctr": 12.8,
+      "pos": 1.6
      }
     },
     {
-     "q": "wegovy in stock near me",
+     "q": "wegovy 1mg in stock",
      "clicks": 5,
-     "impr": 42,
-     "ctr": 11.9,
-     "pos": 12.8,
-     "prev": {
-      "clicks": 6,
-      "impr": 128,
-      "ctr": 4.7,
-      "pos": 10.8
-     }
-    },
-    {
-     "q": "price of wegovy",
-     "clicks": 5,
-     "impr": 41,
-     "ctr": 12.2,
-     "pos": 30.7,
-     "prev": {
-      "clicks": 3,
-      "impr": 154,
-      "ctr": 1.9,
-      "pos": 10.6
-     }
-    },
-    {
-     "q": "wegovy 5mg",
-     "clicks": 5,
-     "impr": 40,
-     "ctr": 12.5,
-     "pos": 17.8,
-     "prev": {
-      "clicks": 5,
-      "impr": 146,
-      "ctr": 3.4,
-      "pos": 10.6
-     }
-    },
-    {
-     "q": "wegovy monthly cost",
-     "clicks": 5,
-     "impr": 29,
-     "ctr": 17.2,
-     "pos": 29.8,
-     "prev": {
-      "clicks": 2,
-      "impr": 59,
-      "ctr": 3.4,
-      "pos": 20.5
-     }
-    },
-    {
-     "q": "wegovy cost",
-     "clicks": 4,
-     "impr": 206,
-     "ctr": 1.9,
-     "pos": 15.2,
+     "impr": 15,
+     "ctr": 33.3,
+     "pos": 10.1,
      "prev": {
       "clicks": 7,
-      "impr": 679,
-      "ctr": 1.0,
-      "pos": 10.1
+      "impr": 63,
+      "ctr": 11.1,
+      "pos": 9.0
      }
     },
     {
      "q": "wegovy online",
      "clicks": 4,
-     "impr": 99,
-     "ctr": 4.0,
-     "pos": 33.3,
+     "impr": 95,
+     "ctr": 4.2,
+     "pos": 33.9,
      "prev": {
       "clicks": 3,
-      "impr": 389,
+      "impr": 374,
       "ctr": 0.8,
-      "pos": 16.1
+      "pos": 16.3
      }
     },
     {
-     "q": "cost of wegovy",
+     "q": "wegovy injection cost",
      "clicks": 4,
-     "impr": 58,
-     "ctr": 6.9,
-     "pos": 26.4,
+     "impr": 40,
+     "ctr": 10.0,
+     "pos": 24.4,
      "prev": {
-      "clicks": 7,
-      "impr": 150,
-      "ctr": 4.7,
-      "pos": 9.9
+      "clicks": 5,
+      "impr": 207,
+      "ctr": 2.4,
+      "pos": 12.8
      }
     },
     {
-     "q": "wegovy 2.4 mg price",
+     "q": "wegovy in stock near me",
      "clicks": 4,
      "impr": 39,
      "ctr": 10.3,
-     "pos": 30.7,
+     "pos": 12.7,
+     "prev": {
+      "clicks": 7,
+      "impr": 127,
+      "ctr": 5.5,
+      "pos": 10.9
+     }
+    },
+    {
+     "q": "wegovy 0.25 in stock",
+     "clicks": 4,
+     "impr": 21,
+     "ctr": 19.0,
+     "pos": 20.3,
+     "prev": {
+      "clicks": 4,
+      "impr": 40,
+      "ctr": 10.0,
+      "pos": 13.1
+     }
+    },
+    {
+     "q": "wegovy cost per month",
+     "clicks": 3,
+     "impr": 93,
+     "ctr": 3.2,
+     "pos": 20.4,
+     "prev": {
+      "clicks": 6,
+      "impr": 284,
+      "ctr": 2.1,
+      "pos": 9.7
+     }
+    },
+    {
+     "q": "wegovy injection price",
+     "clicks": 3,
+     "impr": 72,
+     "ctr": 4.2,
+     "pos": 25.1,
+     "prev": {
+      "clicks": 8,
+      "impr": 541,
+      "ctr": 1.5,
+      "pos": 10.0
+     }
+    },
+    {
+     "q": "wegovy simple online pharmacy",
+     "clicks": 3,
+     "impr": 53,
+     "ctr": 5.7,
+     "pos": 7.1,
+     "prev": {
+      "clicks": 18,
+      "impr": 121,
+      "ctr": 14.9,
+      "pos": 2.6
+     }
+    },
+    {
+     "q": "wegovy 5mg",
+     "clicks": 3,
+     "impr": 34,
+     "ctr": 8.8,
+     "pos": 19.2,
+     "prev": {
+      "clicks": 7,
+      "impr": 149,
+      "ctr": 4.7,
+      "pos": 10.6
+     }
+    },
+    {
+     "q": "wegovy monthly cost",
+     "clicks": 3,
+     "impr": 24,
+     "ctr": 12.5,
+     "pos": 32.7,
+     "prev": {
+      "clicks": 4,
+      "impr": 64,
+      "ctr": 6.2,
+      "pos": 20.1
+     }
+    },
+    {
+     "q": "wegovy near me",
+     "clicks": 3,
+     "impr": 21,
+     "ctr": 14.3,
+     "pos": 19.6,
+     "prev": {
+      "clicks": 5,
+      "impr": 97,
+      "ctr": 5.2,
+      "pos": 13.6
+     }
+    },
+    {
+     "q": "wegovy injections cost",
+     "clicks": 3,
+     "impr": 14,
+     "ctr": 21.4,
+     "pos": 34.5,
+     "prev": {
+      "clicks": 9,
+      "impr": 59,
+      "ctr": 15.3,
+      "pos": 13.2
+     }
+    },
+    {
+     "q": "wegovy 0.5 mg in stock",
+     "clicks": 3,
+     "impr": 13,
+     "ctr": 23.1,
+     "pos": 13.2,
      "prev": {
       "clicks": 3,
-      "impr": 129,
-      "ctr": 2.3,
-      "pos": 13.4
+      "impr": 34,
+      "ctr": 8.8,
+      "pos": 11.9
      }
     }
    ],
    "kwseries": {
-    "simple online pharmacy wegovy": [
+    "simple online pharmacy wegovy prices": [
      {
-      "d": "2026-09-02",
-      "pos": 1.0,
-      "clicks": 7,
-      "impr": 15
+      "d": "2026-09-03",
+      "pos": 1.5,
+      "clicks": 1,
+      "impr": 2
      },
+     {
+      "d": "2026-09-04",
+      "pos": 1.0,
+      "clicks": 3,
+      "impr": 8
+     },
+     {
+      "d": "2026-09-05",
+      "pos": 1.0,
+      "clicks": 2,
+      "impr": 3
+     },
+     {
+      "d": "2026-09-06",
+      "pos": 1.0,
+      "clicks": 0,
+      "impr": 5
+     },
+     {
+      "d": "2026-09-07",
+      "pos": 1.0,
+      "clicks": 2,
+      "impr": 5
+     },
+     {
+      "d": "2026-09-08",
+      "pos": 1.0,
+      "clicks": 0,
+      "impr": 5
+     },
+     {
+      "d": "2026-09-09",
+      "pos": 1.0,
+      "clicks": 1,
+      "impr": 3
+     },
+     {
+      "d": "2026-09-10",
+      "pos": 1.0,
+      "clicks": 0,
+      "impr": 2
+     },
+     {
+      "d": "2026-09-11",
+      "pos": 1.0,
+      "clicks": 2,
+      "impr": 2
+     },
+     {
+      "d": "2026-09-12",
+      "pos": 1.0,
+      "clicks": 1,
+      "impr": 2
+     },
+     {
+      "d": "2026-09-13",
+      "pos": 1.0,
+      "clicks": 2,
+      "impr": 7
+     },
+     {
+      "d": "2026-09-14",
+      "pos": 1.0,
+      "clicks": 3,
+      "impr": 4
+     },
+     {
+      "d": "2026-09-15",
+      "pos": 1.0,
+      "clicks": 1,
+      "impr": 5
+     },
+     {
+      "d": "2026-09-16",
+      "pos": 1.0,
+      "clicks": 1,
+      "impr": 3
+     },
+     {
+      "d": "2026-09-17",
+      "pos": 1.0,
+      "clicks": 0,
+      "impr": 4
+     },
+     {
+      "d": "2026-09-18",
+      "pos": 1.0,
+      "clicks": 3,
+      "impr": 3
+     },
+     {
+      "d": "2026-09-19",
+      "pos": 1.0,
+      "clicks": 4,
+      "impr": 5
+     },
+     {
+      "d": "2026-09-20",
+      "pos": 1.0,
+      "clicks": 1,
+      "impr": 6
+     },
+     {
+      "d": "2026-09-21",
+      "pos": 1.0,
+      "clicks": 3,
+      "impr": 7
+     },
+     {
+      "d": "2026-09-22",
+      "pos": 1.1,
+      "clicks": 4,
+      "impr": 7
+     },
+     {
+      "d": "2026-09-23",
+      "pos": 1.2,
+      "clicks": 6,
+      "impr": 12
+     },
+     {
+      "d": "2026-09-24",
+      "pos": 1.3,
+      "clicks": 0,
+      "impr": 6
+     },
+     {
+      "d": "2026-09-25",
+      "pos": 1.0,
+      "clicks": 0,
+      "impr": 1
+     },
+     {
+      "d": "2026-09-26",
+      "pos": 1.7,
+      "clicks": 0,
+      "impr": 3
+     },
+     {
+      "d": "2026-09-27",
+      "pos": 1.2,
+      "clicks": 1,
+      "impr": 4
+     },
+     {
+      "d": "2026-09-28",
+      "pos": 1.3,
+      "clicks": 1,
+      "impr": 3
+     },
+     {
+      "d": "2026-09-29",
+      "pos": 1.2,
+      "clicks": 0,
+      "impr": 5
+     },
+     {
+      "d": "2026-09-30",
+      "pos": 1.4,
+      "clicks": 2,
+      "impr": 7
+     },
+     {
+      "d": "2026-10-01",
+      "pos": 1.7,
+      "clicks": 1,
+      "impr": 3
+     },
+     {
+      "d": "2026-10-02",
+      "pos": 1.8,
+      "clicks": 0,
+      "impr": 6
+     },
+     {
+      "d": "2026-10-03",
+      "pos": 1.2,
+      "clicks": 3,
+      "impr": 5
+     },
+     {
+      "d": "2026-10-04",
+      "pos": 1.9,
+      "clicks": 2,
+      "impr": 9
+     },
+     {
+      "d": "2026-10-05",
+      "pos": 2.0,
+      "clicks": 2,
+      "impr": 7
+     },
+     {
+      "d": "2026-10-06",
+      "pos": 2.0,
+      "clicks": 0,
+      "impr": 4
+     },
+     {
+      "d": "2026-10-07",
+      "pos": 2.0,
+      "clicks": 0,
+      "impr": 2
+     },
+     {
+      "d": "2026-10-08",
+      "pos": 1.7,
+      "clicks": 1,
+      "impr": 6
+     },
+     {
+      "d": "2026-10-09",
+      "pos": 1.5,
+      "clicks": 0,
+      "impr": 2
+     },
+     {
+      "d": "2026-10-10",
+      "pos": 2.0,
+      "clicks": 1,
+      "impr": 4
+     },
+     {
+      "d": "2026-10-11",
+      "pos": 2.0,
+      "clicks": 0,
+      "impr": 1
+     },
+     {
+      "d": "2026-10-12",
+      "pos": 2.0,
+      "clicks": 1,
+      "impr": 2
+     },
+     {
+      "d": "2026-10-13",
+      "pos": 1.6,
+      "clicks": 1,
+      "impr": 5
+     },
+     {
+      "d": "2026-10-14",
+      "pos": 1.0,
+      "clicks": 1,
+      "impr": 2
+     },
+     {
+      "d": "2026-10-15",
+      "pos": 2.0,
+      "clicks": 1,
+      "impr": 5
+     },
+     {
+      "d": "2026-10-16",
+      "pos": 2.0,
+      "clicks": 0,
+      "impr": 1
+     },
+     {
+      "d": "2026-10-17",
+      "pos": 1.8,
+      "clicks": 1,
+      "impr": 4
+     },
+     {
+      "d": "2026-10-18",
+      "pos": 1.5,
+      "clicks": 0,
+      "impr": 2
+     },
+     {
+      "d": "2026-10-20",
+      "pos": 1.7,
+      "clicks": 1,
+      "impr": 6
+     },
+     {
+      "d": "2026-10-21",
+      "pos": 2.0,
+      "clicks": 0,
+      "impr": 2
+     },
+     {
+      "d": "2026-10-22",
+      "pos": 2.0,
+      "clicks": 1,
+      "impr": 4
+     },
+     {
+      "d": "2026-10-23",
+      "pos": 2.0,
+      "clicks": 0,
+      "impr": 3
+     },
+     {
+      "d": "2026-10-24",
+      "pos": 2.0,
+      "clicks": 0,
+      "impr": 3
+     },
+     {
+      "d": "2026-10-25",
+      "pos": 1.9,
+      "clicks": 1,
+      "impr": 7
+     },
+     {
+      "d": "2026-10-26",
+      "pos": 1.8,
+      "clicks": 1,
+      "impr": 5
+     },
+     {
+      "d": "2026-10-27",
+      "pos": 2.0,
+      "clicks": 0,
+      "impr": 2
+     },
+     {
+      "d": "2026-10-28",
+      "pos": 2.0,
+      "clicks": 0,
+      "impr": 5
+     },
+     {
+      "d": "2026-10-29",
+      "pos": 2.0,
+      "clicks": 1,
+      "impr": 6
+     },
+     {
+      "d": "2026-10-30",
+      "pos": 2.0,
+      "clicks": 0,
+      "impr": 2
+     },
+     {
+      "d": "2026-10-31",
+      "pos": 1.5,
+      "clicks": 0,
+      "impr": 4
+     },
+     {
+      "d": "2026-11-01",
+      "pos": 1.0,
+      "clicks": 1,
+      "impr": 8
+     },
+     {
+      "d": "2026-11-02",
+      "pos": 1.0,
+      "clicks": 2,
+      "impr": 13
+     },
+     {
+      "d": "2026-11-03",
+      "pos": 1.0,
+      "clicks": 0,
+      "impr": 7
+     },
+     {
+      "d": "2026-11-04",
+      "pos": 1.2,
+      "clicks": 0,
+      "impr": 5
+     },
+     {
+      "d": "2026-11-05",
+      "pos": 1.0,
+      "clicks": 2,
+      "impr": 4
+     },
+     {
+      "d": "2026-11-06",
+      "pos": 1.0,
+      "clicks": 0,
+      "impr": 1
+     },
+     {
+      "d": "2026-11-07",
+      "pos": 1.0,
+      "clicks": 1,
+      "impr": 4
+     },
+     {
+      "d": "2026-11-08",
+      "pos": 1.0,
+      "clicks": 1,
+      "impr": 8
+     },
+     {
+      "d": "2026-11-09",
+      "pos": 1.0,
+      "clicks": 1,
+      "impr": 6
+     },
+     {
+      "d": "2026-11-10",
+      "pos": 2.8,
+      "clicks": 0,
+      "impr": 10
+     },
+     {
+      "d": "2026-11-14",
+      "pos": 1.0,
+      "clicks": 0,
+      "impr": 1
+     }
+    ],
+    "simple online pharmacy wegovy": [
      {
       "d": "2026-09-03",
       "pos": 1.0,
@@ -9930,670 +10340,6 @@
       "impr": 6
      }
     ],
-    "wegovy injections cost": [
-     {
-      "d": "2026-09-05",
-      "pos": 15.0,
-      "clicks": 0,
-      "impr": 6
-     },
-     {
-      "d": "2026-09-07",
-      "pos": 13.3,
-      "clicks": 0,
-      "impr": 7
-     },
-     {
-      "d": "2026-09-09",
-      "pos": 13.8,
-      "clicks": 0,
-      "impr": 4
-     },
-     {
-      "d": "2026-09-10",
-      "pos": 13.7,
-      "clicks": 0,
-      "impr": 3
-     },
-     {
-      "d": "2026-09-11",
-      "pos": 13.5,
-      "clicks": 0,
-      "impr": 2
-     },
-     {
-      "d": "2026-09-12",
-      "pos": 14.3,
-      "clicks": 0,
-      "impr": 6
-     },
-     {
-      "d": "2026-09-13",
-      "pos": 15.4,
-      "clicks": 0,
-      "impr": 5
-     },
-     {
-      "d": "2026-09-14",
-      "pos": 14.4,
-      "clicks": 0,
-      "impr": 5
-     },
-     {
-      "d": "2026-09-17",
-      "pos": 10.0,
-      "clicks": 0,
-      "impr": 2
-     },
-     {
-      "d": "2026-09-18",
-      "pos": 11.1,
-      "clicks": 0,
-      "impr": 11
-     },
-     {
-      "d": "2026-09-19",
-      "pos": 13.0,
-      "clicks": 0,
-      "impr": 2
-     },
-     {
-      "d": "2026-09-20",
-      "pos": 13.0,
-      "clicks": 0,
-      "impr": 3
-     },
-     {
-      "d": "2026-09-22",
-      "pos": 13.7,
-      "clicks": 0,
-      "impr": 3
-     },
-     {
-      "d": "2026-09-25",
-      "pos": 12.5,
-      "clicks": 0,
-      "impr": 2
-     },
-     {
-      "d": "2026-09-26",
-      "pos": 12.8,
-      "clicks": 0,
-      "impr": 4
-     },
-     {
-      "d": "2026-10-01",
-      "pos": 12.0,
-      "clicks": 0,
-      "impr": 2
-     },
-     {
-      "d": "2026-10-06",
-      "pos": 6.0,
-      "clicks": 0,
-      "impr": 2
-     },
-     {
-      "d": "2026-10-08",
-      "pos": 11.5,
-      "clicks": 0,
-      "impr": 2
-     },
-     {
-      "d": "2026-10-13",
-      "pos": 12.7,
-      "clicks": 0,
-      "impr": 3
-     },
-     {
-      "d": "2026-10-15",
-      "pos": 13.0,
-      "clicks": 0,
-      "impr": 2
-     },
-     {
-      "d": "2026-10-16",
-      "pos": 11.5,
-      "clicks": 0,
-      "impr": 2
-     },
-     {
-      "d": "2026-10-17",
-      "pos": 11.0,
-      "clicks": 0,
-      "impr": 2
-     },
-     {
-      "d": "2026-10-19",
-      "pos": 12.4,
-      "clicks": 0,
-      "impr": 5
-     },
-     {
-      "d": "2026-10-21",
-      "pos": 11.0,
-      "clicks": 0,
-      "impr": 3
-     },
-     {
-      "d": "2026-10-22",
-      "pos": 11.1,
-      "clicks": 0,
-      "impr": 9
-     },
-     {
-      "d": "2026-10-23",
-      "pos": 11.8,
-      "clicks": 0,
-      "impr": 5
-     },
-     {
-      "d": "2026-10-24",
-      "pos": 11.5,
-      "clicks": 0,
-      "impr": 2
-     },
-     {
-      "d": "2026-10-25",
-      "pos": 6.5,
-      "clicks": 0,
-      "impr": 2
-     },
-     {
-      "d": "2026-10-26",
-      "pos": 12.5,
-      "clicks": 0,
-      "impr": 2
-     },
-     {
-      "d": "2026-10-27",
-      "pos": 11.5,
-      "clicks": 0,
-      "impr": 2
-     },
-     {
-      "d": "2026-10-29",
-      "pos": 11.5,
-      "clicks": 0,
-      "impr": 2
-     },
-     {
-      "d": "2026-10-30",
-      "pos": 9.0,
-      "clicks": 0,
-      "impr": 1
-     },
-     {
-      "d": "2026-10-31",
-      "pos": 11.0,
-      "clicks": 2,
-      "impr": 2
-     },
-     {
-      "d": "2026-11-01",
-      "pos": 11.0,
-      "clicks": 1,
-      "impr": 1
-     },
-     {
-      "d": "2026-11-02",
-      "pos": 11.0,
-      "clicks": 1,
-      "impr": 1
-     },
-     {
-      "d": "2026-11-03",
-      "pos": 24.8,
-      "clicks": 5,
-      "impr": 9
-     },
-     {
-      "d": "2026-11-04",
-      "pos": 11.0,
-      "clicks": 1,
-      "impr": 1
-     },
-     {
-      "d": "2026-11-05",
-      "pos": 11.6,
-      "clicks": 2,
-      "impr": 5
-     },
-     {
-      "d": "2026-11-06",
-      "pos": 62.5,
-      "clicks": 0,
-      "impr": 2
-     },
-     {
-      "d": "2026-11-07",
-      "pos": 39.8,
-      "clicks": 0,
-      "impr": 4
-     },
-     {
-      "d": "2026-11-08",
-      "pos": 65.0,
-      "clicks": 0,
-      "impr": 2
-     }
-    ],
-    "wegovy injection price": [
-     {
-      "d": "2026-09-02",
-      "pos": 10.2,
-      "clicks": 0,
-      "impr": 4
-     },
-     {
-      "d": "2026-09-03",
-      "pos": 12.5,
-      "clicks": 1,
-      "impr": 4
-     },
-     {
-      "d": "2026-09-04",
-      "pos": 14.0,
-      "clicks": 0,
-      "impr": 5
-     },
-     {
-      "d": "2026-09-05",
-      "pos": 14.0,
-      "clicks": 0,
-      "impr": 9
-     },
-     {
-      "d": "2026-09-06",
-      "pos": 13.2,
-      "clicks": 0,
-      "impr": 9
-     },
-     {
-      "d": "2026-09-07",
-      "pos": 12.0,
-      "clicks": 0,
-      "impr": 11
-     },
-     {
-      "d": "2026-09-08",
-      "pos": 13.6,
-      "clicks": 0,
-      "impr": 9
-     },
-     {
-      "d": "2026-09-09",
-      "pos": 13.0,
-      "clicks": 0,
-      "impr": 14
-     },
-     {
-      "d": "2026-09-10",
-      "pos": 13.0,
-      "clicks": 0,
-      "impr": 4
-     },
-     {
-      "d": "2026-09-11",
-      "pos": 14.2,
-      "clicks": 0,
-      "impr": 5
-     },
-     {
-      "d": "2026-09-12",
-      "pos": 14.1,
-      "clicks": 0,
-      "impr": 8
-     },
-     {
-      "d": "2026-09-13",
-      "pos": 14.0,
-      "clicks": 0,
-      "impr": 3
-     },
-     {
-      "d": "2026-09-14",
-      "pos": 13.5,
-      "clicks": 0,
-      "impr": 10
-     },
-     {
-      "d": "2026-09-15",
-      "pos": 13.6,
-      "clicks": 0,
-      "impr": 10
-     },
-     {
-      "d": "2026-09-16",
-      "pos": 12.9,
-      "clicks": 0,
-      "impr": 12
-     },
-     {
-      "d": "2026-09-17",
-      "pos": 12.6,
-      "clicks": 0,
-      "impr": 5
-     },
-     {
-      "d": "2026-09-18",
-      "pos": 11.6,
-      "clicks": 0,
-      "impr": 14
-     },
-     {
-      "d": "2026-09-19",
-      "pos": 14.0,
-      "clicks": 0,
-      "impr": 2
-     },
-     {
-      "d": "2026-09-20",
-      "pos": 14.5,
-      "clicks": 0,
-      "impr": 8
-     },
-     {
-      "d": "2026-09-21",
-      "pos": 13.9,
-      "clicks": 0,
-      "impr": 7
-     },
-     {
-      "d": "2026-09-22",
-      "pos": 13.8,
-      "clicks": 0,
-      "impr": 11
-     },
-     {
-      "d": "2026-09-23",
-      "pos": 14.2,
-      "clicks": 0,
-      "impr": 8
-     },
-     {
-      "d": "2026-09-24",
-      "pos": 14.9,
-      "clicks": 0,
-      "impr": 16
-     },
-     {
-      "d": "2026-09-25",
-      "pos": 11.2,
-      "clicks": 0,
-      "impr": 5
-     },
-     {
-      "d": "2026-09-26",
-      "pos": 13.5,
-      "clicks": 0,
-      "impr": 8
-     },
-     {
-      "d": "2026-09-27",
-      "pos": 13.8,
-      "clicks": 0,
-      "impr": 6
-     },
-     {
-      "d": "2026-09-28",
-      "pos": 11.7,
-      "clicks": 0,
-      "impr": 11
-     },
-     {
-      "d": "2026-09-29",
-      "pos": 10.9,
-      "clicks": 0,
-      "impr": 38
-     },
-     {
-      "d": "2026-09-30",
-      "pos": 10.1,
-      "clicks": 0,
-      "impr": 55
-     },
-     {
-      "d": "2026-10-01",
-      "pos": 10.5,
-      "clicks": 0,
-      "impr": 48
-     },
-     {
-      "d": "2026-10-02",
-      "pos": 10.2,
-      "clicks": 0,
-      "impr": 39
-     },
-     {
-      "d": "2026-10-03",
-      "pos": 10.5,
-      "clicks": 0,
-      "impr": 58
-     },
-     {
-      "d": "2026-10-04",
-      "pos": 10.2,
-      "clicks": 1,
-      "impr": 71
-     },
-     {
-      "d": "2026-10-05",
-      "pos": 10.6,
-      "clicks": 0,
-      "impr": 73
-     },
-     {
-      "d": "2026-10-06",
-      "pos": 9.4,
-      "clicks": 0,
-      "impr": 49
-     },
-     {
-      "d": "2026-10-07",
-      "pos": 10.5,
-      "clicks": 0,
-      "impr": 66
-     },
-     {
-      "d": "2026-10-08",
-      "pos": 10.8,
-      "clicks": 0,
-      "impr": 52
-     },
-     {
-      "d": "2026-10-09",
-      "pos": 10.3,
-      "clicks": 0,
-      "impr": 33
-     },
-     {
-      "d": "2026-10-10",
-      "pos": 9.3,
-      "clicks": 0,
-      "impr": 41
-     },
-     {
-      "d": "2026-10-11",
-      "pos": 8.9,
-      "clicks": 0,
-      "impr": 44
-     },
-     {
-      "d": "2026-10-12",
-      "pos": 9.9,
-      "clicks": 0,
-      "impr": 37
-     },
-     {
-      "d": "2026-10-13",
-      "pos": 11.0,
-      "clicks": 0,
-      "impr": 5
-     },
-     {
-      "d": "2026-10-14",
-      "pos": 10.8,
-      "clicks": 0,
-      "impr": 9
-     },
-     {
-      "d": "2026-10-15",
-      "pos": 12.8,
-      "clicks": 0,
-      "impr": 12
-     },
-     {
-      "d": "2026-10-16",
-      "pos": 6.0,
-      "clicks": 0,
-      "impr": 4
-     },
-     {
-      "d": "2026-10-17",
-      "pos": 10.1,
-      "clicks": 0,
-      "impr": 7
-     },
-     {
-      "d": "2026-10-18",
-      "pos": 9.8,
-      "clicks": 0,
-      "impr": 20
-     },
-     {
-      "d": "2026-10-19",
-      "pos": 11.4,
-      "clicks": 0,
-      "impr": 16
-     },
-     {
-      "d": "2026-10-20",
-      "pos": 10.1,
-      "clicks": 0,
-      "impr": 11
-     },
-     {
-      "d": "2026-10-21",
-      "pos": 10.4,
-      "clicks": 0,
-      "impr": 17
-     },
-     {
-      "d": "2026-10-22",
-      "pos": 9.8,
-      "clicks": 1,
-      "impr": 17
-     },
-     {
-      "d": "2026-10-23",
-      "pos": 3.1,
-      "clicks": 0,
-      "impr": 17
-     },
-     {
-      "d": "2026-10-24",
-      "pos": 8.1,
-      "clicks": 0,
-      "impr": 9
-     },
-     {
-      "d": "2026-10-25",
-      "pos": 4.3,
-      "clicks": 0,
-      "impr": 12
-     },
-     {
-      "d": "2026-10-26",
-      "pos": 10.7,
-      "clicks": 0,
-      "impr": 11
-     },
-     {
-      "d": "2026-10-27",
-      "pos": 11.5,
-      "clicks": 0,
-      "impr": 4
-     },
-     {
-      "d": "2026-10-28",
-      "pos": 14.2,
-      "clicks": 0,
-      "impr": 11
-     },
-     {
-      "d": "2026-10-29",
-      "pos": 10.8,
-      "clicks": 0,
-      "impr": 5
-     },
-     {
-      "d": "2026-10-31",
-      "pos": 13.2,
-      "clicks": 1,
-      "impr": 5
-     },
-     {
-      "d": "2026-11-01",
-      "pos": 16.3,
-      "clicks": 1,
-      "impr": 7
-     },
-     {
-      "d": "2026-11-02",
-      "pos": 14.3,
-      "clicks": 1,
-      "impr": 7
-     },
-     {
-      "d": "2026-11-03",
-      "pos": 11.6,
-      "clicks": 4,
-      "impr": 13
-     },
-     {
-      "d": "2026-11-04",
-      "pos": 17.2,
-      "clicks": 2,
-      "impr": 6
-     },
-     {
-      "d": "2026-11-05",
-      "pos": 27.5,
-      "clicks": 1,
-      "impr": 13
-     },
-     {
-      "d": "2026-11-06",
-      "pos": 29.1,
-      "clicks": 0,
-      "impr": 8
-     },
-     {
-      "d": "2026-11-07",
-      "pos": 33.9,
-      "clicks": 0,
-      "impr": 11
-     },
-     {
-      "d": "2026-11-08",
-      "pos": 21.2,
-      "clicks": 0,
-      "impr": 13
-     },
-     {
-      "d": "2026-11-09",
-      "pos": 14.8,
-      "clicks": 0,
-      "impr": 13
-     },
-     {
-      "d": "2026-11-10",
-      "pos": 34.2,
-      "clicks": 0,
-      "impr": 8
-     }
-    ],
     "wegovy 1mg in stock": [
      {
       "d": "2026-09-03",
@@ -10795,12 +10541,6 @@
      }
     ],
     "wegovy injection cost": [
-     {
-      "d": "2026-09-02",
-      "pos": 11.1,
-      "clicks": 0,
-      "impr": 11
-     },
      {
       "d": "2026-09-03",
       "pos": 9.7,
@@ -11191,6 +10931,422 @@
       "clicks": 0,
       "impr": 2
      }
+    ],
+    "wegovy online": [
+     {
+      "d": "2026-09-03",
+      "pos": 14.3,
+      "clicks": 0,
+      "impr": 13
+     },
+     {
+      "d": "2026-09-04",
+      "pos": 16.5,
+      "clicks": 0,
+      "impr": 6
+     },
+     {
+      "d": "2026-09-05",
+      "pos": 17.5,
+      "clicks": 0,
+      "impr": 10
+     },
+     {
+      "d": "2026-09-06",
+      "pos": 17.7,
+      "clicks": 0,
+      "impr": 14
+     },
+     {
+      "d": "2026-09-07",
+      "pos": 15.3,
+      "clicks": 0,
+      "impr": 20
+     },
+     {
+      "d": "2026-09-08",
+      "pos": 16.9,
+      "clicks": 1,
+      "impr": 17
+     },
+     {
+      "d": "2026-09-09",
+      "pos": 15.5,
+      "clicks": 0,
+      "impr": 23
+     },
+     {
+      "d": "2026-09-10",
+      "pos": 15.5,
+      "clicks": 0,
+      "impr": 16
+     },
+     {
+      "d": "2026-09-11",
+      "pos": 13.0,
+      "clicks": 0,
+      "impr": 9
+     },
+     {
+      "d": "2026-09-12",
+      "pos": 16.1,
+      "clicks": 0,
+      "impr": 22
+     },
+     {
+      "d": "2026-09-13",
+      "pos": 16.8,
+      "clicks": 1,
+      "impr": 15
+     },
+     {
+      "d": "2026-09-14",
+      "pos": 15.8,
+      "clicks": 0,
+      "impr": 16
+     },
+     {
+      "d": "2026-09-15",
+      "pos": 14.8,
+      "clicks": 0,
+      "impr": 17
+     },
+     {
+      "d": "2026-09-16",
+      "pos": 14.2,
+      "clicks": 0,
+      "impr": 18
+     },
+     {
+      "d": "2026-09-17",
+      "pos": 15.4,
+      "clicks": 0,
+      "impr": 5
+     },
+     {
+      "d": "2026-09-20",
+      "pos": 17.2,
+      "clicks": 1,
+      "impr": 5
+     },
+     {
+      "d": "2026-09-21",
+      "pos": 17.1,
+      "clicks": 0,
+      "impr": 14
+     },
+     {
+      "d": "2026-09-22",
+      "pos": 17.3,
+      "clicks": 0,
+      "impr": 23
+     },
+     {
+      "d": "2026-09-23",
+      "pos": 17.2,
+      "clicks": 0,
+      "impr": 25
+     },
+     {
+      "d": "2026-09-24",
+      "pos": 17.3,
+      "clicks": 0,
+      "impr": 23
+     },
+     {
+      "d": "2026-09-25",
+      "pos": 15.7,
+      "clicks": 0,
+      "impr": 13
+     },
+     {
+      "d": "2026-09-26",
+      "pos": 15.2,
+      "clicks": 0,
+      "impr": 8
+     },
+     {
+      "d": "2026-09-27",
+      "pos": 17.7,
+      "clicks": 0,
+      "impr": 9
+     },
+     {
+      "d": "2026-09-28",
+      "pos": 11.9,
+      "clicks": 0,
+      "impr": 20
+     },
+     {
+      "d": "2026-09-29",
+      "pos": 7.9,
+      "clicks": 0,
+      "impr": 21
+     },
+     {
+      "d": "2026-09-30",
+      "pos": 7.9,
+      "clicks": 1,
+      "impr": 30
+     },
+     {
+      "d": "2026-10-01",
+      "pos": 13.4,
+      "clicks": 1,
+      "impr": 12
+     },
+     {
+      "d": "2026-10-02",
+      "pos": 16.0,
+      "clicks": 0,
+      "impr": 12
+     },
+     {
+      "d": "2026-10-03",
+      "pos": 14.7,
+      "clicks": 0,
+      "impr": 22
+     },
+     {
+      "d": "2026-10-04",
+      "pos": 14.5,
+      "clicks": 0,
+      "impr": 11
+     },
+     {
+      "d": "2026-10-05",
+      "pos": 13.3,
+      "clicks": 0,
+      "impr": 19
+     },
+     {
+      "d": "2026-10-06",
+      "pos": 17.2,
+      "clicks": 0,
+      "impr": 14
+     },
+     {
+      "d": "2026-10-07",
+      "pos": 17.5,
+      "clicks": 0,
+      "impr": 16
+     },
+     {
+      "d": "2026-10-08",
+      "pos": 18.2,
+      "clicks": 0,
+      "impr": 13
+     },
+     {
+      "d": "2026-10-09",
+      "pos": 18.6,
+      "clicks": 0,
+      "impr": 11
+     },
+     {
+      "d": "2026-10-10",
+      "pos": 18.8,
+      "clicks": 0,
+      "impr": 9
+     },
+     {
+      "d": "2026-10-11",
+      "pos": 16.7,
+      "clicks": 0,
+      "impr": 13
+     },
+     {
+      "d": "2026-10-12",
+      "pos": 17.1,
+      "clicks": 0,
+      "impr": 13
+     },
+     {
+      "d": "2026-10-13",
+      "pos": 11.0,
+      "clicks": 0,
+      "impr": 10
+     },
+     {
+      "d": "2026-10-14",
+      "pos": 16.2,
+      "clicks": 0,
+      "impr": 15
+     },
+     {
+      "d": "2026-10-15",
+      "pos": 13.8,
+      "clicks": 0,
+      "impr": 18
+     },
+     {
+      "d": "2026-10-16",
+      "pos": 17.8,
+      "clicks": 0,
+      "impr": 9
+     },
+     {
+      "d": "2026-10-17",
+      "pos": 16.2,
+      "clicks": 0,
+      "impr": 16
+     },
+     {
+      "d": "2026-10-18",
+      "pos": 20.0,
+      "clicks": 0,
+      "impr": 12
+     },
+     {
+      "d": "2026-10-19",
+      "pos": 14.2,
+      "clicks": 0,
+      "impr": 24
+     },
+     {
+      "d": "2026-10-20",
+      "pos": 12.8,
+      "clicks": 0,
+      "impr": 12
+     },
+     {
+      "d": "2026-10-21",
+      "pos": 16.2,
+      "clicks": 0,
+      "impr": 15
+     },
+     {
+      "d": "2026-10-22",
+      "pos": 16.6,
+      "clicks": 0,
+      "impr": 17
+     },
+     {
+      "d": "2026-10-23",
+      "pos": 14.6,
+      "clicks": 0,
+      "impr": 10
+     },
+     {
+      "d": "2026-10-24",
+      "pos": 15.1,
+      "clicks": 0,
+      "impr": 17
+     },
+     {
+      "d": "2026-10-25",
+      "pos": 13.5,
+      "clicks": 0,
+      "impr": 24
+     },
+     {
+      "d": "2026-10-26",
+      "pos": 14.6,
+      "clicks": 0,
+      "impr": 10
+     },
+     {
+      "d": "2026-10-27",
+      "pos": 17.9,
+      "clicks": 0,
+      "impr": 15
+     },
+     {
+      "d": "2026-10-28",
+      "pos": 18.8,
+      "clicks": 0,
+      "impr": 12
+     },
+     {
+      "d": "2026-10-29",
+      "pos": 19.0,
+      "clicks": 0,
+      "impr": 6
+     },
+     {
+      "d": "2026-10-30",
+      "pos": 17.7,
+      "clicks": 0,
+      "impr": 6
+     },
+     {
+      "d": "2026-10-31",
+      "pos": 18.0,
+      "clicks": 0,
+      "impr": 10
+     },
+     {
+      "d": "2026-11-01",
+      "pos": 17.0,
+      "clicks": 2,
+      "impr": 13
+     },
+     {
+      "d": "2026-11-02",
+      "pos": 19.0,
+      "clicks": 1,
+      "impr": 10
+     },
+     {
+      "d": "2026-11-03",
+      "pos": 20.0,
+      "clicks": 0,
+      "impr": 4
+     },
+     {
+      "d": "2026-11-04",
+      "pos": 19.4,
+      "clicks": 2,
+      "impr": 11
+     },
+     {
+      "d": "2026-11-05",
+      "pos": 20.7,
+      "clicks": 2,
+      "impr": 10
+     },
+     {
+      "d": "2026-11-06",
+      "pos": 37.2,
+      "clicks": 0,
+      "impr": 12
+     },
+     {
+      "d": "2026-11-07",
+      "pos": 30.8,
+      "clicks": 0,
+      "impr": 15
+     },
+     {
+      "d": "2026-11-08",
+      "pos": 29.2,
+      "clicks": 0,
+      "impr": 15
+     },
+     {
+      "d": "2026-11-09",
+      "pos": 42.7,
+      "clicks": 0,
+      "impr": 13
+     },
+     {
+      "d": "2026-11-12",
+      "pos": 80.8,
+      "clicks": 0,
+      "impr": 4
+     },
+     {
+      "d": "2026-11-13",
+      "pos": 45.3,
+      "clicks": 0,
+      "impr": 11
+     },
+     {
+      "d": "2026-11-14",
+      "pos": 18.5,
+      "clicks": 0,
+      "impr": 4
+     }
     ]
    },
    "health": {
@@ -11201,7 +11357,7 @@
     "h1": "Wegovy Pens",
     "h2n": 23,
     "faqs": 28,
-    "wc": 4018,
+    "wc": 4031,
     "schema": [
      "AggregateRating",
      "Answer",
@@ -11221,13 +11377,6 @@
    "label": "omeprazole",
    "live": null,
    "series": [
-    {
-     "d": "2026-09-02",
-     "clicks": 1,
-     "impr": 823,
-     "ctr": 0.12,
-     "pos": 9.9
-    },
     {
      "d": "2026-09-03",
      "clicks": 2,
@@ -11857,6 +12006,13 @@
      "impr": 414,
      "ctr": 0.0,
      "pos": 11.8
+    },
+    {
+     "d": "2026-12-02",
+     "clicks": 1,
+     "impr": 413,
+     "ctr": 0.24,
+     "pos": 11.5
     }
    ],
    "queries": [
@@ -11868,7 +12024,7 @@
      "pos": 8.4,
      "prev": {
       "clicks": 1,
-      "impr": 664,
+      "impr": 655,
       "ctr": 0.2,
       "pos": 7.4
      }
@@ -11876,14 +12032,14 @@
     {
      "q": "buy omeprazole online",
      "clicks": 2,
-     "impr": 406,
+     "impr": 402,
      "ctr": 0.5,
-     "pos": 6.8,
+     "pos": 7.0,
      "prev": {
       "clicks": 0,
-      "impr": 354,
+      "impr": 355,
       "ctr": 0.0,
-      "pos": 4.5
+      "pos": 4.3
      }
     },
     {
@@ -11894,46 +12050,72 @@
      "pos": 6.2,
      "prev": {
       "clicks": 1,
-      "impr": 365,
+      "impr": 360,
       "ctr": 0.3,
-      "pos": 6.6
+      "pos": 6.7
+     }
+    },
+    {
+     "q": "buy zantac",
+     "clicks": 2,
+     "impr": 93,
+     "ctr": 2.2,
+     "pos": 3.3,
+     "prev": {
+      "clicks": 0,
+      "impr": 94,
+      "ctr": 0.0,
+      "pos": 6.8
      }
     },
     {
      "q": "omeprazole online pharmacy",
      "clicks": 2,
-     "impr": 65,
-     "ctr": 3.1,
-     "pos": 3.0,
+     "impr": 60,
+     "ctr": 3.3,
+     "pos": 2.9,
      "prev": {
       "clicks": 1,
-      "impr": 57,
-      "ctr": 1.8,
+      "impr": 62,
+      "ctr": 1.6,
       "pos": 3.3
      }
     },
     {
      "q": "omeprazole uk",
      "clicks": 1,
-     "impr": 207,
+     "impr": 212,
      "ctr": 0.5,
      "pos": 17.2,
      "prev": {
       "clicks": 0,
-      "impr": 269,
+      "impr": 263,
       "ctr": 0.0,
       "pos": 10.7
      }
     },
     {
+     "q": "where can i buy omeprazole 10mg tablets",
+     "clicks": 1,
+     "impr": 143,
+     "ctr": 0.7,
+     "pos": 7.4,
+     "prev": {
+      "clicks": 1,
+      "impr": 139,
+      "ctr": 0.7,
+      "pos": 6.6
+     }
+    },
+    {
      "q": "omeprazole price uk",
      "clicks": 1,
-     "impr": 113,
+     "impr": 112,
      "ctr": 0.9,
      "pos": 7.2,
      "prev": {
       "clicks": 1,
-      "impr": 136,
+      "impr": 134,
       "ctr": 0.7,
       "pos": 6.7
      }
@@ -11941,66 +12123,53 @@
     {
      "q": "omeprazole 20 mg price",
      "clicks": 1,
-     "impr": 95,
+     "impr": 93,
      "ctr": 1.1,
      "pos": 8.3,
      "prev": {
       "clicks": 0,
-      "impr": 97,
+      "impr": 96,
       "ctr": 0.0,
       "pos": 8.2
      }
     },
     {
-     "q": "buy zantac",
+     "q": "order omeprazole online",
      "clicks": 1,
-     "impr": 90,
-     "ctr": 1.1,
-     "pos": 3.6,
+     "impr": 81,
+     "ctr": 1.2,
+     "pos": 4.7,
      "prev": {
       "clicks": 0,
-      "impr": 91,
+      "impr": 74,
       "ctr": 0.0,
-      "pos": 6.8
+      "pos": 4.1
      }
     },
     {
      "q": "omeprazole for sale uk",
      "clicks": 1,
-     "impr": 74,
-     "ctr": 1.4,
-     "pos": 6.8,
+     "impr": 75,
+     "ctr": 1.3,
+     "pos": 6.9,
      "prev": {
       "clicks": 0,
-      "impr": 64,
+      "impr": 66,
       "ctr": 0.0,
       "pos": 6.5
      }
     },
     {
-     "q": "order omeprazole online",
-     "clicks": 1,
-     "impr": 74,
-     "ctr": 1.4,
-     "pos": 4.6,
-     "prev": {
-      "clicks": 0,
-      "impr": 77,
-      "ctr": 0.0,
-      "pos": 4.2
-     }
-    },
-    {
      "q": "omeprazole where to buy",
      "clicks": 1,
-     "impr": 46,
-     "ctr": 2.2,
-     "pos": 8.8,
+     "impr": 43,
+     "ctr": 2.3,
+     "pos": 8.6,
      "prev": {
       "clicks": 0,
-      "impr": 60,
+      "impr": 61,
       "ctr": 0.0,
-      "pos": 8.3
+      "pos": 8.5
      }
     },
     {
@@ -12017,24 +12186,11 @@
      }
     },
     {
-     "q": "omeprazole online uk",
-     "clicks": 1,
-     "impr": 33,
-     "ctr": 3.0,
-     "pos": 5.3,
-     "prev": {
-      "clicks": 2,
-      "impr": 28,
-      "ctr": 7.1,
-      "pos": 5.4
-     }
-    },
-    {
      "q": "omeprazole 20 mg buy online",
      "clicks": 1,
-     "impr": 26,
-     "ctr": 3.8,
-     "pos": 6.6,
+     "impr": 27,
+     "ctr": 3.7,
+     "pos": 6.7,
      "prev": {
       "clicks": 2,
       "impr": 14,
@@ -12043,21 +12199,21 @@
      }
     },
     {
-     "q": "can you buy omeprazole online",
+     "q": "omeprazole online uk",
      "clicks": 1,
-     "impr": 17,
-     "ctr": 5.9,
-     "pos": 4.2
+     "impr": 27,
+     "ctr": 3.7,
+     "pos": 5.3,
+     "prev": {
+      "clicks": 2,
+      "impr": 35,
+      "ctr": 5.7,
+      "pos": 5.3
+     }
     }
    ],
    "kwseries": {
     "buy omeprazole online": [
-     {
-      "d": "2026-09-02",
-      "pos": 4.1,
-      "clicks": 0,
-      "impr": 19
-     },
      {
       "d": "2026-09-03",
       "pos": 4.1,
@@ -12597,15 +12753,15 @@
       "pos": 8.2,
       "clicks": 0,
       "impr": 18
+     },
+     {
+      "d": "2026-12-02",
+      "pos": 5.9,
+      "clicks": 0,
+      "impr": 16
      }
     ],
     "buy omeprazole": [
-     {
-      "d": "2026-09-02",
-      "pos": 7.4,
-      "clicks": 0,
-      "impr": 30
-     },
      {
       "d": "2026-09-03",
       "pos": 7.5,
@@ -13145,15 +13301,15 @@
       "pos": 8.2,
       "clicks": 0,
       "impr": 27
+     },
+     {
+      "d": "2026-12-02",
+      "pos": 7.4,
+      "clicks": 0,
+      "impr": 17
      }
     ],
     "buy omeprazole uk": [
-     {
-      "d": "2026-09-02",
-      "pos": 3.8,
-      "clicks": 0,
-      "impr": 14
-     },
      {
       "d": "2026-09-03",
       "pos": 6.5,
@@ -13693,548 +13849,12 @@
       "pos": 8.9,
       "clicks": 0,
       "impr": 9
-     }
-    ],
-    "omeprazole uk": [
-     {
-      "d": "2026-09-02",
-      "pos": 10.8,
-      "clicks": 0,
-      "impr": 10
      },
      {
-      "d": "2026-09-03",
-      "pos": 11.3,
-      "clicks": 0,
-      "impr": 13
-     },
-     {
-      "d": "2026-09-04",
-      "pos": 10.7,
-      "clicks": 0,
-      "impr": 13
-     },
-     {
-      "d": "2026-09-05",
-      "pos": 11.8,
-      "clicks": 1,
-      "impr": 18
-     },
-     {
-      "d": "2026-09-06",
-      "pos": 12.4,
+      "d": "2026-12-02",
+      "pos": 7.1,
       "clicks": 0,
       "impr": 11
-     },
-     {
-      "d": "2026-09-07",
-      "pos": 12.9,
-      "clicks": 0,
-      "impr": 21
-     },
-     {
-      "d": "2026-09-08",
-      "pos": 13.8,
-      "clicks": 0,
-      "impr": 11
-     },
-     {
-      "d": "2026-09-09",
-      "pos": 13.6,
-      "clicks": 0,
-      "impr": 11
-     },
-     {
-      "d": "2026-09-10",
-      "pos": 10.7,
-      "clicks": 0,
-      "impr": 9
-     },
-     {
-      "d": "2026-09-11",
-      "pos": 14.4,
-      "clicks": 0,
-      "impr": 8
-     },
-     {
-      "d": "2026-09-12",
-      "pos": 15.2,
-      "clicks": 0,
-      "impr": 5
-     },
-     {
-      "d": "2026-09-13",
-      "pos": 13.7,
-      "clicks": 0,
-      "impr": 9
-     },
-     {
-      "d": "2026-09-14",
-      "pos": 13.4,
-      "clicks": 0,
-      "impr": 10
-     },
-     {
-      "d": "2026-09-15",
-      "pos": 14.5,
-      "clicks": 0,
-      "impr": 8
-     },
-     {
-      "d": "2026-09-16",
-      "pos": 11.4,
-      "clicks": 1,
-      "impr": 14
-     },
-     {
-      "d": "2026-09-17",
-      "pos": 10.8,
-      "clicks": 0,
-      "impr": 10
-     },
-     {
-      "d": "2026-09-18",
-      "pos": 10.1,
-      "clicks": 0,
-      "impr": 8
-     },
-     {
-      "d": "2026-09-19",
-      "pos": 11.8,
-      "clicks": 0,
-      "impr": 11
-     },
-     {
-      "d": "2026-09-20",
-      "pos": 19.0,
-      "clicks": 0,
-      "impr": 2
-     },
-     {
-      "d": "2026-09-21",
-      "pos": 13.5,
-      "clicks": 0,
-      "impr": 13
-     },
-     {
-      "d": "2026-09-22",
-      "pos": 12.9,
-      "clicks": 0,
-      "impr": 24
-     },
-     {
-      "d": "2026-09-23",
-      "pos": 14.6,
-      "clicks": 0,
-      "impr": 16
-     },
-     {
-      "d": "2026-09-24",
-      "pos": 13.6,
-      "clicks": 0,
-      "impr": 9
-     },
-     {
-      "d": "2026-09-25",
-      "pos": 11.1,
-      "clicks": 0,
-      "impr": 11
-     },
-     {
-      "d": "2026-09-26",
-      "pos": 13.6,
-      "clicks": 0,
-      "impr": 18
-     },
-     {
-      "d": "2026-09-27",
-      "pos": 12.7,
-      "clicks": 0,
-      "impr": 20
-     },
-     {
-      "d": "2026-09-28",
-      "pos": 12.6,
-      "clicks": 0,
-      "impr": 12
-     },
-     {
-      "d": "2026-09-29",
-      "pos": 12.5,
-      "clicks": 0,
-      "impr": 11
-     },
-     {
-      "d": "2026-09-30",
-      "pos": 13.0,
-      "clicks": 0,
-      "impr": 7
-     },
-     {
-      "d": "2026-10-01",
-      "pos": 14.1,
-      "clicks": 0,
-      "impr": 7
-     },
-     {
-      "d": "2026-10-02",
-      "pos": 13.6,
-      "clicks": 0,
-      "impr": 5
-     },
-     {
-      "d": "2026-10-03",
-      "pos": 11.6,
-      "clicks": 0,
-      "impr": 11
-     },
-     {
-      "d": "2026-10-04",
-      "pos": 14.8,
-      "clicks": 0,
-      "impr": 4
-     },
-     {
-      "d": "2026-10-05",
-      "pos": 14.0,
-      "clicks": 0,
-      "impr": 10
-     },
-     {
-      "d": "2026-10-06",
-      "pos": 12.1,
-      "clicks": 0,
-      "impr": 10
-     },
-     {
-      "d": "2026-10-07",
-      "pos": 10.5,
-      "clicks": 0,
-      "impr": 14
-     },
-     {
-      "d": "2026-10-08",
-      "pos": 10.1,
-      "clicks": 0,
-      "impr": 12
-     },
-     {
-      "d": "2026-10-09",
-      "pos": 10.7,
-      "clicks": 0,
-      "impr": 10
-     },
-     {
-      "d": "2026-10-10",
-      "pos": 10.6,
-      "clicks": 0,
-      "impr": 5
-     },
-     {
-      "d": "2026-10-11",
-      "pos": 11.2,
-      "clicks": 0,
-      "impr": 10
-     },
-     {
-      "d": "2026-10-12",
-      "pos": 11.9,
-      "clicks": 0,
-      "impr": 7
-     },
-     {
-      "d": "2026-10-13",
-      "pos": 11.1,
-      "clicks": 0,
-      "impr": 9
-     },
-     {
-      "d": "2026-10-14",
-      "pos": 10.5,
-      "clicks": 0,
-      "impr": 11
-     },
-     {
-      "d": "2026-10-15",
-      "pos": 10.2,
-      "clicks": 0,
-      "impr": 16
-     },
-     {
-      "d": "2026-10-16",
-      "pos": 8.8,
-      "clicks": 0,
-      "impr": 14
-     },
-     {
-      "d": "2026-10-17",
-      "pos": 9.1,
-      "clicks": 0,
-      "impr": 13
-     },
-     {
-      "d": "2026-10-18",
-      "pos": 9.8,
-      "clicks": 0,
-      "impr": 6
-     },
-     {
-      "d": "2026-10-19",
-      "pos": 11.0,
-      "clicks": 0,
-      "impr": 12
-     },
-     {
-      "d": "2026-10-20",
-      "pos": 10.8,
-      "clicks": 0,
-      "impr": 9
-     },
-     {
-      "d": "2026-10-21",
-      "pos": 9.8,
-      "clicks": 0,
-      "impr": 17
-     },
-     {
-      "d": "2026-10-22",
-      "pos": 10.4,
-      "clicks": 0,
-      "impr": 13
-     },
-     {
-      "d": "2026-10-23",
-      "pos": 9.2,
-      "clicks": 0,
-      "impr": 6
-     },
-     {
-      "d": "2026-10-24",
-      "pos": 10.9,
-      "clicks": 0,
-      "impr": 9
-     },
-     {
-      "d": "2026-10-25",
-      "pos": 10.4,
-      "clicks": 0,
-      "impr": 10
-     },
-     {
-      "d": "2026-10-26",
-      "pos": 11.5,
-      "clicks": 0,
-      "impr": 8
-     },
-     {
-      "d": "2026-10-27",
-      "pos": 10.2,
-      "clicks": 0,
-      "impr": 8
-     },
-     {
-      "d": "2026-10-28",
-      "pos": 12.8,
-      "clicks": 0,
-      "impr": 4
-     },
-     {
-      "d": "2026-10-29",
-      "pos": 13.0,
-      "clicks": 0,
-      "impr": 3
-     },
-     {
-      "d": "2026-10-30",
-      "pos": 8.6,
-      "clicks": 0,
-      "impr": 7
-     },
-     {
-      "d": "2026-10-31",
-      "pos": 10.6,
-      "clicks": 0,
-      "impr": 9
-     },
-     {
-      "d": "2026-11-01",
-      "pos": 13.0,
-      "clicks": 0,
-      "impr": 2
-     },
-     {
-      "d": "2026-11-02",
-      "pos": 14.2,
-      "clicks": 0,
-      "impr": 5
-     },
-     {
-      "d": "2026-11-03",
-      "pos": 19.0,
-      "clicks": 0,
-      "impr": 4
-     },
-     {
-      "d": "2026-11-04",
-      "pos": 19.0,
-      "clicks": 0,
-      "impr": 5
-     },
-     {
-      "d": "2026-11-05",
-      "pos": 11.5,
-      "clicks": 0,
-      "impr": 4
-     },
-     {
-      "d": "2026-11-07",
-      "pos": 14.0,
-      "clicks": 0,
-      "impr": 3
-     },
-     {
-      "d": "2026-11-08",
-      "pos": 32.5,
-      "clicks": 0,
-      "impr": 4
-     },
-     {
-      "d": "2026-11-09",
-      "pos": 22.7,
-      "clicks": 0,
-      "impr": 9
-     },
-     {
-      "d": "2026-11-10",
-      "pos": 16.5,
-      "clicks": 0,
-      "impr": 4
-     },
-     {
-      "d": "2026-11-11",
-      "pos": 16.0,
-      "clicks": 0,
-      "impr": 4
-     },
-     {
-      "d": "2026-11-12",
-      "pos": 17.0,
-      "clicks": 0,
-      "impr": 8
-     },
-     {
-      "d": "2026-11-13",
-      "pos": 20.2,
-      "clicks": 0,
-      "impr": 6
-     },
-     {
-      "d": "2026-11-14",
-      "pos": 19.4,
-      "clicks": 0,
-      "impr": 8
-     },
-     {
-      "d": "2026-11-15",
-      "pos": 19.0,
-      "clicks": 0,
-      "impr": 3
-     },
-     {
-      "d": "2026-11-16",
-      "pos": 24.2,
-      "clicks": 0,
-      "impr": 8
-     },
-     {
-      "d": "2026-11-17",
-      "pos": 23.2,
-      "clicks": 0,
-      "impr": 6
-     },
-     {
-      "d": "2026-11-18",
-      "pos": 15.9,
-      "clicks": 0,
-      "impr": 8
-     },
-     {
-      "d": "2026-11-19",
-      "pos": 22.0,
-      "clicks": 0,
-      "impr": 8
-     },
-     {
-      "d": "2026-11-20",
-      "pos": 20.6,
-      "clicks": 0,
-      "impr": 9
-     },
-     {
-      "d": "2026-11-21",
-      "pos": 15.0,
-      "clicks": 0,
-      "impr": 4
-     },
-     {
-      "d": "2026-11-22",
-      "pos": 9.5,
-      "clicks": 0,
-      "impr": 13
-     },
-     {
-      "d": "2026-11-23",
-      "pos": 12.6,
-      "clicks": 0,
-      "impr": 12
-     },
-     {
-      "d": "2026-11-24",
-      "pos": 11.8,
-      "clicks": 0,
-      "impr": 8
-     },
-     {
-      "d": "2026-11-25",
-      "pos": 13.1,
-      "clicks": 0,
-      "impr": 11
-     },
-     {
-      "d": "2026-11-26",
-      "pos": 15.9,
-      "clicks": 1,
-      "impr": 12
-     },
-     {
-      "d": "2026-11-27",
-      "pos": 22.4,
-      "clicks": 0,
-      "impr": 11
-     },
-     {
-      "d": "2026-11-28",
-      "pos": 17.6,
-      "clicks": 0,
-      "impr": 10
-     },
-     {
-      "d": "2026-11-29",
-      "pos": 13.1,
-      "clicks": 0,
-      "impr": 7
-     },
-     {
-      "d": "2026-11-30",
-      "pos": 14.0,
-      "clicks": 0,
-      "impr": 10
-     },
-     {
-      "d": "2026-12-01",
-      "pos": 16.0,
-      "clicks": 0,
-      "impr": 8
      }
     ],
     "omeprazole online pharmacy": [
@@ -14621,6 +14241,356 @@
       "pos": 2.0,
       "clicks": 0,
       "impr": 6
+     },
+     {
+      "d": "2026-12-02",
+      "pos": 2.0,
+      "clicks": 0,
+      "impr": 2
+     }
+    ],
+    "buy zantac": [
+     {
+      "d": "2026-10-06",
+      "pos": 12.0,
+      "clicks": 0,
+      "impr": 2
+     },
+     {
+      "d": "2026-10-07",
+      "pos": 10.0,
+      "clicks": 0,
+      "impr": 6
+     },
+     {
+      "d": "2026-10-08",
+      "pos": 8.6,
+      "clicks": 0,
+      "impr": 5
+     },
+     {
+      "d": "2026-10-09",
+      "pos": 7.5,
+      "clicks": 0,
+      "impr": 2
+     },
+     {
+      "d": "2026-10-10",
+      "pos": 8.7,
+      "clicks": 0,
+      "impr": 3
+     },
+     {
+      "d": "2026-10-11",
+      "pos": 7.5,
+      "clicks": 0,
+      "impr": 2
+     },
+     {
+      "d": "2026-10-12",
+      "pos": 7.0,
+      "clicks": 0,
+      "impr": 4
+     },
+     {
+      "d": "2026-10-13",
+      "pos": 8.5,
+      "clicks": 0,
+      "impr": 2
+     },
+     {
+      "d": "2026-10-14",
+      "pos": 7.7,
+      "clicks": 0,
+      "impr": 3
+     },
+     {
+      "d": "2026-10-15",
+      "pos": 7.2,
+      "clicks": 0,
+      "impr": 5
+     },
+     {
+      "d": "2026-10-16",
+      "pos": 7.0,
+      "clicks": 0,
+      "impr": 3
+     },
+     {
+      "d": "2026-10-17",
+      "pos": 7.5,
+      "clicks": 0,
+      "impr": 2
+     },
+     {
+      "d": "2026-10-18",
+      "pos": 7.2,
+      "clicks": 0,
+      "impr": 4
+     },
+     {
+      "d": "2026-10-19",
+      "pos": 7.0,
+      "clicks": 0,
+      "impr": 2
+     },
+     {
+      "d": "2026-10-20",
+      "pos": 6.2,
+      "clicks": 0,
+      "impr": 5
+     },
+     {
+      "d": "2026-10-21",
+      "pos": 8.0,
+      "clicks": 0,
+      "impr": 4
+     },
+     {
+      "d": "2026-10-22",
+      "pos": 7.5,
+      "clicks": 0,
+      "impr": 6
+     },
+     {
+      "d": "2026-10-23",
+      "pos": 16.0,
+      "clicks": 0,
+      "impr": 1
+     },
+     {
+      "d": "2026-10-24",
+      "pos": 10.8,
+      "clicks": 0,
+      "impr": 4
+     },
+     {
+      "d": "2026-10-25",
+      "pos": 4.0,
+      "clicks": 0,
+      "impr": 2
+     },
+     {
+      "d": "2026-10-26",
+      "pos": 4.3,
+      "clicks": 0,
+      "impr": 6
+     },
+     {
+      "d": "2026-10-27",
+      "pos": 3.0,
+      "clicks": 0,
+      "impr": 2
+     },
+     {
+      "d": "2026-10-28",
+      "pos": 5.0,
+      "clicks": 0,
+      "impr": 2
+     },
+     {
+      "d": "2026-10-29",
+      "pos": 3.0,
+      "clicks": 0,
+      "impr": 2
+     },
+     {
+      "d": "2026-10-30",
+      "pos": 1.0,
+      "clicks": 0,
+      "impr": 4
+     },
+     {
+      "d": "2026-10-31",
+      "pos": 5.0,
+      "clicks": 0,
+      "impr": 4
+     },
+     {
+      "d": "2026-11-01",
+      "pos": 2.0,
+      "clicks": 0,
+      "impr": 2
+     },
+     {
+      "d": "2026-11-02",
+      "pos": 1.0,
+      "clicks": 0,
+      "impr": 2
+     },
+     {
+      "d": "2026-11-03",
+      "pos": 7.3,
+      "clicks": 0,
+      "impr": 3
+     },
+     {
+      "d": "2026-11-04",
+      "pos": 1.0,
+      "clicks": 0,
+      "impr": 2
+     },
+     {
+      "d": "2026-11-05",
+      "pos": 2.3,
+      "clicks": 0,
+      "impr": 3
+     },
+     {
+      "d": "2026-11-06",
+      "pos": 7.5,
+      "clicks": 0,
+      "impr": 2
+     },
+     {
+      "d": "2026-11-07",
+      "pos": 3.7,
+      "clicks": 0,
+      "impr": 3
+     },
+     {
+      "d": "2026-11-08",
+      "pos": 2.5,
+      "clicks": 0,
+      "impr": 2
+     },
+     {
+      "d": "2026-11-10",
+      "pos": 3.5,
+      "clicks": 0,
+      "impr": 2
+     },
+     {
+      "d": "2026-11-11",
+      "pos": 1.0,
+      "clicks": 0,
+      "impr": 2
+     },
+     {
+      "d": "2026-11-12",
+      "pos": 4.0,
+      "clicks": 0,
+      "impr": 7
+     },
+     {
+      "d": "2026-11-13",
+      "pos": 1.0,
+      "clicks": 0,
+      "impr": 3
+     },
+     {
+      "d": "2026-11-14",
+      "pos": 3.5,
+      "clicks": 0,
+      "impr": 2
+     },
+     {
+      "d": "2026-11-15",
+      "pos": 1.0,
+      "clicks": 0,
+      "impr": 2
+     },
+     {
+      "d": "2026-11-16",
+      "pos": 1.0,
+      "clicks": 0,
+      "impr": 2
+     },
+     {
+      "d": "2026-11-17",
+      "pos": 3.0,
+      "clicks": 0,
+      "impr": 4
+     },
+     {
+      "d": "2026-11-18",
+      "pos": 1.0,
+      "clicks": 0,
+      "impr": 2
+     },
+     {
+      "d": "2026-11-19",
+      "pos": 4.7,
+      "clicks": 0,
+      "impr": 3
+     },
+     {
+      "d": "2026-11-20",
+      "pos": 8.0,
+      "clicks": 0,
+      "impr": 2
+     },
+     {
+      "d": "2026-11-21",
+      "pos": 4.5,
+      "clicks": 0,
+      "impr": 4
+     },
+     {
+      "d": "2026-11-22",
+      "pos": 3.5,
+      "clicks": 0,
+      "impr": 6
+     },
+     {
+      "d": "2026-11-23",
+      "pos": 2.2,
+      "clicks": 0,
+      "impr": 5
+     },
+     {
+      "d": "2026-11-24",
+      "pos": 9.3,
+      "clicks": 0,
+      "impr": 3
+     },
+     {
+      "d": "2026-11-25",
+      "pos": 5.9,
+      "clicks": 0,
+      "impr": 9
+     },
+     {
+      "d": "2026-11-26",
+      "pos": 1.0,
+      "clicks": 0,
+      "impr": 2
+     },
+     {
+      "d": "2026-11-27",
+      "pos": 2.0,
+      "clicks": 0,
+      "impr": 3
+     },
+     {
+      "d": "2026-11-28",
+      "pos": 1.0,
+      "clicks": 0,
+      "impr": 2
+     },
+     {
+      "d": "2026-11-29",
+      "pos": 1.0,
+      "clicks": 0,
+      "impr": 3
+     },
+     {
+      "d": "2026-11-30",
+      "pos": 7.0,
+      "clicks": 1,
+      "impr": 3
+     },
+     {
+      "d": "2026-12-01",
+      "pos": 1.0,
+      "clicks": 0,
+      "impr": 4
+     },
+     {
+      "d": "2026-12-02",
+      "pos": 1.0,
+      "clicks": 1,
+      "impr": 6
      }
     ]
    },
@@ -14652,13 +14622,6 @@
    "label": "zyban",
    "live": null,
    "series": [
-    {
-     "d": "2026-09-02",
-     "clicks": 0,
-     "impr": 646,
-     "ctr": 0.0,
-     "pos": 9.8
-    },
     {
      "d": "2026-09-03",
      "clicks": 1,
@@ -15288,83 +15251,90 @@
      "impr": 795,
      "ctr": 0.13,
      "pos": 8.3
+    },
+    {
+     "d": "2026-12-02",
+     "clicks": 2,
+     "impr": 838,
+     "ctr": 0.24,
+     "pos": 7.6
     }
    ],
    "queries": [
     {
      "q": "zyban online",
      "clicks": 4,
-     "impr": 96,
-     "ctr": 4.2,
+     "impr": 94,
+     "ctr": 4.3,
      "pos": 5.1,
      "prev": {
       "clicks": 5,
-      "impr": 194,
+      "impr": 192,
       "ctr": 2.6,
-      "pos": 3.8
-     }
-    },
-    {
-     "q": "buy bupropion online uk",
-     "clicks": 2,
-     "impr": 45,
-     "ctr": 4.4,
-     "pos": 8.2,
-     "prev": {
-      "clicks": 1,
-      "impr": 41,
-      "ctr": 2.4,
-      "pos": 6.0
+      "pos": 3.9
      }
     },
     {
      "q": "zyban",
-     "clicks": 1,
-     "impr": 10253,
+     "clicks": 3,
+     "impr": 10524,
      "ctr": 0.0,
-     "pos": 8.9,
+     "pos": 8.8,
      "prev": {
       "clicks": 11,
-      "impr": 11714,
+      "impr": 11470,
       "ctr": 0.1,
       "pos": 9.2
      }
     },
     {
+     "q": "buy bupropion online uk",
+     "clicks": 2,
+     "impr": 43,
+     "ctr": 4.7,
+     "pos": 8.5,
+     "prev": {
+      "clicks": 1,
+      "impr": 41,
+      "ctr": 2.4,
+      "pos": 5.6
+     }
+    },
+    {
      "q": "zyban uk",
      "clicks": 1,
-     "impr": 239,
+     "impr": 245,
      "ctr": 0.4,
-     "pos": 16.6,
+     "pos": 16.5,
      "prev": {
-      "clicks": 5,
-      "impr": 457,
-      "ctr": 1.1,
-      "pos": 8.9
+      "clicks": 4,
+      "impr": 440,
+      "ctr": 0.9,
+      "pos": 9.1
      }
     },
     {
      "q": "buy zyban online uk",
      "clicks": 1,
-     "impr": 130,
+     "impr": 132,
      "ctr": 0.8,
      "pos": 6.7,
      "prev": {
       "clicks": 0,
-      "impr": 170,
+      "impr": 167,
       "ctr": 0.0,
-      "pos": 4.0
+      "pos": 3.9
      }
     },
     {
      "q": "zyban buy uk",
      "clicks": 1,
-     "impr": 39,
-     "ctr": 2.6,
-     "pos": 6.1,
+     "impr": 40,
+     "ctr": 2.5,
+     "pos": 6.0,
      "prev": {
       "clicks": 0,
-      "impr": 60,
+      "impr": 59,
       "ctr": 0.0,
       "pos": 5.2
      }
@@ -15385,14 +15355,14 @@
     {
      "q": "zyban uk buy",
      "clicks": 1,
-     "impr": 26,
-     "ctr": 3.8,
-     "pos": 5.5,
+     "impr": 25,
+     "ctr": 4.0,
+     "pos": 5.7,
      "prev": {
       "clicks": 0,
-      "impr": 55,
+      "impr": 53,
       "ctr": 0.0,
-      "pos": 4.8
+      "pos": 3.9
      }
     },
     {
@@ -15405,9 +15375,9 @@
     {
      "q": "bupropion buy",
      "clicks": 0,
-     "impr": 32,
+     "impr": 34,
      "ctr": 0.0,
-     "pos": 13.9,
+     "pos": 14.1,
      "prev": {
       "clicks": 0,
       "impr": 31,
@@ -15431,7 +15401,7 @@
     {
      "q": "bupropion online",
      "clicks": 0,
-     "impr": 21,
+     "impr": 23,
      "ctr": 0.0,
      "pos": 15.0,
      "prev": {
@@ -15444,27 +15414,27 @@
     {
      "q": "bupropion buy online uk",
      "clicks": 0,
-     "impr": 12,
+     "impr": 10,
      "ctr": 0.0,
-     "pos": 6.9,
+     "pos": 8.1,
      "prev": {
       "clicks": 0,
       "impr": 18,
       "ctr": 0.0,
-      "pos": 6.0
+      "pos": 5.1
      }
     },
     {
      "q": "bupropion uk buy",
      "clicks": 0,
-     "impr": 10,
+     "impr": 7,
      "ctr": 0.0,
-     "pos": 6.0,
+     "pos": 8.1,
      "prev": {
       "clicks": 0,
-      "impr": 15,
+      "impr": 18,
       "ctr": 0.0,
-      "pos": 5.2
+      "pos": 4.5
      }
     },
     {
@@ -15483,12 +15453,6 @@
    ],
    "kwseries": {
     "buy zyban online uk": [
-     {
-      "d": "2026-09-02",
-      "pos": 4.8,
-      "clicks": 0,
-      "impr": 4
-     },
      {
       "d": "2026-09-03",
       "pos": 4.5,
@@ -16022,15 +15986,15 @@
       "pos": 4.7,
       "clicks": 0,
       "impr": 3
+     },
+     {
+      "d": "2026-12-02",
+      "pos": 6.0,
+      "clicks": 0,
+      "impr": 6
      }
     ],
     "zyban": [
-     {
-      "d": "2026-09-02",
-      "pos": 9.6,
-      "clicks": 0,
-      "impr": 451
-     },
      {
       "d": "2026-09-03",
       "pos": 9.4,
@@ -16570,6 +16534,12 @@
       "pos": 8.2,
       "clicks": 1,
       "impr": 558
+     },
+     {
+      "d": "2026-12-02",
+      "pos": 7.4,
+      "clicks": 2,
+      "impr": 620
      }
     ],
     "zyban uk": [
@@ -17076,15 +17046,15 @@
       "pos": 11.1,
       "clicks": 0,
       "impr": 8
+     },
+     {
+      "d": "2026-12-02",
+      "pos": 12.2,
+      "clicks": 0,
+      "impr": 9
      }
     ],
     "zyban online": [
-     {
-      "d": "2026-09-02",
-      "pos": 3.0,
-      "clicks": 0,
-      "impr": 2
-     },
      {
       "d": "2026-09-06",
       "pos": 3.5,
@@ -17558,6 +17528,12 @@
       "pos": 4.2,
       "clicks": 0,
       "impr": 4
+     },
+     {
+      "d": "2026-12-02",
+      "pos": 5.0,
+      "clicks": 0,
+      "impr": 2
      }
     ],
     "buy bupropion online uk": [
@@ -17927,13 +17903,6 @@
    "label": "malarone",
    "live": null,
    "series": [
-    {
-     "d": "2026-09-02",
-     "clicks": 1,
-     "impr": 457,
-     "ctr": 0.22,
-     "pos": 11.1
-    },
     {
      "d": "2026-09-03",
      "clicks": 7,
@@ -18563,96 +18532,129 @@
      "impr": 338,
      "ctr": 1.78,
      "pos": 8.9
+    },
+    {
+     "d": "2026-12-02",
+     "clicks": 8,
+     "impr": 378,
+     "ctr": 2.12,
+     "pos": 11.2
     }
    ],
    "queries": [
     {
-     "q": "malarone cost",
-     "clicks": 3,
-     "impr": 91,
-     "ctr": 3.3,
+     "q": "malarone tablets",
+     "clicks": 4,
+     "impr": 189,
+     "ctr": 2.1,
      "pos": 11.1,
      "prev": {
-      "clicks": 2,
-      "impr": 106,
-      "ctr": 1.9,
-      "pos": 5.9
-     }
-    },
-    {
-     "q": "malarone tablets",
-     "clicks": 2,
-     "impr": 172,
-     "ctr": 1.2,
-     "pos": 11.4,
-     "prev": {
       "clicks": 0,
-      "impr": 547,
+      "impr": 520,
       "ctr": 0.0,
       "pos": 4.9
      }
     },
     {
-     "q": "malarone price",
-     "clicks": 2,
-     "impr": 142,
-     "ctr": 1.4,
-     "pos": 7.8,
-     "prev": {
-      "clicks": 4,
-      "impr": 177,
-      "ctr": 2.3,
-      "pos": 5.8
-     }
-    },
-    {
-     "q": "buy malarone",
-     "clicks": 1,
-     "impr": 288,
-     "ctr": 0.3,
-     "pos": 4.7,
-     "prev": {
-      "clicks": 1,
-      "impr": 377,
-      "ctr": 0.3,
-      "pos": 5.0
-     }
-    },
-    {
      "q": "buy malarone online",
-     "clicks": 1,
-     "impr": 204,
-     "ctr": 0.5,
-     "pos": 4.0,
+     "clicks": 2,
+     "impr": 210,
+     "ctr": 1.0,
+     "pos": 4.1,
      "prev": {
       "clicks": 3,
-      "impr": 385,
+      "impr": 382,
       "ctr": 0.8,
       "pos": 3.5
      }
     },
     {
+     "q": "malarone price",
+     "clicks": 2,
+     "impr": 150,
+     "ctr": 1.3,
+     "pos": 7.6,
+     "prev": {
+      "clicks": 4,
+      "impr": 172,
+      "ctr": 2.3,
+      "pos": 5.8
+     }
+    },
+    {
+     "q": "malarone cost",
+     "clicks": 2,
+     "impr": 97,
+     "ctr": 2.1,
+     "pos": 11.1,
+     "prev": {
+      "clicks": 3,
+      "impr": 103,
+      "ctr": 2.9,
+      "pos": 6.1
+     }
+    },
+    {
+     "q": "malarone tablets online",
+     "clicks": 2,
+     "impr": 2,
+     "ctr": 100.0,
+     "pos": 3.0,
+     "prev": {
+      "clicks": 1,
+      "impr": 15,
+      "ctr": 6.7,
+      "pos": 3.3
+     }
+    },
+    {
+     "q": "buy malarone",
+     "clicks": 1,
+     "impr": 299,
+     "ctr": 0.3,
+     "pos": 4.8,
+     "prev": {
+      "clicks": 1,
+      "impr": 370,
+      "ctr": 0.3,
+      "pos": 4.9
+     }
+    },
+    {
+     "q": "malarone online",
+     "clicks": 1,
+     "impr": 137,
+     "ctr": 0.7,
+     "pos": 3.6,
+     "prev": {
+      "clicks": 4,
+      "impr": 230,
+      "ctr": 1.7,
+      "pos": 3.1
+     }
+    },
+    {
      "q": "malaria tablets",
      "clicks": 1,
-     "impr": 101,
-     "ctr": 1.0,
-     "pos": 40.2,
+     "impr": 110,
+     "ctr": 0.9,
+     "pos": 38.0,
      "prev": {
       "clicks": 0,
-      "impr": 76,
+      "impr": 79,
       "ctr": 0.0,
-      "pos": 22.2
+      "pos": 24.1
      }
     },
     {
      "q": "buy generic malarone",
      "clicks": 1,
-     "impr": 44,
-     "ctr": 2.3,
-     "pos": 5.8,
+     "impr": 47,
+     "ctr": 2.1,
+     "pos": 5.6,
      "prev": {
       "clicks": 0,
-      "impr": 85,
+      "impr": 78,
       "ctr": 0.0,
       "pos": 6.7
      }
@@ -18660,21 +18662,21 @@
     {
      "q": "malarone cheapest",
      "clicks": 1,
-     "impr": 42,
-     "ctr": 2.4,
+     "impr": 43,
+     "ctr": 2.3,
      "pos": 2.9,
      "prev": {
       "clicks": 1,
-      "impr": 78,
-      "ctr": 1.3,
+      "impr": 74,
+      "ctr": 1.4,
       "pos": 1.8
      }
     },
     {
      "q": "malarone price uk",
      "clicks": 1,
-     "impr": 31,
-     "ctr": 3.2,
+     "impr": 33,
+     "ctr": 3.0,
      "pos": 5.1,
      "prev": {
       "clicks": 0,
@@ -18686,9 +18688,9 @@
     {
      "q": "buy malarone malaria tablets",
      "clicks": 1,
-     "impr": 24,
-     "ctr": 4.2,
-     "pos": 8.8,
+     "impr": 28,
+     "ctr": 3.6,
+     "pos": 7.8,
      "prev": {
       "clicks": 0,
       "impr": 42,
@@ -18699,34 +18701,34 @@
     {
      "q": "cheapest generic malarone tablets",
      "clicks": 1,
-     "impr": 24,
-     "ctr": 4.2,
-     "pos": 3.5,
+     "impr": 25,
+     "ctr": 4.0,
+     "pos": 3.8,
      "prev": {
-      "clicks": 3,
-      "impr": 57,
-      "ctr": 5.3,
-      "pos": 3.6
+      "clicks": 2,
+      "impr": 52,
+      "ctr": 3.8,
+      "pos": 3.5
      }
     },
     {
      "q": "malarone malaria tablets price",
      "clicks": 1,
-     "impr": 23,
-     "ctr": 4.3,
-     "pos": 3.5,
+     "impr": 25,
+     "ctr": 4.0,
+     "pos": 3.4,
      "prev": {
       "clicks": 1,
-      "impr": 27,
-      "ctr": 3.7,
-      "pos": 3.8
+      "impr": 25,
+      "ctr": 4.0,
+      "pos": 3.7
      }
     },
     {
      "q": "cheapest malaria tablets",
      "clicks": 1,
-     "impr": 19,
-     "ctr": 5.3,
+     "impr": 20,
+     "ctr": 5.0,
      "pos": 8.1,
      "prev": {
       "clicks": 2,
@@ -18734,42 +18736,10 @@
       "ctr": 4.8,
       "pos": 9.7
      }
-    },
-    {
-     "q": "malarone online pharmacy",
-     "clicks": 1,
-     "impr": 13,
-     "ctr": 7.7,
-     "pos": 3.0,
-     "prev": {
-      "clicks": 1,
-      "impr": 22,
-      "ctr": 4.5,
-      "pos": 3.1
-     }
-    },
-    {
-     "q": "buy malarone online uk",
-     "clicks": 1,
-     "impr": 12,
-     "ctr": 8.3,
-     "pos": 3.4,
-     "prev": {
-      "clicks": 2,
-      "impr": 23,
-      "ctr": 8.7,
-      "pos": 2.3
-     }
     }
    ],
    "kwseries": {
     "malarone cost": [
-     {
-      "d": "2026-09-02",
-      "pos": 7.2,
-      "clicks": 0,
-      "impr": 9
-     },
      {
       "d": "2026-09-03",
       "pos": 6.4,
@@ -19225,15 +19195,15 @@
       "pos": 7.0,
       "clicks": 0,
       "impr": 8
+     },
+     {
+      "d": "2026-12-02",
+      "pos": 11.1,
+      "clicks": 0,
+      "impr": 7
      }
     ],
     "malarone price": [
-     {
-      "d": "2026-09-02",
-      "pos": 4.9,
-      "clicks": 0,
-      "impr": 11
-     },
      {
       "d": "2026-09-03",
       "pos": 2.4,
@@ -19731,557 +19701,15 @@
       "pos": 3.8,
       "clicks": 0,
       "impr": 8
-     }
-    ],
-    "buy malarone": [
-     {
-      "d": "2026-09-02",
-      "pos": 7.9,
-      "clicks": 0,
-      "impr": 18
-     },
-     {
-      "d": "2026-09-03",
-      "pos": 7.4,
-      "clicks": 1,
-      "impr": 18
-     },
-     {
-      "d": "2026-09-04",
-      "pos": 11.2,
-      "clicks": 0,
-      "impr": 19
-     },
-     {
-      "d": "2026-09-05",
-      "pos": 7.5,
-      "clicks": 0,
-      "impr": 18
-     },
-     {
-      "d": "2026-09-06",
-      "pos": 8.2,
-      "clicks": 0,
-      "impr": 16
-     },
-     {
-      "d": "2026-09-07",
-      "pos": 7.9,
-      "clicks": 0,
-      "impr": 14
-     },
-     {
-      "d": "2026-09-08",
-      "pos": 7.6,
-      "clicks": 0,
-      "impr": 16
-     },
-     {
-      "d": "2026-09-09",
-      "pos": 6.9,
-      "clicks": 0,
-      "impr": 18
-     },
-     {
-      "d": "2026-09-10",
-      "pos": 6.8,
-      "clicks": 0,
-      "impr": 15
-     },
-     {
-      "d": "2026-09-11",
-      "pos": 7.1,
-      "clicks": 0,
-      "impr": 14
-     },
-     {
-      "d": "2026-09-12",
-      "pos": 6.7,
-      "clicks": 0,
-      "impr": 18
-     },
-     {
-      "d": "2026-09-13",
-      "pos": 6.6,
-      "clicks": 0,
-      "impr": 21
-     },
-     {
-      "d": "2026-09-14",
-      "pos": 6.6,
-      "clicks": 0,
-      "impr": 18
-     },
-     {
-      "d": "2026-09-15",
-      "pos": 6.8,
-      "clicks": 0,
-      "impr": 13
-     },
-     {
-      "d": "2026-09-16",
-      "pos": 7.1,
-      "clicks": 0,
-      "impr": 30
-     },
-     {
-      "d": "2026-09-17",
-      "pos": 6.8,
-      "clicks": 1,
-      "impr": 17
-     },
-     {
-      "d": "2026-09-18",
-      "pos": 6.6,
-      "clicks": 0,
-      "impr": 13
-     },
-     {
-      "d": "2026-09-19",
-      "pos": 6.8,
-      "clicks": 0,
-      "impr": 18
-     },
-     {
-      "d": "2026-09-20",
-      "pos": 7.4,
-      "clicks": 0,
-      "impr": 15
-     },
-     {
-      "d": "2026-09-21",
-      "pos": 7.3,
-      "clicks": 0,
-      "impr": 26
-     },
-     {
-      "d": "2026-09-22",
-      "pos": 7.0,
-      "clicks": 0,
-      "impr": 25
-     },
-     {
-      "d": "2026-09-23",
-      "pos": 6.9,
-      "clicks": 0,
-      "impr": 15
-     },
-     {
-      "d": "2026-09-24",
-      "pos": 6.1,
-      "clicks": 0,
-      "impr": 20
-     },
-     {
-      "d": "2026-09-25",
-      "pos": 6.0,
-      "clicks": 0,
-      "impr": 30
-     },
-     {
-      "d": "2026-09-26",
-      "pos": 3.4,
-      "clicks": 0,
-      "impr": 24
-     },
-     {
-      "d": "2026-09-27",
-      "pos": 5.8,
-      "clicks": 1,
-      "impr": 25
-     },
-     {
-      "d": "2026-09-28",
-      "pos": 5.7,
-      "clicks": 0,
-      "impr": 26
-     },
-     {
-      "d": "2026-09-29",
-      "pos": 7.3,
-      "clicks": 0,
-      "impr": 11
-     },
-     {
-      "d": "2026-09-30",
-      "pos": 3.6,
-      "clicks": 0,
-      "impr": 22
-     },
-     {
-      "d": "2026-10-01",
-      "pos": 2.7,
-      "clicks": 0,
-      "impr": 17
-     },
-     {
-      "d": "2026-10-02",
-      "pos": 3.3,
-      "clicks": 0,
-      "impr": 11
-     },
-     {
-      "d": "2026-10-03",
-      "pos": 4.1,
-      "clicks": 0,
-      "impr": 10
-     },
-     {
-      "d": "2026-10-04",
-      "pos": 7.3,
-      "clicks": 0,
-      "impr": 10
-     },
-     {
-      "d": "2026-10-05",
-      "pos": 6.9,
-      "clicks": 0,
-      "impr": 14
-     },
-     {
-      "d": "2026-10-06",
-      "pos": 7.4,
-      "clicks": 0,
-      "impr": 18
-     },
-     {
-      "d": "2026-10-07",
-      "pos": 6.8,
-      "clicks": 0,
-      "impr": 14
-     },
-     {
-      "d": "2026-10-08",
-      "pos": 6.0,
-      "clicks": 0,
-      "impr": 18
-     },
-     {
-      "d": "2026-10-09",
-      "pos": 7.1,
-      "clicks": 0,
-      "impr": 14
-     },
-     {
-      "d": "2026-10-10",
-      "pos": 7.6,
-      "clicks": 0,
-      "impr": 11
-     },
-     {
-      "d": "2026-10-11",
-      "pos": 4.4,
-      "clicks": 0,
-      "impr": 17
-     },
-     {
-      "d": "2026-10-12",
-      "pos": 3.1,
-      "clicks": 0,
-      "impr": 23
-     },
-     {
-      "d": "2026-10-13",
-      "pos": 3.2,
-      "clicks": 0,
-      "impr": 9
-     },
-     {
-      "d": "2026-10-14",
-      "pos": 6.6,
-      "clicks": 0,
-      "impr": 20
-     },
-     {
-      "d": "2026-10-15",
-      "pos": 4.4,
-      "clicks": 1,
-      "impr": 14
-     },
-     {
-      "d": "2026-10-16",
-      "pos": 5.0,
-      "clicks": 0,
-      "impr": 10
-     },
-     {
-      "d": "2026-10-17",
-      "pos": 4.5,
-      "clicks": 0,
-      "impr": 15
-     },
-     {
-      "d": "2026-10-18",
-      "pos": 5.5,
-      "clicks": 0,
-      "impr": 15
-     },
-     {
-      "d": "2026-10-19",
-      "pos": 6.3,
-      "clicks": 0,
-      "impr": 18
-     },
-     {
-      "d": "2026-10-20",
-      "pos": 5.1,
-      "clicks": 0,
-      "impr": 11
-     },
-     {
-      "d": "2026-10-21",
-      "pos": 1.3,
-      "clicks": 0,
-      "impr": 13
-     },
-     {
-      "d": "2026-10-22",
-      "pos": 3.9,
-      "clicks": 0,
-      "impr": 16
-     },
-     {
-      "d": "2026-10-23",
-      "pos": 3.0,
-      "clicks": 0,
-      "impr": 6
-     },
-     {
-      "d": "2026-10-24",
-      "pos": 5.0,
-      "clicks": 0,
-      "impr": 6
-     },
-     {
-      "d": "2026-10-25",
-      "pos": 3.8,
-      "clicks": 0,
-      "impr": 11
-     },
-     {
-      "d": "2026-10-26",
-      "pos": 3.4,
-      "clicks": 0,
-      "impr": 16
-     },
-     {
-      "d": "2026-10-27",
-      "pos": 3.7,
-      "clicks": 0,
-      "impr": 7
-     },
-     {
-      "d": "2026-10-28",
-      "pos": 4.1,
-      "clicks": 0,
-      "impr": 17
-     },
-     {
-      "d": "2026-10-29",
-      "pos": 4.1,
-      "clicks": 0,
-      "impr": 8
-     },
-     {
-      "d": "2026-10-30",
-      "pos": 5.0,
-      "clicks": 0,
-      "impr": 13
-     },
-     {
-      "d": "2026-10-31",
-      "pos": 4.4,
-      "clicks": 0,
-      "impr": 7
-     },
-     {
-      "d": "2026-11-01",
-      "pos": 5.9,
-      "clicks": 0,
-      "impr": 10
-     },
-     {
-      "d": "2026-11-02",
-      "pos": 5.8,
-      "clicks": 0,
-      "impr": 6
-     },
-     {
-      "d": "2026-11-03",
-      "pos": 1.1,
-      "clicks": 0,
-      "impr": 7
-     },
-     {
-      "d": "2026-11-04",
-      "pos": 1.4,
-      "clicks": 0,
-      "impr": 10
-     },
-     {
-      "d": "2026-11-05",
-      "pos": 2.2,
-      "clicks": 0,
-      "impr": 12
-     },
-     {
-      "d": "2026-11-06",
-      "pos": 1.2,
-      "clicks": 0,
-      "impr": 9
-     },
-     {
-      "d": "2026-11-07",
-      "pos": 1.3,
-      "clicks": 0,
-      "impr": 9
-     },
-     {
-      "d": "2026-11-08",
-      "pos": 1.5,
-      "clicks": 0,
-      "impr": 6
-     },
-     {
-      "d": "2026-11-09",
-      "pos": 11.5,
-      "clicks": 0,
-      "impr": 2
-     },
-     {
-      "d": "2026-11-11",
-      "pos": 13.0,
-      "clicks": 0,
-      "impr": 4
-     },
-     {
-      "d": "2026-11-12",
-      "pos": 13.2,
-      "clicks": 0,
-      "impr": 8
-     },
-     {
-      "d": "2026-11-13",
-      "pos": 7.0,
-      "clicks": 0,
-      "impr": 2
-     },
-     {
-      "d": "2026-11-14",
-      "pos": 13.7,
-      "clicks": 0,
-      "impr": 3
-     },
-     {
-      "d": "2026-11-15",
-      "pos": 14.8,
-      "clicks": 0,
-      "impr": 5
-     },
-     {
-      "d": "2026-11-16",
-      "pos": 12.8,
-      "clicks": 0,
-      "impr": 5
-     },
-     {
-      "d": "2026-11-17",
-      "pos": 11.9,
-      "clicks": 0,
-      "impr": 7
-     },
-     {
-      "d": "2026-11-18",
-      "pos": 9.3,
-      "clicks": 0,
-      "impr": 11
-     },
-     {
-      "d": "2026-11-19",
-      "pos": 8.7,
-      "clicks": 0,
-      "impr": 15
-     },
-     {
-      "d": "2026-11-20",
-      "pos": 3.8,
-      "clicks": 0,
-      "impr": 17
-     },
-     {
-      "d": "2026-11-21",
-      "pos": 3.0,
-      "clicks": 0,
-      "impr": 11
-     },
-     {
-      "d": "2026-11-22",
-      "pos": 1.8,
-      "clicks": 0,
-      "impr": 10
-     },
-     {
-      "d": "2026-11-23",
-      "pos": 2.8,
-      "clicks": 0,
-      "impr": 16
-     },
-     {
-      "d": "2026-11-24",
-      "pos": 2.2,
-      "clicks": 1,
-      "impr": 16
-     },
-     {
-      "d": "2026-11-25",
-      "pos": 3.2,
-      "clicks": 0,
-      "impr": 12
      },
      {
-      "d": "2026-11-26",
+      "d": "2026-12-02",
       "pos": 4.8,
       "clicks": 0,
-      "impr": 13
-     },
-     {
-      "d": "2026-11-27",
-      "pos": 5.6,
-      "clicks": 0,
-      "impr": 18
-     },
-     {
-      "d": "2026-11-28",
-      "pos": 4.5,
-      "clicks": 0,
-      "impr": 17
-     },
-     {
-      "d": "2026-11-29",
-      "pos": 2.3,
-      "clicks": 0,
-      "impr": 15
-     },
-     {
-      "d": "2026-11-30",
-      "pos": 1.7,
-      "clicks": 0,
-      "impr": 12
-     },
-     {
-      "d": "2026-12-01",
-      "pos": 4.1,
-      "clicks": 0,
-      "impr": 16
+      "impr": 8
      }
     ],
     "malarone tablets": [
-     {
-      "d": "2026-09-02",
-      "pos": 11.5,
-      "clicks": 0,
-      "impr": 13
-     },
      {
       "d": "2026-09-03",
       "pos": 12.7,
@@ -20767,15 +20195,149 @@
       "pos": 5.5,
       "clicks": 1,
       "impr": 24
+     },
+     {
+      "d": "2026-12-02",
+      "pos": 8.4,
+      "clicks": 2,
+      "impr": 17
+     }
+    ],
+    "malarone tablets online": [
+     {
+      "d": "2026-09-03",
+      "pos": 2.0,
+      "clicks": 0,
+      "impr": 1
+     },
+     {
+      "d": "2026-09-11",
+      "pos": 7.0,
+      "clicks": 1,
+      "impr": 2
+     },
+     {
+      "d": "2026-09-12",
+      "pos": 6.0,
+      "clicks": 0,
+      "impr": 2
+     },
+     {
+      "d": "2026-09-17",
+      "pos": 7.0,
+      "clicks": 1,
+      "impr": 1
+     },
+     {
+      "d": "2026-09-18",
+      "pos": 6.0,
+      "clicks": 0,
+      "impr": 2
+     },
+     {
+      "d": "2026-09-23",
+      "pos": 7.0,
+      "clicks": 0,
+      "impr": 2
+     },
+     {
+      "d": "2026-09-25",
+      "pos": 6.0,
+      "clicks": 0,
+      "impr": 1
+     },
+     {
+      "d": "2026-10-02",
+      "pos": 5.0,
+      "clicks": 0,
+      "impr": 3
+     },
+     {
+      "d": "2026-10-03",
+      "pos": 4.0,
+      "clicks": 0,
+      "impr": 1
+     },
+     {
+      "d": "2026-10-05",
+      "pos": 7.0,
+      "clicks": 0,
+      "impr": 2
+     },
+     {
+      "d": "2026-10-06",
+      "pos": 2.0,
+      "clicks": 0,
+      "impr": 1
+     },
+     {
+      "d": "2026-10-07",
+      "pos": 2.0,
+      "clicks": 0,
+      "impr": 2
+     },
+     {
+      "d": "2026-10-09",
+      "pos": 5.0,
+      "clicks": 0,
+      "impr": 1
+     },
+     {
+      "d": "2026-10-11",
+      "pos": 4.0,
+      "clicks": 0,
+      "impr": 1
+     },
+     {
+      "d": "2026-10-22",
+      "pos": 5.0,
+      "clicks": 0,
+      "impr": 1
+     },
+     {
+      "d": "2026-10-23",
+      "pos": 4.0,
+      "clicks": 0,
+      "impr": 1
+     },
+     {
+      "d": "2026-10-24",
+      "pos": 4.0,
+      "clicks": 0,
+      "impr": 1
+     },
+     {
+      "d": "2026-10-26",
+      "pos": 4.0,
+      "clicks": 0,
+      "impr": 1
+     },
+     {
+      "d": "2026-11-01",
+      "pos": 3.0,
+      "clicks": 0,
+      "impr": 1
+     },
+     {
+      "d": "2026-11-02",
+      "pos": 2.8,
+      "clicks": 1,
+      "impr": 5
+     },
+     {
+      "d": "2026-11-23",
+      "pos": 2.0,
+      "clicks": 1,
+      "impr": 1
+     },
+     {
+      "d": "2026-12-02",
+      "pos": 4.0,
+      "clicks": 1,
+      "impr": 1
      }
     ],
     "buy malarone online": [
-     {
-      "d": "2026-09-02",
-      "pos": 4.9,
-      "clicks": 0,
-      "impr": 15
-     },
      {
       "d": "2026-09-03",
       "pos": 5.4,
@@ -21291,6 +20853,12 @@
       "pos": 4.2,
       "clicks": 0,
       "impr": 8
+     },
+     {
+      "d": "2026-12-02",
+      "pos": 3.9,
+      "clicks": 1,
+      "impr": 14
      }
     ]
    },
@@ -21322,13 +20890,6 @@
    "label": "levothyroxine",
    "live": null,
    "series": [
-    {
-     "d": "2026-09-02",
-     "clicks": 8,
-     "impr": 579,
-     "ctr": 1.38,
-     "pos": 13.6
-    },
     {
      "d": "2026-09-03",
      "clicks": 6,
@@ -21958,33 +21519,40 @@
      "impr": 478,
      "ctr": 0.42,
      "pos": 13.0
+    },
+    {
+     "d": "2026-12-02",
+     "clicks": 2,
+     "impr": 385,
+     "ctr": 0.52,
+     "pos": 13.6
     }
    ],
    "queries": [
     {
      "q": "can i buy levothyroxine over the counter in uk",
-     "clicks": 5,
-     "impr": 49,
-     "ctr": 10.2,
-     "pos": 2.5,
+     "clicks": 4,
+     "impr": 47,
+     "ctr": 8.5,
+     "pos": 2.4,
      "prev": {
-      "clicks": 7,
-      "impr": 110,
-      "ctr": 6.4,
-      "pos": 3.2
+      "clicks": 8,
+      "impr": 114,
+      "ctr": 7.0,
+      "pos": 3.1
      }
     },
     {
      "q": "where can i buy levothyroxine over the counter",
-     "clicks": 2,
-     "impr": 49,
-     "ctr": 4.1,
+     "clicks": 3,
+     "impr": 47,
+     "ctr": 6.4,
      "pos": 3.2,
      "prev": {
-      "clicks": 4,
+      "clicks": 3,
       "impr": 83,
-      "ctr": 4.8,
-      "pos": 2.7
+      "ctr": 3.6,
+      "pos": 2.8
      }
     },
     {
@@ -21992,25 +21560,25 @@
      "clicks": 2,
      "impr": 20,
      "ctr": 10.0,
-     "pos": 18.1,
+     "pos": 18.6,
      "prev": {
       "clicks": 0,
-      "impr": 39,
+      "impr": 41,
       "ctr": 0.0,
-      "pos": 17.6
+      "pos": 17.9
      }
     },
     {
      "q": "buy levothyroxine",
      "clicks": 1,
-     "impr": 327,
+     "impr": 340,
      "ctr": 0.3,
-     "pos": 11.1,
+     "pos": 10.7,
      "prev": {
       "clicks": 2,
-      "impr": 258,
+      "impr": 266,
       "ctr": 0.8,
-      "pos": 8.3
+      "pos": 8.4
      }
     },
     {
@@ -22018,10 +21586,10 @@
      "clicks": 1,
      "impr": 73,
      "ctr": 1.4,
-     "pos": 39.7,
+     "pos": 39.9,
      "prev": {
       "clicks": 0,
-      "impr": 154,
+      "impr": 156,
       "ctr": 0.0,
       "pos": 16.9
      }
@@ -22029,12 +21597,12 @@
     {
      "q": "thyroxine medication",
      "clicks": 1,
-     "impr": 60,
-     "ctr": 1.7,
-     "pos": 7.3,
+     "impr": 66,
+     "ctr": 1.5,
+     "pos": 7.4,
      "prev": {
       "clicks": 0,
-      "impr": 601,
+      "impr": 566,
       "ctr": 0.0,
       "pos": 7.0
      }
@@ -22042,9 +21610,9 @@
     {
      "q": "thyroxine",
      "clicks": 1,
-     "impr": 36,
-     "ctr": 2.8,
-     "pos": 18.7,
+     "impr": 39,
+     "ctr": 2.6,
+     "pos": 18.1,
      "prev": {
       "clicks": 0,
       "impr": 23,
@@ -22060,7 +21628,7 @@
      "pos": 2.0,
      "prev": {
       "clicks": 0,
-      "impr": 36,
+      "impr": 38,
       "ctr": 0.0,
       "pos": 1.5
      }
@@ -22068,9 +21636,9 @@
     {
      "q": "can i buy levothyroxine",
      "clicks": 1,
-     "impr": 10,
-     "ctr": 10.0,
-     "pos": 3.4,
+     "impr": 11,
+     "ctr": 9.1,
+     "pos": 3.6,
      "prev": {
       "clicks": 0,
       "impr": 10,
@@ -22083,25 +21651,25 @@
      "clicks": 1,
      "impr": 10,
      "ctr": 10.0,
-     "pos": 5.1,
+     "pos": 5.7,
      "prev": {
       "clicks": 3,
-      "impr": 33,
-      "ctr": 9.1,
-      "pos": 2.0
+      "impr": 34,
+      "ctr": 8.8,
+      "pos": 1.9
      }
     },
     {
      "q": "levothyroxine cost uk",
      "clicks": 1,
-     "impr": 8,
-     "ctr": 12.5,
-     "pos": 4.0,
+     "impr": 9,
+     "ctr": 11.1,
+     "pos": 4.1,
      "prev": {
       "clicks": 0,
-      "impr": 21,
+      "impr": 19,
       "ctr": 0.0,
-      "pos": 6.0
+      "pos": 5.9
      }
     },
     {
@@ -22144,21 +21712,15 @@
      "ctr": 50.0,
      "pos": 2.5,
      "prev": {
-      "clicks": 1,
-      "impr": 16,
-      "ctr": 6.2,
+      "clicks": 0,
+      "impr": 15,
+      "ctr": 0.0,
       "pos": 4.0
      }
     }
    ],
    "kwseries": {
     "can i buy levothyroxine over the counter in uk": [
-     {
-      "d": "2026-09-02",
-      "pos": 2.0,
-      "clicks": 0,
-      "impr": 3
-     },
      {
       "d": "2026-09-03",
       "pos": 2.0,
@@ -22596,15 +22158,15 @@
       "pos": 1.0,
       "clicks": 0,
       "impr": 3
+     },
+     {
+      "d": "2026-12-02",
+      "pos": 2.0,
+      "clicks": 0,
+      "impr": 4
      }
     ],
     "buy levothyroxine": [
-     {
-      "d": "2026-09-02",
-      "pos": 9.8,
-      "clicks": 0,
-      "impr": 20
-     },
      {
       "d": "2026-09-03",
       "pos": 10.6,
@@ -23090,15 +22652,15 @@
       "pos": 5.5,
       "clicks": 0,
       "impr": 32
+     },
+     {
+      "d": "2026-12-02",
+      "pos": 5.9,
+      "clicks": 0,
+      "impr": 23
      }
     ],
     "where can i buy levothyroxine over the counter": [
-     {
-      "d": "2026-09-02",
-      "pos": 1.6,
-      "clicks": 0,
-      "impr": 7
-     },
      {
       "d": "2026-09-03",
       "pos": 6.5,
@@ -23500,15 +23062,15 @@
       "pos": 5.0,
       "clicks": 0,
       "impr": 4
+     },
+     {
+      "d": "2026-12-02",
+      "pos": 3.5,
+      "clicks": 1,
+      "impr": 2
      }
     ],
     "levothyroxine tablets": [
-     {
-      "d": "2026-09-02",
-      "pos": 23.2,
-      "clicks": 0,
-      "impr": 4
-     },
      {
       "d": "2026-09-09",
       "pos": 31.0,
@@ -23706,15 +23268,15 @@
       "pos": 17.5,
       "clicks": 0,
       "impr": 2
+     },
+     {
+      "d": "2026-12-02",
+      "pos": 26.5,
+      "clicks": 0,
+      "impr": 2
      }
     ],
     "levothyroxine": [
-     {
-      "d": "2026-09-02",
-      "pos": 28.9,
-      "clicks": 0,
-      "impr": 9
-     },
      {
       "d": "2026-09-04",
       "pos": 23.3,
@@ -24128,6 +23690,12 @@
       "pos": 23.0,
       "clicks": 0,
       "impr": 2
+     },
+     {
+      "d": "2026-12-02",
+      "pos": 22.0,
+      "clicks": 0,
+      "impr": 2
      }
     ]
    },
@@ -24159,13 +23727,6 @@
    "label": "cerelle",
    "live": null,
    "series": [
-    {
-     "d": "2026-09-02",
-     "clicks": 0,
-     "impr": 218,
-     "ctr": 0.0,
-     "pos": 12.9
-    },
     {
      "d": "2026-09-03",
      "clicks": 2,
@@ -24795,20 +24356,27 @@
      "impr": 197,
      "ctr": 0.0,
      "pos": 13.7
+    },
+    {
+     "d": "2026-12-02",
+     "clicks": 0,
+     "impr": 208,
+     "ctr": 0.0,
+     "pos": 15.6
     }
    ],
    "queries": [
     {
      "q": "buy cerelle online",
      "clicks": 1,
-     "impr": 272,
+     "impr": 278,
      "ctr": 0.4,
      "pos": 10.2,
      "prev": {
       "clicks": 0,
-      "impr": 317,
+      "impr": 307,
       "ctr": 0.0,
-      "pos": 9.0
+      "pos": 9.1
      }
     },
     {
@@ -24828,38 +24396,38 @@
     {
      "q": "buy cerelle",
      "clicks": 0,
-     "impr": 274,
+     "impr": 287,
      "ctr": 0.0,
-     "pos": 11.6,
+     "pos": 11.5,
      "prev": {
       "clicks": 0,
-      "impr": 402,
+      "impr": 396,
       "ctr": 0.0,
-      "pos": 9.6
+      "pos": 9.7
      }
     },
     {
      "q": "cerelle",
      "clicks": 0,
-     "impr": 194,
+     "impr": 199,
      "ctr": 0.0,
-     "pos": 24.2,
+     "pos": 24.1,
      "prev": {
       "clicks": 1,
-      "impr": 395,
+      "impr": 385,
       "ctr": 0.3,
-      "pos": 16.7
+      "pos": 16.9
      }
     },
     {
      "q": "buy cerelle pill",
      "clicks": 0,
-     "impr": 123,
+     "impr": 129,
      "ctr": 0.0,
-     "pos": 9.9,
+     "pos": 9.7,
      "prev": {
       "clicks": 0,
-      "impr": 98,
+      "impr": 97,
       "ctr": 0.0,
       "pos": 8.8
      }
@@ -24869,12 +24437,12 @@
      "clicks": 0,
      "impr": 20,
      "ctr": 0.0,
-     "pos": 22.6,
+     "pos": 23.1,
      "prev": {
       "clicks": 0,
-      "impr": 55,
+      "impr": 53,
       "ctr": 0.0,
-      "pos": 22.8
+      "pos": 22.4
      }
     },
     {
@@ -24893,14 +24461,14 @@
     {
      "q": "buy zelleta",
      "clicks": 0,
-     "impr": 15,
+     "impr": 12,
      "ctr": 0.0,
-     "pos": 29.9,
+     "pos": 30.7,
      "prev": {
       "clicks": 0,
-      "impr": 30,
+      "impr": 33,
       "ctr": 0.0,
-      "pos": 25.1
+      "pos": 25.3
      }
     },
     {
@@ -24966,12 +24534,6 @@
    ],
    "kwseries": {
     "buy cerelle online": [
-     {
-      "d": "2026-09-02",
-      "pos": 8.1,
-      "clicks": 0,
-      "impr": 10
-     },
      {
       "d": "2026-09-03",
       "pos": 8.3,
@@ -25493,15 +25055,15 @@
       "pos": 9.7,
       "clicks": 0,
       "impr": 13
+     },
+     {
+      "d": "2026-12-02",
+      "pos": 8.5,
+      "clicks": 0,
+      "impr": 13
      }
     ],
     "cerelle": [
-     {
-      "d": "2026-09-02",
-      "pos": 13.3,
-      "clicks": 0,
-      "impr": 18
-     },
      {
       "d": "2026-09-03",
       "pos": 13.4,
@@ -26005,6 +25567,12 @@
       "pos": 18.8,
       "clicks": 0,
       "impr": 14
+     },
+     {
+      "d": "2026-12-02",
+      "pos": 16.8,
+      "clicks": 0,
+      "impr": 12
      }
     ],
     "cheapest online?": [
@@ -26024,12 +25592,6 @@
      }
     ],
     "buy cerelle": [
-     {
-      "d": "2026-09-02",
-      "pos": 8.7,
-      "clicks": 0,
-      "impr": 13
-     },
      {
       "d": "2026-09-03",
       "pos": 6.9,
@@ -26551,6 +26113,12 @@
       "pos": 9.4,
       "clicks": 0,
       "impr": 18
+     },
+     {
+      "d": "2026-12-02",
+      "pos": 9.4,
+      "clicks": 0,
+      "impr": 23
      }
     ]
    },
@@ -26582,13 +26150,6 @@
    "label": "foundayo (gsc rankings)",
    "live": null,
    "series": [
-    {
-     "d": "2026-09-02",
-     "clicks": 80,
-     "impr": 4892,
-     "ctr": 1.64,
-     "pos": 6.7
-    },
     {
      "d": "2026-09-03",
      "clicks": 67,
@@ -27218,33 +26779,58 @@
      "impr": 0,
      "ctr": 0.0,
      "pos": 0.0
+    },
+    {
+     "d": "2026-12-02",
+     "clicks": 0,
+     "impr": 1,
+     "ctr": 0.0,
+     "pos": 2.0
     }
    ],
-   "queries": [],
+   "queries": [
+    {
+     "q": "foundayo germany",
+     "clicks": 0,
+     "impr": 1,
+     "ctr": 0.0,
+     "pos": 2.0
+    }
+   ],
+   "kwseries": {
+    "foundayo germany": [
+     {
+      "d": "2026-12-02",
+      "pos": 2.0,
+      "clicks": 0,
+      "impr": 1
+     }
+    ]
+   },
    "health": {
     "status": "ok",
     "title": "Buy Foundayo (orforglipron) Weight Loss Tablets Online",
     "meta": "You can buy Foundayo (orforglipron), the first GLP-1 pill with no fasting or water restrictions. MHRA-approved. Prescribed by UK pharmacist after assessment.",
     "robots": "index, follow",
     "h1": "Foundayo",
-    "h2n": 19,
-    "faqs": 12,
-    "wc": 6693,
+    "h2n": 18,
+    "faqs": 24,
+    "wc": 5645,
     "schema": [
-     "AdministrativeArea",
-     "AggregateOffer",
      "AggregateRating",
+     "Answer",
+     "Brand",
+     "BreadcrumbList",
      "ContactPoint",
      "Country",
-     "DeliveryChargeSpecification",
+     "DoseSchedule",
      "Drug",
-     "DrugLegalStatus",
-     "ItemPage",
-     "MedicalTherapy"
+     "DrugClass",
+     "DrugLegalStatus"
     ]
    }
   }
  ],
- "as_of": "2026-12-04",
+ "as_of": "2026-12-05",
  "criteria": "hand-picked treatment pages rebuilt on new templates (old-style / new-style / superdrug-style variants)"
 }
