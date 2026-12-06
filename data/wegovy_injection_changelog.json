@@ -183,5 +183,40 @@
     "source": "auto"
    }
   ]
+ },
+ {
+  "date": "2026-12-06",
+  "changes": [
+   {
+    "type": "seo",
+    "text": "H1 changed: “Wegovy Pens” → “Wegovy”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section added: “Wegovy Weight Loss Injection UK”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section removed: “Buy Wegovy Weight Loss Injection”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section removed: “Wegovy Contraindications & Drug Interactions”",
+    "source": "auto"
+   },
+   {
+    "type": "content",
+    "text": "Body copy −101 words (4,031 → 3,930)",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "H3 sub-headings 22 → 16",
+    "source": "auto"
+   }
+  ]
  }
 ]
