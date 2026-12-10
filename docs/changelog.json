@@ -1,15 +1,5 @@
 [
  {
-  "date": "2026-11-09",
-  "changes": [
-   {
-    "type": "content",
-    "text": "Body copy +128 words (7,267 → 7,395)",
-    "source": "auto"
-   }
-  ]
- },
- {
   "date": "2026-11-10",
   "changes": [
    {
@@ -485,6 +475,31 @@
    {
     "type": "content",
     "text": "Topic coverage lost: FDA approval, Ozempic, Rybelsus, vs injection",
+    "source": "auto"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-10",
+  "changes": [
+   {
+    "type": "structure",
+    "text": "Section added: “What is the Wegovy pill?”",
+    "source": "auto"
+   },
+   {
+    "type": "content",
+    "text": "Body copy −113 words (3,656 → 3,543)",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "H3 sub-headings 24 → 22",
+    "source": "auto"
+   },
+   {
+    "type": "content",
+    "text": "Topic coverage gained: Ozempic",
     "source": "auto"
    }
   ]
