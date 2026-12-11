@@ -243,5 +243,25 @@
     "source": "auto"
    }
   ]
+ },
+ {
+  "date": "2026-12-11",
+  "changes": [
+   {
+    "type": "structure",
+    "text": "Section removed: “Wegovy 7.2 mg”",
+    "source": "auto"
+   },
+   {
+    "type": "content",
+    "text": "Body copy −222 words (3,901 → 3,679)",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "H3 sub-headings 16 → 15",
+    "source": "auto"
+   }
+  ]
  }
 ]
