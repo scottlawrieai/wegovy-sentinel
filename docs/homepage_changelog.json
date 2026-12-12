@@ -1,15 +1,5 @@
 [
  {
-  "date": "2026-11-11",
-  "changes": [
-   {
-    "type": "content",
-    "text": "Topic coverage gained: refill reminders",
-    "source": "auto"
-   }
-  ]
- },
- {
   "date": "2026-11-12",
   "changes": [
    {
@@ -190,6 +180,16 @@
    {
     "type": "content",
     "text": "Body copy −39 words (1,179 → 1,140)",
+    "source": "auto"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-12",
+  "changes": [
+   {
+    "type": "content",
+    "text": "Body copy −100 words (1,142 → 1,042)",
     "source": "auto"
    }
   ]
