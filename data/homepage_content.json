@@ -19412,7 +19412,7 @@
     "Questions we hear often"
    ],
    "h3n": 7,
-   "wc": 1086,
+   "wc": 1097,
    "faqs": [
     "Do I need to decide today?",
     "Is this a clinical assessment?",
@@ -19437,7 +19437,7 @@
     "regulated pharmacy": 1,
     "online doctor consultation": 2,
     "dispensing": 1,
-    "clinical assessment": 7,
+    "clinical assessment": 8,
     "prescriber": 2,
     "weight loss treatments": 13,
     "next-day delivery": 1,
@@ -19454,10 +19454,10 @@
     "december out",
     "out stars verified",
     "december out stars",
+    "pharmacy because",
     "recommend simple",
-    "recommend simple online",
-    "discreet delivery",
-    "pharmacy because"
+    "online pharmacy because",
+    "recommend simple online"
    ],
    "imgs": 26,
    "videos": 0,
@@ -19513,12 +19513,12 @@
     "authors": [],
     "bytes": 0,
     "psi": {
-     "score": 36,
+     "score": 41,
      "lcp": "8.6 s",
-     "cls": "0.022",
-     "tbt": "2,780 ms",
-     "fcp": "1.6 s",
-     "si": "12.8 s",
+     "cls": "0.014",
+     "tbt": "1,270 ms",
+     "fcp": "1.5 s",
+     "si": "11.4 s",
      "strategy": "mobile",
      "field": {
       "lcp_ms": 2900,
@@ -19581,14 +19581,14 @@
      "ListItem"
     ],
     "authors": [],
-    "bytes": 1121,
+    "bytes": 1134,
     "psi": {
-     "score": 38,
-     "lcp": "11.0 s",
-     "cls": "0.407",
-     "tbt": "410 ms",
+     "score": 33,
+     "lcp": "10.7 s",
+     "cls": "0.434",
+     "tbt": "540 ms",
      "fcp": "2.1 s",
-     "si": "6.8 s",
+     "si": "6.9 s",
      "strategy": "mobile",
      "field": {
       "lcp_ms": 2327,
@@ -19620,14 +19620,14 @@
      "Six things to look for in a weight loss provider"
     ],
     "h3n": 23,
-    "wc": 912,
+    "wc": 854,
     "faqs": [],
     "open": "Skip to main content Online pharmacy UK - trusted by thousands Your Trusted Online Pharmacy. 4.6 /5 Excellent Weight loss treatments Order before 15:30 on Monday to Friday for next day delivery Weight loss Acne Erectile Dysfunction Shop Fully inspected and regulated service UK registered pharmacy Approved UK-licensed treatments Discreet next day delivery Popular products View all products \u2192 Treatments",
     "terms": [
      "GPhC registered",
-     "NHS",
      "Trustpilot reviews",
      "clinical assessment",
+     "customer service",
      "discreet packaging",
      "next-day delivery",
      "online doctor consultation",
@@ -19636,14 +19636,14 @@
     ],
     "termhits": {
      "GPhC registered": 2,
-     "NHS": 1,
-     "online doctor consultation": 5,
+     "online doctor consultation": 6,
      "clinical assessment": 2,
      "prescriber": 2,
      "weight loss treatments": 6,
      "next-day delivery": 2,
      "discreet packaging": 1,
-     "Trustpilot reviews": 7
+     "Trustpilot reviews": 6,
+     "customer service": 1
     },
     "phrases": [
      "lost stone",
@@ -19653,16 +19653,16 @@
      "few questions",
      "questions health",
      "start consultation",
-     "quick delivery",
      "answer few questions",
      "next day",
      "before jamie",
-     "jamie lost"
+     "jamie lost",
+     "months achievement"
     ],
     "imgs": 39,
     "videos": 0,
     "links_int": 23,
-    "links_ext": 5,
+    "links_ext": 4,
     "articles": {
      "n": 0,
      "paths": []
@@ -19677,14 +19677,14 @@
      "SearchAction"
     ],
     "authors": [],
-    "bytes": 554,
+    "bytes": 548,
     "psi": {
-     "score": 73,
-     "lcp": "10.4 s",
+     "score": 68,
+     "lcp": "10.5 s",
      "cls": "0.002",
-     "tbt": "20 ms",
+     "tbt": "230 ms",
      "fcp": "1.4 s",
-     "si": "3.9 s",
+     "si": "4.4 s",
      "strategy": "mobile",
      "field": {
       "lcp_ms": 1569,
@@ -19873,7 +19873,7 @@
      "Questions we hear often"
     ],
     "h3n": 7,
-    "wc": 1086,
+    "wc": 1097,
     "faqs": [
      "Do I need to decide today?",
      "Is this a clinical assessment?",
@@ -19898,7 +19898,7 @@
      "regulated pharmacy": 1,
      "online doctor consultation": 2,
      "dispensing": 1,
-     "clinical assessment": 7,
+     "clinical assessment": 8,
      "prescriber": 2,
      "weight loss treatments": 13,
      "next-day delivery": 1,
@@ -19915,10 +19915,10 @@
      "december out",
      "out stars verified",
      "december out stars",
+     "pharmacy because",
      "recommend simple",
-     "recommend simple online",
-     "discreet delivery",
-     "pharmacy because"
+     "online pharmacy because",
+     "recommend simple online"
     ],
     "imgs": 26,
     "videos": 0,
@@ -19979,7 +19979,7 @@
      "name": "Body depth (words)",
      "key": "wc",
      "state": "pass",
-     "evidence": "1086 words vs competitor median 372"
+     "evidence": "1097 words vs competitor median 372"
     },
     {
      "name": "FAQ coverage",
@@ -19997,7 +19997,7 @@
    "term_gaps": [
     {
      "term": "NHS",
-     "competitors": 4
+     "competitors": 3
     },
     {
      "term": "repeat prescriptions",

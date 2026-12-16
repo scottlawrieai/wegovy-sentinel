@@ -32584,14 +32584,14 @@
      "Drug"
     ],
     "authors": [],
-    "bytes": 495,
+    "bytes": 500,
     "psi": {
-     "score": 53,
+     "score": 65,
      "lcp": "4.7 s",
      "cls": "0",
-     "tbt": "1,110 ms",
-     "fcp": "1.6 s",
-     "si": "7.2 s",
+     "tbt": "430 ms",
+     "fcp": "1.7 s",
+     "si": "7.5 s",
      "strategy": "mobile",
      "field": {
       "lcp_ms": 4806,
@@ -32668,7 +32668,7 @@
      "Further Reading on Weight Loss"
     ],
     "h3n": 12,
-    "wc": 6528,
+    "wc": 6534,
     "faqs": [
      "Lost the Weight and Ready to Keep it Off?",
      "What is Wegovy?",
@@ -32769,14 +32769,14 @@
      "DoseSchedule"
     ],
     "authors": [],
-    "bytes": 675,
+    "bytes": 667,
     "psi": {
-     "score": 69,
-     "lcp": "8.3 s",
-     "cls": "0.085",
-     "tbt": "10 ms",
+     "score": 67,
+     "lcp": "7.9 s",
+     "cls": "0.082",
+     "tbt": "90 ms",
      "fcp": "2.3 s",
-     "si": "4.1 s",
+     "si": "5.5 s",
      "strategy": "mobile",
      "field": {
       "lcp_ms": 1053,
@@ -33232,7 +33232,7 @@
      "name": "Body depth (words)",
      "key": "wc",
      "state": "warn",
-     "evidence": "3679 words vs competitor median 6528"
+     "evidence": "3679 words vs competitor median 6534"
     },
     {
      "name": "FAQ coverage",
@@ -33264,11 +33264,11 @@
    ],
    "body_cov": 96,
    "faq_cov": 60,
-   "comp_median_wc": 6528
+   "comp_median_wc": 6534
   },
   "opps": [
    "Strengthen h1 heading for a primary term (Wegovy)",
-   "Strengthen body depth (words) for a primary term (3679 words vs competitor median 6528)",
+   "Strengthen body depth (words) for a primary term (3679 words vs competitor median 6534)",
    "Strengthen faq coverage for a primary term (27 FAQs, 60% of competitor FAQ topics covered)",
    "Add missing entities competitors cover: Rybelsus",
    "Add 6 FAQ(s) competitors answer that we don't, e.g. \u201cWhat is the most important information I should know about Wegovy \u00ae ?\u201d"

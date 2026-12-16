@@ -33690,7 +33690,7 @@
      "Are there other weight loss tablets?"
     ],
     "h3n": 8,
-    "wc": 3579,
+    "wc": 3585,
     "faqs": [
      "Lost the Weight and Ready to Keep it Off?",
      "What is the Wegovy pill?",
@@ -33814,14 +33814,14 @@
      "OfferShippingDetails"
     ],
     "authors": [],
-    "bytes": 632,
+    "bytes": 641,
     "psi": {
      "score": 75,
-     "lcp": "4.8 s",
+     "lcp": "5.1 s",
      "cls": "0.023",
-     "tbt": "100 ms",
+     "tbt": "90 ms",
      "fcp": "2.1 s",
-     "si": "5.7 s",
+     "si": "5.2 s",
      "strategy": "mobile",
      "field": {
       "lcp_ms": 1094,
@@ -33859,12 +33859,12 @@
     "authors": [],
     "bytes": 0,
     "psi": {
-     "score": 36,
-     "lcp": "8.5 s",
+     "score": 43,
+     "lcp": "8.1 s",
      "cls": "0.014",
-     "tbt": "2,580 ms",
+     "tbt": "1,050 ms",
      "fcp": "1.7 s",
-     "si": "11.4 s",
+     "si": "10.7 s",
      "strategy": "mobile",
      "field": {
       "lcp_ms": 1536,
@@ -33991,14 +33991,14 @@
      "Answer"
     ],
     "authors": [],
-    "bytes": 424,
+    "bytes": 428,
     "psi": {
-     "score": 92,
-     "lcp": "1.2 s",
+     "score": 87,
+     "lcp": "1.4 s",
      "cls": "0",
-     "tbt": "90 ms",
-     "fcp": "1.2 s",
-     "si": "7.3 s",
+     "tbt": "280 ms",
+     "fcp": "1.4 s",
+     "si": "7.2 s",
      "strategy": "mobile",
      "field": {
       "lcp_ms": 1663,
@@ -34274,7 +34274,7 @@
      "BreadcrumbList"
     ],
     "authors": [],
-    "bytes": 657
+    "bytes": 658
    },
    {
     "url": "https://pro.novonordisk.co.uk/products/wegovy/pill/overview.html",
@@ -34504,7 +34504,7 @@
      "name": "Body depth (words)",
      "key": "wc",
      "state": "pass",
-     "evidence": "3543 words vs competitor median 3558"
+     "evidence": "3543 words vs competitor median 3561"
     },
     {
      "name": "FAQ coverage",
@@ -34555,7 +34555,7 @@
    ],
    "body_cov": 94,
    "faq_cov": 33,
-   "comp_median_wc": 3558
+   "comp_median_wc": 3561
   },
   "opps": [
    "Fix faq coverage: 15 FAQs, 33% of competitor FAQ topics covered",

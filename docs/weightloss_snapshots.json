@@ -664576,12 +664576,12 @@
    "of": 6
   },
   "psi": {
-   "score": 55,
+   "score": 57,
    "lcp": "4.0 s",
-   "cls": "0.136",
-   "tbt": "920 ms",
-   "fcp": "1.2 s",
-   "si": "6.7 s",
+   "cls": "0.001",
+   "tbt": "2,600 ms",
+   "fcp": "1.1 s",
+   "si": "3.0 s",
    "strategy": "mobile",
    "field": {
     "lcp_ms": 742,

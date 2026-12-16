@@ -974533,8 +974533,8 @@
   "m": {
    "pill": 41,
    "bwInj": null,
-   "blD": 25,
-   "blT": 78
+   "blD": 26,
+   "blT": 79
   },
   "flags": {
    "wrong": true,
@@ -974754,12 +974754,12 @@
    "of": 6
   },
   "psi": {
-   "score": 59,
-   "lcp": "4.4 s",
-   "cls": "0.157",
-   "tbt": "510 ms",
-   "fcp": "1.2 s",
-   "si": "6.9 s",
+   "score": 67,
+   "lcp": "2.4 s",
+   "cls": "0",
+   "tbt": "3,090 ms",
+   "fcp": "1.3 s",
+   "si": "3.7 s",
    "strategy": "mobile",
    "field": {
     "lcp_ms": 1594,
@@ -974771,7 +974771,7 @@
    }
   },
   "links": {
-   "ours": 25,
+   "ours": 26,
    "comp": {
     "Superdrug": 61,
     "Chemist4U": 35,
@@ -974787,16 +974787,6 @@
       "Boots",
       "Chemist4U",
       "FamilyChemist",
-      "MedExpress",
-      "Superdrug"
-     ]
-    },
-    {
-     "d": "healthcomparehub.com",
-     "n": 4,
-     "who": [
-      "Boots",
-      "Chemist4U",
       "MedExpress",
       "Superdrug"
      ]
@@ -975007,9 +974997,17 @@
       "Boots",
       "Superdrug"
      ]
+    },
+    {
+     "d": "myweightchoices.com",
+     "n": 2,
+     "who": [
+      "MedExpress",
+      "Superdrug"
+     ]
     }
    ],
-   "strong": 28
+   "strong": 27
   }
  }
 ]

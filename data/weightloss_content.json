@@ -30540,14 +30540,14 @@
      "CollegeOrUniversity"
     ],
     "authors": [],
-    "bytes": 791,
+    "bytes": 766,
     "psi": {
-     "score": 66,
+     "score": 68,
      "lcp": "10.1 s",
-     "cls": "0.103",
-     "tbt": "70 ms",
+     "cls": "0.024",
+     "tbt": "40 ms",
      "fcp": "2.3 s",
-     "si": "4.9 s",
+     "si": "5.4 s",
      "strategy": "mobile",
      "field": {
       "lcp_ms": 968,
@@ -30736,12 +30736,12 @@
     "authors": [],
     "bytes": 352,
     "psi": {
-     "score": 87,
+     "score": 86,
      "lcp": "3.8 s",
      "cls": "0.026",
      "tbt": "0 ms",
      "fcp": "2.0 s",
-     "si": "2.7 s",
+     "si": "3.2 s",
      "strategy": "mobile",
      "field": {
       "lcp_ms": 686,
