@@ -1,20 +1,5 @@
 [
  {
-  "date": "2026-11-12",
-  "changes": [
-   {
-    "type": "content",
-    "text": "Body copy −49 words (1,140 → 1,091)",
-    "source": "auto"
-   },
-   {
-    "type": "content",
-    "text": "Topic coverage lost: refill reminders",
-    "source": "auto"
-   }
-  ]
- },
- {
   "date": "2026-11-13",
   "changes": [
    {
@@ -190,6 +175,16 @@
    {
     "type": "content",
     "text": "Body copy −100 words (1,142 → 1,042)",
+    "source": "auto"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-16",
+  "changes": [
+   {
+    "type": "content",
+    "text": "Body copy +44 words (1,042 → 1,086)",
     "source": "auto"
    }
   ]
