@@ -263,5 +263,105 @@
     "source": "auto"
    }
   ]
+ },
+ {
+  "date": "2026-12-21",
+  "changes": [
+   {
+    "type": "structure",
+    "text": "Section added: “Check your pen”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section added: “Look through the pen window”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section added: “Attach a new needle”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section added: “Remove both needle caps”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section added: “Check the flow on a new pen”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section added: “Set your prescribed dose”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section added: “Choose where to inject”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section added: “Give the injection”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section added: “Remove the used needle”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section added: “Replace the pen cap”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section removed: “Wegovy FAQs”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section removed: “Info Leaflet”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section removed: “References”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section removed: “Who wrote and checked this page”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section removed: “More weight loss advice”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section removed: “Wegovy prices compared”",
+    "source": "auto"
+   },
+   {
+    "type": "content",
+    "text": "2 FAQs added: “No drop at the tip?” +1 more",
+    "source": "auto"
+   },
+   {
+    "type": "content",
+    "text": "Body copy +1,212 words (3,679 → 4,891)",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "H3 sub-headings 15 → 26",
+    "source": "auto"
+   }
+  ]
  }
 ]
