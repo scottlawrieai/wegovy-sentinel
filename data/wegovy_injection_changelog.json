@@ -363,5 +363,100 @@
     "source": "auto"
    }
   ]
+ },
+ {
+  "date": "2026-12-22",
+  "changes": [
+   {
+    "type": "structure",
+    "text": "Section added: “Wegovy FAQs”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section added: “Info Leaflet”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section added: “References”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section added: “Who wrote and checked this page”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section added: “More weight loss advice”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section added: “Wegovy prices compared”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section removed: “Check your pen”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section removed: “Look through the pen window”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section removed: “Attach a new needle”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section removed: “Remove both needle caps”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section removed: “Check the flow on a new pen”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section removed: “Set your prescribed dose”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section removed: “Choose where to inject”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section removed: “Give the injection”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section removed: “Remove the used needle”",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "Section removed: “Replace the pen cap”",
+    "source": "auto"
+   },
+   {
+    "type": "content",
+    "text": "Body copy −766 words (4,891 → 4,125)",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "H3 sub-headings 26 → 25",
+    "source": "auto"
+   }
+  ]
  }
 ]
