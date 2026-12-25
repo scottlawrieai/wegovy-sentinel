@@ -6,13 +6,6 @@
    "live": "2026-09-06",
    "series": [
     {
-     "d": "2026-09-22",
-     "clicks": 77,
-     "impr": 7126,
-     "ctr": 1.08,
-     "pos": 5.6
-    },
-    {
      "d": "2026-09-23",
      "clicks": 72,
      "impr": 6126,
@@ -641,18 +634,25 @@
      "impr": 1838,
      "ctr": 0.11,
      "pos": 9.0
+    },
+    {
+     "d": "2026-12-22",
+     "clicks": 1,
+     "impr": 1380,
+     "ctr": 0.07,
+     "pos": 9.5
     }
    ],
    "queries": [
     {
      "q": "sulphur burps",
      "clicks": 20,
-     "impr": 1490,
-     "ctr": 1.3,
+     "impr": 1455,
+     "ctr": 1.4,
      "pos": 4.0,
      "prev": {
-      "clicks": 23,
-      "impr": 6723,
+      "clicks": 22,
+      "impr": 6406,
       "ctr": 0.3,
       "pos": 7.5
      }
@@ -660,12 +660,12 @@
     {
      "q": "sulphur burps and diarrhea on mounjaro",
      "clicks": 6,
-     "impr": 333,
-     "ctr": 1.8,
-     "pos": 3.9,
+     "impr": 352,
+     "ctr": 1.7,
+     "pos": 4.1,
      "prev": {
       "clicks": 1,
-      "impr": 100,
+      "impr": 97,
       "ctr": 1.0,
       "pos": 1.8
      }
@@ -673,51 +673,38 @@
     {
      "q": "how to get rid of sulfur burps fast",
      "clicks": 5,
-     "impr": 304,
-     "ctr": 1.6,
+     "impr": 298,
+     "ctr": 1.7,
      "pos": 4.0,
      "prev": {
       "clicks": 4,
-      "impr": 248,
-      "ctr": 1.6,
-      "pos": 5.5
-     }
-    },
-    {
-     "q": "mounjaro sulfur burps and diarrhea",
-     "clicks": 4,
-     "impr": 389,
-     "ctr": 1.0,
-     "pos": 3.9,
-     "prev": {
-      "clicks": 7,
-      "impr": 423,
-      "ctr": 1.7,
-      "pos": 2.2
+      "impr": 215,
+      "ctr": 1.9,
+      "pos": 4.9
      }
     },
     {
      "q": "eggy burps",
      "clicks": 3,
-     "impr": 1375,
+     "impr": 1355,
      "ctr": 0.2,
-     "pos": 9.1,
+     "pos": 9.2,
      "prev": {
-      "clicks": 59,
-      "impr": 4557,
+      "clicks": 58,
+      "impr": 4388,
       "ctr": 1.3,
-      "pos": 5.0
+      "pos": 5.1
      }
     },
     {
      "q": "how to get rid of sulfur burps instantly",
      "clicks": 3,
-     "impr": 999,
+     "impr": 980,
      "ctr": 0.3,
      "pos": 7.6,
      "prev": {
       "clicks": 12,
-      "impr": 2450,
+      "impr": 2289,
       "ctr": 0.5,
       "pos": 7.5
      }
@@ -725,25 +712,38 @@
     {
      "q": "how to stop sulphur burps",
      "clicks": 3,
-     "impr": 589,
+     "impr": 566,
      "ctr": 0.5,
      "pos": 7.4,
      "prev": {
       "clicks": 3,
-      "impr": 1043,
+      "impr": 1034,
       "ctr": 0.3,
-      "pos": 4.6
+      "pos": 4.7
+     }
+    },
+    {
+     "q": "mounjaro sulfur burps and diarrhea",
+     "clicks": 3,
+     "impr": 376,
+     "ctr": 0.8,
+     "pos": 4.0,
+     "prev": {
+      "clicks": 8,
+      "impr": 430,
+      "ctr": 1.9,
+      "pos": 2.2
      }
     },
     {
      "q": "how to get rid of sulphur burps fast",
      "clicks": 3,
-     "impr": 250,
+     "impr": 240,
      "ctr": 1.2,
-     "pos": 4.7,
+     "pos": 4.5,
      "prev": {
       "clicks": 10,
-      "impr": 357,
+      "impr": 352,
       "ctr": 2.8,
       "pos": 4.8
      }
@@ -751,79 +751,66 @@
     {
      "q": "mounjaro eggy burps and sickness",
      "clicks": 3,
-     "impr": 83,
-     "ctr": 3.6,
-     "pos": 4.2,
+     "impr": 79,
+     "ctr": 3.8,
+     "pos": 4.3,
      "prev": {
       "clicks": 0,
-      "impr": 46,
+      "impr": 50,
       "ctr": 0.0,
-      "pos": 3.2
+      "pos": 3.0
      }
     },
     {
      "q": "sulphur burps mounjaro",
      "clicks": 2,
-     "impr": 641,
+     "impr": 619,
      "ctr": 0.3,
-     "pos": 13.6,
+     "pos": 13.9,
      "prev": {
       "clicks": 14,
-      "impr": 1719,
+      "impr": 1690,
       "ctr": 0.8,
-      "pos": 5.8
+      "pos": 6.0
      }
     },
     {
      "q": "sulfur burps mounjaro",
      "clicks": 2,
-     "impr": 306,
+     "impr": 302,
      "ctr": 0.7,
      "pos": 9.1,
      "prev": {
       "clicks": 4,
-      "impr": 662,
+      "impr": 645,
       "ctr": 0.6,
-      "pos": 4.2
+      "pos": 4.4
      }
     },
     {
      "q": "sulphur burps and stomach pain mounjaro",
      "clicks": 2,
-     "impr": 113,
+     "impr": 114,
      "ctr": 1.8,
-     "pos": 4.2,
+     "pos": 4.4,
      "prev": {
       "clicks": 2,
-      "impr": 51,
-      "ctr": 3.9,
-      "pos": 1.6
+      "impr": 48,
+      "ctr": 4.2,
+      "pos": 1.5
      }
     },
     {
      "q": "mounjaro diarrhea and sulphur burps",
      "clicks": 2,
-     "impr": 58,
+     "impr": 59,
      "ctr": 3.4,
-     "pos": 2.7,
+     "pos": 3.1,
      "prev": {
       "clicks": 2,
-      "impr": 34,
-      "ctr": 5.9,
-      "pos": 1.5
-     }
-    },
-    {
-     "q": "best thing for sulphur burps",
-     "clicks": 2,
-     "impr": 38,
-     "ctr": 5.3,
-     "pos": 4.3,
-     "prev": {
-      "clicks": 4,
-      "impr": 56,
-      "ctr": 7.1,
-      "pos": 2.4
+      "impr": 36,
+      "ctr": 5.6,
+      "pos": 1.4
      }
     },
     {
@@ -834,9 +821,22 @@
      "pos": 5.4,
      "prev": {
       "clicks": 2,
-      "impr": 36,
-      "ctr": 5.6,
+      "impr": 31,
+      "ctr": 6.5,
       "pos": 2.8
+     }
+    },
+    {
+     "q": "arroto de mounjaro",
+     "clicks": 1,
+     "impr": 77,
+     "ctr": 1.3,
+     "pos": 7.9,
+     "prev": {
+      "clicks": 0,
+      "impr": 26,
+      "ctr": 0.0,
+      "pos": 7.5
      }
     }
    ],
@@ -868,13 +868,6 @@
    "label": "what is the ozempic dosage for weight loss",
    "live": "2026-09-07",
    "series": [
-    {
-     "d": "2026-09-22",
-     "clicks": 140,
-     "impr": 10096,
-     "ctr": 1.39,
-     "pos": 3.5
-    },
     {
      "d": "2026-09-23",
      "clicks": 121,
@@ -1504,83 +1497,90 @@
      "impr": 5626,
      "ctr": 0.46,
      "pos": 6.0
+    },
+    {
+     "d": "2026-12-22",
+     "clicks": 20,
+     "impr": 5359,
+     "ctr": 0.37,
+     "pos": 6.3
     }
    ],
    "queries": [
     {
      "q": "maximum dose of ozempic for weight loss",
-     "clicks": 49,
-     "impr": 7295,
+     "clicks": 50,
+     "impr": 7316,
      "ctr": 0.7,
      "pos": 1.5,
      "prev": {
-      "clicks": 93,
-      "impr": 6111,
-      "ctr": 1.5,
-      "pos": 2.3
+      "clicks": 87,
+      "impr": 6182,
+      "ctr": 1.4,
+      "pos": 2.2
      }
     },
     {
      "q": "ozempic dosing for weight loss",
      "clicks": 30,
-     "impr": 2858,
-     "ctr": 1.0,
+     "impr": 2840,
+     "ctr": 1.1,
      "pos": 2.4,
      "prev": {
-      "clicks": 37,
-      "impr": 2934,
-      "ctr": 1.3,
-      "pos": 2.6
+      "clicks": 34,
+      "impr": 3002,
+      "ctr": 1.1,
+      "pos": 2.5
      }
     },
     {
      "q": "ozempic doses",
      "clicks": 28,
-     "impr": 5062,
-     "ctr": 0.6,
+     "impr": 5294,
+     "ctr": 0.5,
      "pos": 2.4,
      "prev": {
-      "clicks": 65,
-      "impr": 5602,
-      "ctr": 1.2,
+      "clicks": 63,
+      "impr": 5656,
+      "ctr": 1.1,
       "pos": 2.1
      }
     },
     {
+     "q": "ozempic dose for weight loss",
+     "clicks": 26,
+     "impr": 1276,
+     "ctr": 2.0,
+     "pos": 2.5,
+     "prev": {
+      "clicks": 62,
+      "impr": 1424,
+      "ctr": 4.4,
+      "pos": 2.0
+     }
+    },
+    {
      "q": "ozempic dosage for weight loss",
-     "clicks": 28,
-     "impr": 1227,
-     "ctr": 2.3,
+     "clicks": 25,
+     "impr": 1234,
+     "ctr": 2.0,
      "pos": 2.2,
      "prev": {
-      "clicks": 40,
-      "impr": 1339,
+      "clicks": 41,
+      "impr": 1360,
       "ctr": 3.0,
       "pos": 2.0
      }
     },
     {
-     "q": "ozempic dose for weight loss",
-     "clicks": 27,
-     "impr": 1274,
-     "ctr": 2.1,
-     "pos": 2.5,
-     "prev": {
-      "clicks": 61,
-      "impr": 1426,
-      "ctr": 4.3,
-      "pos": 2.1
-     }
-    },
-    {
      "q": "what dose of ozempic is best for weight loss",
-     "clicks": 26,
-     "impr": 336,
-     "ctr": 7.7,
-     "pos": 2.2,
+     "clicks": 24,
+     "impr": 324,
+     "ctr": 7.4,
+     "pos": 2.3,
      "prev": {
-      "clicks": 54,
-      "impr": 379,
+      "clicks": 55,
+      "impr": 388,
       "ctr": 14.2,
       "pos": 1.2
      }
@@ -1588,7 +1588,7 @@
     {
      "q": "ozempic 2 mg dose for weight loss reviews",
      "clicks": 17,
-     "impr": 1000,
+     "impr": 997,
      "ctr": 1.7,
      "pos": 5.6,
      "prev": {
@@ -1600,26 +1600,26 @@
     },
     {
      "q": "what is the maximum dosage of ozempic",
-     "clicks": 15,
-     "impr": 3555,
+     "clicks": 14,
+     "impr": 3544,
      "ctr": 0.4,
      "pos": 1.9,
      "prev": {
-      "clicks": 16,
-      "impr": 2991,
+      "clicks": 17,
+      "impr": 3093,
       "ctr": 0.5,
-      "pos": 2.1
+      "pos": 2.0
      }
     },
     {
      "q": "ozempic doses for weight loss",
      "clicks": 14,
-     "impr": 870,
+     "impr": 856,
      "ctr": 1.6,
      "pos": 2.7,
      "prev": {
       "clicks": 14,
-      "impr": 904,
+      "impr": 926,
       "ctr": 1.5,
       "pos": 2.1
      }
@@ -1627,79 +1627,79 @@
     {
      "q": "when to increase ozempic dose for weight loss",
      "clicks": 14,
-     "impr": 484,
-     "ctr": 2.9,
-     "pos": 3.8,
+     "impr": 455,
+     "ctr": 3.1,
+     "pos": 3.9,
      "prev": {
-      "clicks": 44,
-      "impr": 836,
-      "ctr": 5.3,
+      "clicks": 42,
+      "impr": 844,
+      "ctr": 5.0,
       "pos": 3.2
      }
     },
     {
      "q": "ozempic dosage",
-     "clicks": 13,
-     "impr": 5749,
+     "clicks": 12,
+     "impr": 5743,
      "ctr": 0.2,
-     "pos": 3.0,
+     "pos": 2.9,
      "prev": {
-      "clicks": 22,
-      "impr": 6289,
-      "ctr": 0.3,
-      "pos": 2.4
+      "clicks": 23,
+      "impr": 6397,
+      "ctr": 0.4,
+      "pos": 2.5
      }
     },
     {
      "q": "ozempic dosage chart",
      "clicks": 12,
-     "impr": 4063,
+     "impr": 4020,
      "ctr": 0.3,
      "pos": 1.2,
      "prev": {
-      "clicks": 10,
-      "impr": 3684,
+      "clicks": 11,
+      "impr": 3828,
       "ctr": 0.3,
       "pos": 1.3
      }
     },
     {
      "q": "ozempic dosing",
-     "clicks": 12,
-     "impr": 3237,
-     "ctr": 0.4,
+     "clicks": 11,
+     "impr": 3150,
+     "ctr": 0.3,
      "pos": 3.1,
      "prev": {
-      "clicks": 17,
-      "impr": 3344,
+      "clicks": 18,
+      "impr": 3450,
       "ctr": 0.5,
-      "pos": 2.5
+      "pos": 2.4
      }
     },
     {
      "q": "highest dose of ozempic",
-     "clicks": 12,
-     "impr": 1542,
-     "ctr": 0.8,
-     "pos": 2.1,
+     "clicks": 11,
+     "impr": 1509,
+     "ctr": 0.7,
+     "pos": 2.2,
      "prev": {
       "clicks": 6,
-      "impr": 1461,
+      "impr": 1528,
       "ctr": 0.4,
-      "pos": 2.1
+      "pos": 2.0
      }
     },
     {
      "q": "ozempic 2.4 mg dose for weight loss",
      "clicks": 11,
-     "impr": 761,
+     "impr": 768,
      "ctr": 1.4,
-     "pos": 3.7,
+     "pos": 3.9,
      "prev": {
-      "clicks": 60,
-      "impr": 779,
-      "ctr": 7.7,
-      "pos": 2.2
+      "clicks": 56,
+      "impr": 770,
+      "ctr": 7.3,
+      "pos": 2.1
      }
     }
    ],
@@ -1731,13 +1731,6 @@
    "label": "mounjaro hair loss",
    "live": "2026-09-07",
    "series": [
-    {
-     "d": "2026-09-22",
-     "clicks": 21,
-     "impr": 2316,
-     "ctr": 0.91,
-     "pos": 5.7
-    },
     {
      "d": "2026-09-23",
      "clicks": 17,
@@ -2367,72 +2360,79 @@
      "impr": 385,
      "ctr": 0.52,
      "pos": 11.2
+    },
+    {
+     "d": "2026-12-22",
+     "clicks": 0,
+     "impr": 279,
+     "ctr": 0.0,
+     "pos": 12.7
     }
    ],
    "queries": [
     {
      "q": "how to stop mounjaro hair loss female",
      "clicks": 3,
-     "impr": 636,
+     "impr": 623,
      "ctr": 0.5,
-     "pos": 7.7,
+     "pos": 7.9,
      "prev": {
-      "clicks": 11,
-      "impr": 861,
-      "ctr": 1.3,
-      "pos": 4.2
+      "clicks": 10,
+      "impr": 862,
+      "ctr": 1.2,
+      "pos": 4.3
      }
     },
     {
      "q": "does mounjaro cause hair loss",
      "clicks": 2,
-     "impr": 936,
+     "impr": 898,
      "ctr": 0.2,
-     "pos": 13.8,
+     "pos": 14.1,
      "prev": {
-      "clicks": 3,
-      "impr": 3149,
+      "clicks": 2,
+      "impr": 3065,
       "ctr": 0.1,
       "pos": 8.0
      }
     },
     {
-     "q": "mounjaro and hair loss in women",
-     "clicks": 2,
-     "impr": 52,
-     "ctr": 3.8,
-     "pos": 6.0,
-     "prev": {
-      "clicks": 2,
-      "impr": 90,
-      "ctr": 2.2,
-      "pos": 4.5
-     }
-    },
-    {
      "q": "mounjaro hair loss",
      "clicks": 1,
-     "impr": 801,
+     "impr": 795,
      "ctr": 0.1,
-     "pos": 16.6,
+     "pos": 16.9,
      "prev": {
       "clicks": 16,
-      "impr": 2535,
-      "ctr": 0.6,
+      "impr": 2454,
+      "ctr": 0.7,
       "pos": 8.5
      }
     },
     {
      "q": "how to stop hair loss on mounjaro",
      "clicks": 1,
-     "impr": 242,
+     "impr": 238,
      "ctr": 0.4,
      "pos": 10.0,
      "prev": {
       "clicks": 4,
-      "impr": 361,
+      "impr": 355,
       "ctr": 1.1,
-      "pos": 6.0
+      "pos": 6.2
+     }
+    },
+    {
+     "q": "mounjaro and hair loss in women",
+     "clicks": 1,
+     "impr": 48,
+     "ctr": 2.1,
+     "pos": 6.2,
+     "prev": {
+      "clicks": 3,
+      "impr": 88,
+      "ctr": 3.4,
+      "pos": 4.2
      }
     },
     {
@@ -2440,12 +2440,12 @@
      "clicks": 1,
      "impr": 43,
      "ctr": 2.3,
-     "pos": 14.5,
+     "pos": 14.6,
      "prev": {
       "clicks": 2,
-      "impr": 96,
-      "ctr": 2.1,
-      "pos": 7.5
+      "impr": 87,
+      "ctr": 2.3,
+      "pos": 7.7
      }
     },
     {
@@ -2456,7 +2456,7 @@
      "pos": 11.5,
      "prev": {
       "clicks": 1,
-      "impr": 187,
+      "impr": 184,
       "ctr": 0.5,
       "pos": 6.8
      }
@@ -2464,40 +2464,40 @@
     {
      "q": "best vitamins for mounjaro hair loss",
      "clicks": 0,
-     "impr": 77,
+     "impr": 74,
      "ctr": 0.0,
-     "pos": 17.1,
+     "pos": 17.6,
      "prev": {
       "clicks": 0,
-      "impr": 74,
+      "impr": 77,
       "ctr": 0.0,
-      "pos": 13.8
+      "pos": 13.6
      }
     },
     {
      "q": "best thing for hair loss on mounjaro",
      "clicks": 0,
-     "impr": 26,
+     "impr": 24,
      "ctr": 0.0,
-     "pos": 28.6,
+     "pos": 30.5,
      "prev": {
       "clicks": 0,
-      "impr": 41,
+      "impr": 42,
       "ctr": 0.0,
-      "pos": 14.7
+      "pos": 14.5
      }
     },
     {
      "q": "best hair supplements for women on mounjaro",
      "clicks": 0,
-     "impr": 20,
+     "impr": 19,
      "ctr": 0.0,
-     "pos": 15.2,
+     "pos": 15.9,
      "prev": {
       "clicks": 0,
       "impr": 29,
       "ctr": 0.0,
-      "pos": 14.1
+      "pos": 14.0
      }
     },
     {
@@ -2527,6 +2527,19 @@
      }
     },
     {
+     "q": "best treatment for mounjaro hair loss",
+     "clicks": 0,
+     "impr": 5,
+     "ctr": 0.0,
+     "pos": 9.0,
+     "prev": {
+      "clicks": 1,
+      "impr": 10,
+      "ctr": 10.0,
+      "pos": 3.7
+     }
+    },
+    {
      "q": "can manjaro cause hair loss",
      "clicks": 0,
      "impr": 5,
@@ -2534,9 +2547,9 @@
      "pos": 7.6,
      "prev": {
       "clicks": 0,
-      "impr": 49,
+      "impr": 47,
       "ctr": 0.0,
-      "pos": 7.1
+      "pos": 7.2
      }
     },
     {
@@ -2550,19 +2563,6 @@
       "impr": 4,
       "ctr": 0.0,
       "pos": 68.5
-     }
-    },
-    {
-     "q": "best treatment for mounjaro hair loss",
-     "clicks": 0,
-     "impr": 4,
-     "ctr": 0.0,
-     "pos": 8.8,
-     "prev": {
-      "clicks": 1,
-      "impr": 10,
-      "ctr": 10.0,
-      "pos": 3.7
      }
     }
    ],
@@ -2594,13 +2594,6 @@
    "label": "combat mounjaro fatigue",
    "live": "2026-09-07",
    "series": [
-    {
-     "d": "2026-09-22",
-     "clicks": 41,
-     "impr": 2305,
-     "ctr": 1.78,
-     "pos": 4.6
-    },
     {
      "d": "2026-09-23",
      "clicks": 36,
@@ -3230,31 +3223,38 @@
      "impr": 176,
      "ctr": 0.0,
      "pos": 11.4
+    },
+    {
+     "d": "2026-12-22",
+     "clicks": 0,
+     "impr": 106,
+     "ctr": 0.0,
+     "pos": 21.0
     }
    ],
    "queries": [
     {
      "q": "does mounjaro make you tired",
-     "clicks": 8,
-     "impr": 2247,
-     "ctr": 0.4,
-     "pos": 6.3,
+     "clicks": 6,
+     "impr": 2104,
+     "ctr": 0.3,
+     "pos": 6.4,
      "prev": {
-      "clicks": 37,
-      "impr": 5596,
-      "ctr": 0.7,
+      "clicks": 35,
+      "impr": 5542,
+      "ctr": 0.6,
       "pos": 4.7
      }
     },
     {
      "q": "mounjaro fatigue",
      "clicks": 4,
-     "impr": 525,
+     "impr": 501,
      "ctr": 0.8,
-     "pos": 9.4,
+     "pos": 9.7,
      "prev": {
       "clicks": 4,
-      "impr": 969,
+      "impr": 954,
       "ctr": 0.4,
       "pos": 6.2
      }
@@ -3262,51 +3262,38 @@
     {
      "q": "mounjaro tiredness",
      "clicks": 3,
-     "impr": 469,
-     "ctr": 0.6,
-     "pos": 8.2,
+     "impr": 452,
+     "ctr": 0.7,
+     "pos": 8.4,
      "prev": {
-      "clicks": 5,
-      "impr": 662,
-      "ctr": 0.8,
-      "pos": 3.8
-     }
-    },
-    {
-     "q": "can mounjaro make you tired",
-     "clicks": 1,
-     "impr": 777,
-     "ctr": 0.1,
-     "pos": 5.9,
-     "prev": {
-      "clicks": 16,
-      "impr": 1500,
-      "ctr": 1.1,
-      "pos": 4.1
+      "clicks": 4,
+      "impr": 656,
+      "ctr": 0.6,
+      "pos": 3.9
      }
     },
     {
      "q": "fatigue on mounjaro",
      "clicks": 1,
-     "impr": 142,
+     "impr": 139,
      "ctr": 0.7,
-     "pos": 8.0,
+     "pos": 8.3,
      "prev": {
       "clicks": 2,
-      "impr": 167,
+      "impr": 169,
       "ctr": 1.2,
-      "pos": 5.5
+      "pos": 5.6
      }
     },
     {
      "q": "is tiredness a side effect of mounjaro",
      "clicks": 1,
-     "impr": 129,
+     "impr": 128,
      "ctr": 0.8,
-     "pos": 4.4,
+     "pos": 4.5,
      "prev": {
       "clicks": 2,
-      "impr": 196,
+      "impr": 193,
       "ctr": 1.0,
       "pos": 3.4
      }
@@ -3314,38 +3301,38 @@
     {
      "q": "does mounjaro make you tired and cold",
      "clicks": 1,
-     "impr": 101,
+     "impr": 96,
      "ctr": 1.0,
-     "pos": 7.6,
+     "pos": 7.8,
      "prev": {
       "clicks": 1,
-      "impr": 83,
+      "impr": 86,
       "ctr": 1.2,
-      "pos": 4.0
+      "pos": 3.9
      }
     },
     {
      "q": "tiredness on mounjaro",
      "clicks": 1,
-     "impr": 83,
+     "impr": 80,
      "ctr": 1.2,
      "pos": 6.4,
      "prev": {
-      "clicks": 6,
-      "impr": 117,
-      "ctr": 5.1,
-      "pos": 3.2
+      "clicks": 5,
+      "impr": 115,
+      "ctr": 4.3,
+      "pos": 3.3
      }
     },
     {
      "q": "can mounjaro cause tiredness",
      "clicks": 1,
-     "impr": 75,
-     "ctr": 1.3,
+     "impr": 73,
+     "ctr": 1.4,
      "pos": 4.1,
      "prev": {
       "clicks": 0,
-      "impr": 106,
+      "impr": 104,
       "ctr": 0.0,
       "pos": 3.6
      }
@@ -3355,10 +3342,10 @@
      "clicks": 1,
      "impr": 54,
      "ctr": 1.9,
-     "pos": 4.8,
+     "pos": 5.1,
      "prev": {
       "clicks": 3,
-      "impr": 109,
+      "impr": 108,
       "ctr": 2.8,
       "pos": 3.2
      }
@@ -3371,7 +3358,7 @@
      "pos": 4.7,
      "prev": {
       "clicks": 0,
-      "impr": 82,
+      "impr": 81,
       "ctr": 0.0,
       "pos": 5.5
      }
@@ -3384,7 +3371,7 @@
      "pos": 6.2,
      "prev": {
       "clicks": 1,
-      "impr": 77,
+      "impr": 76,
       "ctr": 1.3,
       "pos": 3.9
      }
@@ -3397,35 +3384,48 @@
      "pos": 4.6,
      "prev": {
       "clicks": 2,
-      "impr": 40,
-      "ctr": 5.0,
+      "impr": 39,
+      "ctr": 5.1,
       "pos": 3.7
-     }
-    },
-    {
-     "q": "is fatigue normal on mounjaro",
-     "clicks": 1,
-     "impr": 26,
-     "ctr": 3.8,
-     "pos": 8.4,
-     "prev": {
-      "clicks": 0,
-      "impr": 264,
-      "ctr": 0.0,
-      "pos": 2.9
      }
     },
     {
      "q": "mounjaro tiredness side effect",
      "clicks": 1,
-     "impr": 25,
-     "ctr": 4.0,
-     "pos": 6.0,
+     "impr": 23,
+     "ctr": 4.3,
+     "pos": 6.3,
      "prev": {
       "clicks": 2,
-      "impr": 22,
-      "ctr": 9.1,
-      "pos": 2.5
+      "impr": 24,
+      "ctr": 8.3,
+      "pos": 2.6
+     }
+    },
+    {
+     "q": "is fatigue normal on mounjaro",
+     "clicks": 1,
+     "impr": 17,
+     "ctr": 5.9,
+     "pos": 7.7,
+     "prev": {
+      "clicks": 0,
+      "impr": 273,
+      "ctr": 0.0,
+      "pos": 3.1
+     }
+    },
+    {
+     "q": "exhaustion on mounjaro",
+     "clicks": 1,
+     "impr": 11,
+     "ctr": 9.1,
+     "pos": 8.6,
+     "prev": {
+      "clicks": 1,
+      "impr": 24,
+      "ctr": 4.2,
+      "pos": 3.8
      }
     }
    ],
@@ -3457,13 +3457,6 @@
    "label": "how long wegovy pill to work",
    "live": "2026-09-07",
    "series": [
-    {
-     "d": "2026-09-22",
-     "clicks": 74,
-     "impr": 2479,
-     "ctr": 2.99,
-     "pos": 5.1
-    },
     {
      "d": "2026-09-23",
      "clicks": 57,
@@ -4093,54 +4086,61 @@
      "impr": 390,
      "ctr": 0.77,
      "pos": 15.9
+    },
+    {
+     "d": "2026-12-22",
+     "clicks": 0,
+     "impr": 246,
+     "ctr": 0.0,
+     "pos": 14.5
     }
    ],
    "queries": [
     {
-     "q": "do wegovy pills work",
+     "q": "how long does it take for wegovy pill to work",
      "clicks": 8,
-     "impr": 340,
-     "ctr": 2.4,
-     "pos": 10.3,
+     "impr": 258,
+     "ctr": 3.1,
+     "pos": 2.1,
      "prev": {
-      "clicks": 21,
-      "impr": 587,
-      "ctr": 3.6,
-      "pos": 2.2
+      "clicks": 19,
+      "impr": 389,
+      "ctr": 4.9,
+      "pos": 1.4
      }
     },
     {
-     "q": "how long does it take for wegovy pill to work",
-     "clicks": 8,
-     "impr": 263,
-     "ctr": 3.0,
-     "pos": 2.0,
+     "q": "do wegovy pills work",
+     "clicks": 7,
+     "impr": 332,
+     "ctr": 2.1,
+     "pos": 10.5,
      "prev": {
-      "clicks": 20,
-      "impr": 391,
-      "ctr": 5.1,
-      "pos": 1.4
+      "clicks": 21,
+      "impr": 580,
+      "ctr": 3.6,
+      "pos": 2.3
      }
     },
     {
      "q": "how long for wegovy pill to work",
      "clicks": 7,
-     "impr": 146,
-     "ctr": 4.8,
+     "impr": 139,
+     "ctr": 5.0,
      "pos": 1.7,
      "prev": {
-      "clicks": 26,
-      "impr": 266,
-      "ctr": 9.8,
+      "clicks": 24,
+      "impr": 264,
+      "ctr": 9.1,
       "pos": 1.1
      }
     },
     {
      "q": "wegovy pill how long does it take to work",
      "clicks": 6,
-     "impr": 133,
-     "ctr": 4.5,
-     "pos": 1.9,
+     "impr": 127,
+     "ctr": 4.7,
+     "pos": 2.0,
      "prev": {
       "clicks": 14,
       "impr": 199,
@@ -4149,27 +4149,14 @@
      }
     },
     {
-     "q": "how long does it take for wegovy pill 1.5 to work",
-     "clicks": 6,
-     "impr": 107,
-     "ctr": 5.6,
-     "pos": 1.7,
-     "prev": {
-      "clicks": 5,
-      "impr": 113,
-      "ctr": 4.4,
-      "pos": 1.3
-     }
-    },
-    {
      "q": "how long do wegovy tablets take to work",
      "clicks": 6,
-     "impr": 92,
-     "ctr": 6.5,
-     "pos": 1.3,
+     "impr": 87,
+     "ctr": 6.9,
+     "pos": 1.2,
      "prev": {
       "clicks": 11,
-      "impr": 232,
+      "impr": 234,
       "ctr": 4.7,
       "pos": 1.1
      }
@@ -4177,78 +4164,78 @@
     {
      "q": "how long does the wegovy pill take to work",
      "clicks": 6,
-     "impr": 79,
-     "ctr": 7.6,
+     "impr": 74,
+     "ctr": 8.1,
      "pos": 1.4,
      "prev": {
       "clicks": 6,
-      "impr": 136,
-      "ctr": 4.4,
+      "impr": 132,
+      "ctr": 4.5,
       "pos": 1.3
      }
     },
     {
-     "q": "how quickly does wegovy pill work",
+     "q": "how long does it take for wegovy pill 1.5 to work",
      "clicks": 5,
-     "impr": 46,
-     "ctr": 10.9,
-     "pos": 1.5,
+     "impr": 104,
+     "ctr": 4.8,
+     "pos": 1.7,
      "prev": {
-      "clicks": 5,
-      "impr": 93,
-      "ctr": 5.4,
-      "pos": 1.2
+      "clicks": 6,
+      "impr": 117,
+      "ctr": 5.1,
+      "pos": 1.3
      }
     },
     {
      "q": "does wegovy pill work",
      "clicks": 4,
-     "impr": 175,
-     "ctr": 2.3,
-     "pos": 10.3,
+     "impr": 167,
+     "ctr": 2.4,
+     "pos": 10.5,
      "prev": {
       "clicks": 10,
-      "impr": 492,
-      "ctr": 2.0,
-      "pos": 4.2
-     }
-    },
-    {
-     "q": "how long does it take for wegovy tablets to work",
-     "clicks": 4,
-     "impr": 90,
-     "ctr": 4.4,
-     "pos": 1.5,
-     "prev": {
-      "clicks": 14,
-      "impr": 161,
-      "ctr": 8.7,
-      "pos": 1.3
+      "impr": 483,
+      "ctr": 2.1,
+      "pos": 4.4
      }
     },
     {
      "q": "wegovy tablets how long does it take to work",
      "clicks": 4,
-     "impr": 85,
-     "ctr": 4.7,
+     "impr": 87,
+     "ctr": 4.6,
      "pos": 1.9,
      "prev": {
       "clicks": 10,
-      "impr": 75,
-      "ctr": 13.3,
+      "impr": 71,
+      "ctr": 14.1,
       "pos": 1.1
+     }
+    },
+    {
+     "q": "how quickly does wegovy pill work",
+     "clicks": 4,
+     "impr": 45,
+     "ctr": 8.9,
+     "pos": 1.6,
+     "prev": {
+      "clicks": 6,
+      "impr": 93,
+      "ctr": 6.5,
+      "pos": 1.2
      }
     },
     {
      "q": "how long does it take for the wegovy pill to work",
      "clicks": 4,
-     "impr": 39,
-     "ctr": 10.3,
+     "impr": 36,
+     "ctr": 11.1,
      "pos": 1.4,
      "prev": {
       "clicks": 6,
-      "impr": 121,
-      "ctr": 5.0,
+      "impr": 117,
+      "ctr": 5.1,
       "pos": 1.2
      }
     },
@@ -4259,35 +4246,48 @@
      "ctr": 16.0,
      "pos": 2.3,
      "prev": {
-      "clicks": 1,
-      "impr": 17,
-      "ctr": 5.9,
+      "clicks": 0,
+      "impr": 16,
+      "ctr": 0.0,
       "pos": 1.4
      }
     },
     {
-     "q": "how long does wegovy pill take to work",
+     "q": "how long does it take for wegovy tablets to work",
      "clicks": 3,
-     "impr": 114,
-     "ctr": 2.6,
-     "pos": 1.4,
+     "impr": 90,
+     "ctr": 3.3,
+     "pos": 1.5,
      "prev": {
-      "clicks": 18,
-      "impr": 222,
-      "ctr": 8.1,
-      "pos": 1.2
+      "clicks": 14,
+      "impr": 161,
+      "ctr": 8.7,
+      "pos": 1.3
      }
     },
     {
      "q": "how long does wegovy tablets take to work",
      "clicks": 3,
-     "impr": 73,
-     "ctr": 4.1,
+     "impr": 70,
+     "ctr": 4.3,
      "pos": 2.1,
      "prev": {
-      "clicks": 6,
-      "impr": 130,
-      "ctr": 4.6,
+      "clicks": 5,
+      "impr": 128,
+      "ctr": 3.9,
+      "pos": 1.3
+     }
+    },
+    {
+     "q": "wegovy pills how long does it take to work",
+     "clicks": 3,
+     "impr": 33,
+     "ctr": 9.1,
+     "pos": 1.9,
+     "prev": {
+      "clicks": 2,
+      "impr": 14,
+      "ctr": 14.3,
       "pos": 1.3
      }
     }
@@ -4320,13 +4320,6 @@
    "label": "ask the expert wegovy pill",
    "live": "2026-09-07",
    "series": [
-    {
-     "d": "2026-09-22",
-     "clicks": 2,
-     "impr": 156,
-     "ctr": 1.28,
-     "pos": 7.2
-    },
     {
      "d": "2026-09-23",
      "clicks": 3,
@@ -4956,6 +4949,13 @@
      "impr": 52,
      "ctr": 0.0,
      "pos": 71.2
+    },
+    {
+     "d": "2026-12-22",
+     "clicks": 0,
+     "impr": 56,
+     "ctr": 0.0,
+     "pos": 62.9
     }
    ],
    "queries": [
@@ -5013,18 +5013,18 @@
      "pos": 6.3
     },
     {
-     "q": "best time to take wegovy shot",
-     "clicks": 0,
-     "impr": 3,
-     "ctr": 0.0,
-     "pos": 4.7
-    },
-    {
      "q": "can you cut wegovy pill in half",
      "clicks": 0,
      "impr": 3,
      "ctr": 0.0,
      "pos": 71.0
+    },
+    {
+     "q": "can you drink coffee on wegovy",
+     "clicks": 0,
+     "impr": 3,
+     "ctr": 0.0,
+     "pos": 11.0
     },
     {
      "q": "9 mg vs 25 mg wegovy pill",
@@ -5054,6 +5054,26 @@
      "pos": 4.0
     },
     {
+     "q": "best time to take wegovy shot",
+     "clicks": 0,
+     "impr": 2,
+     "ctr": 0.0,
+     "pos": 4.5,
+     "prev": {
+      "clicks": 0,
+      "impr": 1,
+      "ctr": 0.0,
+      "pos": 5.0
+     }
+    },
+    {
+     "q": "can you drink coffee while on wegovy",
+     "clicks": 0,
+     "impr": 2,
+     "ctr": 0.0,
+     "pos": 6.5
+    },
+    {
      "q": "approximately then",
      "clicks": 0,
      "impr": 1,
@@ -5073,32 +5093,6 @@
      "impr": 1,
      "ctr": 0.0,
      "pos": 13.0
-    },
-    {
-     "q": "can i take two 1.5 mg wegovy pills",
-     "clicks": 0,
-     "impr": 1,
-     "ctr": 0.0,
-     "pos": 1.0,
-     "prev": {
-      "clicks": 0,
-      "impr": 1,
-      "ctr": 0.0,
-      "pos": 11.0
-     }
-    },
-    {
-     "q": "can i take two 1.5 wegovy pills",
-     "clicks": 0,
-     "impr": 1,
-     "ctr": 0.0,
-     "pos": 11.0,
-     "prev": {
-      "clicks": 0,
-      "impr": 9,
-      "ctr": 0.0,
-      "pos": 7.6
-     }
     }
    ],
    "health": {
@@ -5129,13 +5123,6 @@
    "label": "wegovy pill side effects",
    "live": "2026-09-23",
    "series": [
-    {
-     "d": "2026-09-22",
-     "clicks": 12,
-     "impr": 2242,
-     "ctr": 0.54,
-     "pos": 8.9
-    },
     {
      "d": "2026-09-23",
      "clicks": 11,
@@ -5765,18 +5752,25 @@
      "impr": 327,
      "ctr": 0.0,
      "pos": 23.6
+    },
+    {
+     "d": "2026-12-22",
+     "clicks": 0,
+     "impr": 242,
+     "ctr": 0.0,
+     "pos": 36.0
     }
    ],
    "queries": [
     {
      "q": "wegovy pill side effects in men",
      "clicks": 2,
-     "impr": 116,
+     "impr": 115,
      "ctr": 1.7,
-     "pos": 4.0,
+     "pos": 4.1,
      "prev": {
       "clicks": 0,
-      "impr": 43,
+      "impr": 42,
       "ctr": 0.0,
       "pos": 8.5
      }
@@ -5784,53 +5778,53 @@
     {
      "q": "wegovy side effects",
      "clicks": 1,
-     "impr": 247,
+     "impr": 231,
      "ctr": 0.4,
-     "pos": 50.7,
+     "pos": 53.3,
      "prev": {
       "clicks": 1,
-      "impr": 463,
+      "impr": 461,
       "ctr": 0.2,
-      "pos": 17.9
+      "pos": 18.6
      }
     },
     {
      "q": "side effects of wegovy pill",
      "clicks": 1,
-     "impr": 198,
+     "impr": 195,
      "ctr": 0.5,
      "pos": 10.2,
      "prev": {
       "clicks": 0,
-      "impr": 859,
+      "impr": 835,
       "ctr": 0.0,
-      "pos": 8.7
+      "pos": 8.8
      }
     },
     {
      "q": "25 mg wegovy pill side effects",
      "clicks": 1,
-     "impr": 26,
-     "ctr": 3.8,
-     "pos": 6.1,
+     "impr": 23,
+     "ctr": 4.3,
+     "pos": 6.0,
      "prev": {
       "clicks": 0,
       "impr": 27,
       "ctr": 0.0,
-      "pos": 3.4
+      "pos": 3.5
      }
     },
     {
-     "q": "voy tablets side effects",
+     "q": "side effects of 4mg wegovy pill",
      "clicks": 1,
-     "impr": 7,
-     "ctr": 14.3,
-     "pos": 11.0,
+     "impr": 3,
+     "ctr": 33.3,
+     "pos": 5.0,
      "prev": {
-      "clicks": 0,
-      "impr": 137,
-      "ctr": 0.0,
-      "pos": 9.5
+      "clicks": 1,
+      "impr": 9,
+      "ctr": 11.1,
+      "pos": 8.2
      }
     },
     {
@@ -5847,29 +5841,16 @@
      }
     },
     {
-     "q": "side effects of 4mg wegovy pill",
-     "clicks": 1,
-     "impr": 2,
-     "ctr": 50.0,
-     "pos": 7.0,
-     "prev": {
-      "clicks": 1,
-      "impr": 9,
-      "ctr": 11.1,
-      "pos": 8.2
-     }
-    },
-    {
      "q": "25mg wegovy pill side effects",
      "clicks": 0,
-     "impr": 8,
+     "impr": 7,
      "ctr": 0.0,
-     "pos": 6.6,
+     "pos": 7.4,
      "prev": {
       "clicks": 0,
       "impr": 27,
       "ctr": 0.0,
-      "pos": 1.9
+      "pos": 1.7
      }
     },
     {
@@ -5878,6 +5859,19 @@
      "impr": 4,
      "ctr": 0.0,
      "pos": 10.8
+    },
+    {
+     "q": "9 mg wegovy pill side effects",
+     "clicks": 0,
+     "impr": 3,
+     "ctr": 0.0,
+     "pos": 9.7,
+     "prev": {
+      "clicks": 0,
+      "impr": 8,
+      "ctr": 0.0,
+      "pos": 7.0
+     }
     },
     {
      "q": "1.5mg wegovy pill side effects",
@@ -5962,13 +5956,6 @@
    "label": "can you drink alcohol on mounjaro",
    "live": "2026-09-23",
    "series": [
-    {
-     "d": "2026-09-22",
-     "clicks": 3,
-     "impr": 1000,
-     "ctr": 0.3,
-     "pos": 9.2
-    },
     {
      "d": "2026-09-23",
      "clicks": 1,
@@ -6598,15 +6585,22 @@
      "impr": 163,
      "ctr": 0.0,
      "pos": 14.9
+    },
+    {
+     "d": "2026-12-22",
+     "clicks": 0,
+     "impr": 136,
+     "ctr": 0.0,
+     "pos": 16.7
     }
    ],
    "queries": [
     {
      "q": "alcohol and mounjaro",
      "clicks": 0,
-     "impr": 29,
+     "impr": 30,
      "ctr": 0.0,
-     "pos": 24.5,
+     "pos": 24.6,
      "prev": {
       "clicks": 0,
       "impr": 35,
@@ -6617,14 +6611,14 @@
     {
      "q": "best alcohol to drink on mounjaro",
      "clicks": 0,
-     "impr": 27,
+     "impr": 24,
      "ctr": 0.0,
-     "pos": 46.5,
+     "pos": 43.0,
      "prev": {
       "clicks": 0,
-      "impr": 15,
+      "impr": 18,
       "ctr": 0.0,
-      "pos": 26.7
+      "pos": 34.6
      }
     },
     {
@@ -6643,14 +6637,14 @@
     {
      "q": "alcohol on mounjaro",
      "clicks": 0,
-     "impr": 18,
+     "impr": 16,
      "ctr": 0.0,
-     "pos": 48.9,
+     "pos": 44.1,
      "prev": {
       "clicks": 0,
       "impr": 16,
       "ctr": 0.0,
-      "pos": 20.1
+      "pos": 28.5
      }
     },
     {
@@ -6674,29 +6668,29 @@
      "pos": 25.4
     },
     {
-     "q": "best alcohol to drink on mounjaro nhs",
-     "clicks": 0,
-     "impr": 7,
-     "ctr": 0.0,
-     "pos": 38.6,
-     "prev": {
-      "clicks": 0,
-      "impr": 4,
-      "ctr": 0.0,
-      "pos": 29.2
-     }
-    },
-    {
      "q": "can alcohol affect mounjaro",
      "clicks": 0,
-     "impr": 7,
+     "impr": 8,
      "ctr": 0.0,
-     "pos": 15.6,
+     "pos": 16.0,
      "prev": {
       "clicks": 0,
       "impr": 6,
       "ctr": 0.0,
       "pos": 12.5
+     }
+    },
+    {
+     "q": "best alcohol to drink on mounjaro nhs",
+     "clicks": 0,
+     "impr": 5,
+     "ctr": 0.0,
+     "pos": 29.2,
+     "prev": {
+      "clicks": 0,
+      "impr": 6,
+      "ctr": 0.0,
+      "pos": 40.2
      }
     },
     {
@@ -6753,6 +6747,19 @@
      "pos": 17.0
     },
     {
+     "q": "can i drink alcohol after taking mounjaro",
+     "clicks": 0,
+     "impr": 4,
+     "ctr": 0.0,
+     "pos": 18.8,
+     "prev": {
+      "clicks": 0,
+      "impr": 4,
+      "ctr": 0.0,
+      "pos": 1.0
+     }
+    },
+    {
      "q": "alcohol mounjaro",
      "clicks": 0,
      "impr": 3,
@@ -6763,19 +6770,6 @@
       "impr": 4,
       "ctr": 0.0,
       "pos": 36.0
-     }
-    },
-    {
-     "q": "can i drink alcohol after taking mounjaro",
-     "clicks": 0,
-     "impr": 3,
-     "ctr": 0.0,
-     "pos": 18.3,
-     "prev": {
-      "clicks": 0,
-      "impr": 6,
-      "ctr": 0.0,
-      "pos": 4.0
      }
     }
    ],
@@ -6807,13 +6801,6 @@
    "label": "mounjaro supplements",
    "live": "2026-09-23",
    "series": [
-    {
-     "d": "2026-09-22",
-     "clicks": 10,
-     "impr": 933,
-     "ctr": 1.07,
-     "pos": 6.9
-    },
     {
      "d": "2026-09-23",
      "clicks": 11,
@@ -7443,46 +7430,40 @@
      "impr": 267,
      "ctr": 0.0,
      "pos": 12.8
+    },
+    {
+     "d": "2026-12-22",
+     "clicks": 1,
+     "impr": 186,
+     "ctr": 0.54,
+     "pos": 14.8
     }
    ],
    "queries": [
     {
-     "q": "mounjaro supplements",
-     "clicks": 3,
-     "impr": 166,
-     "ctr": 1.8,
-     "pos": 17.1,
-     "prev": {
-      "clicks": 2,
-      "impr": 220,
-      "ctr": 0.9,
-      "pos": 8.7
-     }
-    },
-    {
      "q": "best supplements to take while on mounjaro",
      "clicks": 2,
-     "impr": 182,
+     "impr": 175,
      "ctr": 1.1,
-     "pos": 7.9,
+     "pos": 7.8,
      "prev": {
       "clicks": 1,
-      "impr": 334,
+      "impr": 332,
       "ctr": 0.3,
-      "pos": 8.1
+      "pos": 8.2
      }
     },
     {
-     "q": "supplements to take while on mounjaro",
-     "clicks": 1,
-     "impr": 94,
-     "ctr": 1.1,
-     "pos": 8.1,
+     "q": "mounjaro supplements",
+     "clicks": 2,
+     "impr": 168,
+     "ctr": 1.2,
+     "pos": 17.7,
      "prev": {
-      "clicks": 0,
-      "impr": 106,
-      "ctr": 0.0,
-      "pos": 6.5
+      "clicks": 3,
+      "impr": 217,
+      "ctr": 1.4,
+      "pos": 8.7
      }
     },
     {
@@ -7493,7 +7474,7 @@
      "pos": 11.9,
      "prev": {
       "clicks": 1,
-      "impr": 101,
+      "impr": 98,
       "ctr": 1.0,
       "pos": 9.0
      }
@@ -7501,22 +7482,22 @@
     {
      "q": "mounjaro and magnesium glycinate",
      "clicks": 1,
-     "impr": 60,
+     "impr": 59,
      "ctr": 1.7,
-     "pos": 14.2,
+     "pos": 14.3,
      "prev": {
       "clicks": 0,
-      "impr": 63,
+      "impr": 62,
       "ctr": 0.0,
-      "pos": 9.8
+      "pos": 9.9
      }
     },
     {
      "q": "mounjaro supplement",
      "clicks": 1,
-     "impr": 31,
-     "ctr": 3.2,
-     "pos": 9.9,
+     "impr": 32,
+     "ctr": 3.1,
+     "pos": 10.0,
      "prev": {
       "clicks": 0,
       "impr": 33,
@@ -7527,22 +7508,22 @@
     {
      "q": "can you take magnesium glycinate with mounjaro",
      "clicks": 1,
-     "impr": 16,
-     "ctr": 6.2,
-     "pos": 3.8,
+     "impr": 15,
+     "ctr": 6.7,
+     "pos": 4.0,
      "prev": {
       "clicks": 1,
-      "impr": 24,
-      "ctr": 4.2,
-      "pos": 3.1
+      "impr": 26,
+      "ctr": 3.8,
+      "pos": 2.9
      }
     },
     {
      "q": "best multivitamin for men on mounjaro",
      "clicks": 1,
-     "impr": 10,
-     "ctr": 10.0,
-     "pos": 19.2,
+     "impr": 12,
+     "ctr": 8.3,
+     "pos": 18.2,
      "prev": {
       "clicks": 0,
       "impr": 5,
@@ -7569,20 +7550,20 @@
      "clicks": 0,
      "impr": 23,
      "ctr": 0.0,
-     "pos": 34.7,
+     "pos": 35.1,
      "prev": {
       "clicks": 0,
-      "impr": 13,
+      "impr": 15,
       "ctr": 0.0,
-      "pos": 28.9
+      "pos": 29.1
      }
     },
     {
      "q": "best collagen to take while on mounjaro uk",
      "clicks": 0,
-     "impr": 19,
+     "impr": 20,
      "ctr": 0.0,
-     "pos": 32.2,
+     "pos": 32.5,
      "prev": {
       "clicks": 0,
       "impr": 8,
@@ -7617,11 +7598,24 @@
      }
     },
     {
-     "q": "<user-context>i am in poland.</user-context> najlepszy suplement na zm\u0119czenie przy mounjaro",
+     "q": "best collagen for mounjaro",
      "clicks": 0,
      "impr": 4,
      "ctr": 0.0,
-     "pos": 5.5
+     "pos": 31.2
+    },
+    {
+     "q": "<user-context>i am in poland.</user-context> najlepszy suplement na zm\u0119czenie przy mounjaro",
+     "clicks": 0,
+     "impr": 3,
+     "ctr": 0.0,
+     "pos": 6.7,
+     "prev": {
+      "clicks": 0,
+      "impr": 1,
+      "ctr": 0.0,
+      "pos": 2.0
+     }
     }
    ],
    "health": {
@@ -7652,13 +7646,6 @@
    "label": "how long can you take lymecycline for",
    "live": "2026-09-23",
    "series": [
-    {
-     "d": "2026-09-22",
-     "clicks": 12,
-     "impr": 1185,
-     "ctr": 1.01,
-     "pos": 8.6
-    },
     {
      "d": "2026-09-23",
      "clicks": 11,
@@ -8288,19 +8275,26 @@
      "impr": 259,
      "ctr": 1.54,
      "pos": 13.7
+    },
+    {
+     "d": "2026-12-22",
+     "clicks": 1,
+     "impr": 174,
+     "ctr": 0.57,
+     "pos": 18.8
     }
    ],
    "queries": [
     {
      "q": "can you take lymecycline long term",
-     "clicks": 4,
-     "impr": 42,
-     "ctr": 9.5,
-     "pos": 2.9,
+     "clicks": 3,
+     "impr": 43,
+     "ctr": 7.0,
+     "pos": 3.0,
      "prev": {
-      "clicks": 4,
-      "impr": 49,
-      "ctr": 8.2,
+      "clicks": 5,
+      "impr": 47,
+      "ctr": 10.6,
       "pos": 1.5
      }
     },
@@ -8320,25 +8314,25 @@
     {
      "q": "how long can you take lymecycline for acne",
      "clicks": 2,
-     "impr": 26,
-     "ctr": 7.7,
-     "pos": 3.4,
+     "impr": 23,
+     "ctr": 8.7,
+     "pos": 3.9,
      "prev": {
       "clicks": 1,
-      "impr": 29,
-      "ctr": 3.4,
-      "pos": 2.0
+      "impr": 31,
+      "ctr": 3.2,
+      "pos": 2.2
      }
     },
     {
      "q": "how long can you take lymecycline for",
      "clicks": 1,
-     "impr": 210,
+     "impr": 207,
      "ctr": 0.5,
      "pos": 4.1,
      "prev": {
       "clicks": 4,
-      "impr": 158,
+      "impr": 163,
       "ctr": 2.5,
       "pos": 2.4
      }
@@ -8348,7 +8342,7 @@
      "clicks": 1,
      "impr": 98,
      "ctr": 1.0,
-     "pos": 5.7,
+     "pos": 5.8,
      "prev": {
       "clicks": 7,
       "impr": 95,
@@ -8359,9 +8353,9 @@
     {
      "q": "lymecycline how long can you take it for",
      "clicks": 1,
-     "impr": 44,
-     "ctr": 2.3,
-     "pos": 3.8,
+     "impr": 46,
+     "ctr": 2.2,
+     "pos": 3.9,
      "prev": {
       "clicks": 1,
       "impr": 40,
@@ -8372,40 +8366,53 @@
     {
      "q": "lymecycline side effects",
      "clicks": 1,
-     "impr": 38,
+     "impr": 39,
      "ctr": 2.6,
-     "pos": 18.0,
+     "pos": 17.6,
      "prev": {
       "clicks": 0,
-      "impr": 87,
+      "impr": 81,
       "ctr": 0.0,
-      "pos": 12.9
-     }
-    },
-    {
-     "q": "lymecycline 408mg",
-     "clicks": 1,
-     "impr": 32,
-     "ctr": 3.1,
-     "pos": 40.1,
-     "prev": {
-      "clicks": 0,
-      "impr": 125,
-      "ctr": 0.0,
-      "pos": 15.5
+      "pos": 13.1
      }
     },
     {
      "q": "how long can you be on lymecycline for",
      "clicks": 1,
-     "impr": 31,
-     "ctr": 3.2,
-     "pos": 2.5,
+     "impr": 33,
+     "ctr": 3.0,
+     "pos": 2.6,
      "prev": {
       "clicks": 2,
-      "impr": 18,
-      "ctr": 11.1,
-      "pos": 1.3
+      "impr": 17,
+      "ctr": 11.8,
+      "pos": 1.4
+     }
+    },
+    {
+     "q": "lymecycline 408mg",
+     "clicks": 1,
+     "impr": 29,
+     "ctr": 3.4,
+     "pos": 38.2,
+     "prev": {
+      "clicks": 0,
+      "impr": 121,
+      "ctr": 0.0,
+      "pos": 17.0
+     }
+    },
+    {
+     "q": "how long should you take lymecycline for",
+     "clicks": 1,
+     "impr": 20,
+     "ctr": 5.0,
+     "pos": 3.9,
+     "prev": {
+      "clicks": 0,
+      "impr": 20,
+      "ctr": 0.0,
+      "pos": 2.0
      }
     },
     {
@@ -8419,19 +8426,6 @@
       "impr": 10,
       "ctr": 0.0,
       "pos": 1.3
-     }
-    },
-    {
-     "q": "how long should you take lymecycline for",
-     "clicks": 1,
-     "impr": 19,
-     "ctr": 5.3,
-     "pos": 3.6,
-     "prev": {
-      "clicks": 0,
-      "impr": 19,
-      "ctr": 0.0,
-      "pos": 1.9
      }
     },
     {
@@ -8450,27 +8444,27 @@
     {
      "q": "how long can you be on lymecycline for acne",
      "clicks": 1,
-     "impr": 12,
-     "ctr": 8.3,
-     "pos": 2.9,
+     "impr": 11,
+     "ctr": 9.1,
+     "pos": 3.1,
      "prev": {
       "clicks": 2,
-      "impr": 10,
-      "ctr": 20.0,
-      "pos": 1.7
+      "impr": 11,
+      "ctr": 18.2,
+      "pos": 1.6
      }
     },
     {
      "q": "lymecycline before and after",
      "clicks": 1,
-     "impr": 5,
-     "ctr": 20.0,
-     "pos": 2.8,
+     "impr": 6,
+     "ctr": 16.7,
+     "pos": 17.5,
      "prev": {
       "clicks": 0,
-      "impr": 23,
+      "impr": 24,
       "ctr": 0.0,
-      "pos": 13.3
+      "pos": 12.8
      }
     },
     {
@@ -8509,13 +8503,6 @@
    "label": "pill straight after sex pregnancy",
    "live": "2026-09-23",
    "series": [
-    {
-     "d": "2026-09-22",
-     "clicks": 8,
-     "impr": 1926,
-     "ctr": 0.42,
-     "pos": 7.6
-    },
     {
      "d": "2026-09-23",
      "clicks": 4,
@@ -9145,6 +9132,13 @@
      "impr": 315,
      "ctr": 0.0,
      "pos": 28.7
+    },
+    {
+     "d": "2026-12-22",
+     "clicks": 0,
+     "impr": 252,
+     "ctr": 0.0,
+     "pos": 27.9
     }
    ],
    "queries": [
@@ -9156,22 +9150,22 @@
      "pos": 9.7,
      "prev": {
       "clicks": 0,
-      "impr": 4,
+      "impr": 3,
       "ctr": 0.0,
-      "pos": 9.2
+      "pos": 9.3
      }
     },
     {
      "q": "can i get pregnant while taking zinnia f",
      "clicks": 0,
-     "impr": 17,
+     "impr": 15,
      "ctr": 0.0,
-     "pos": 7.3,
+     "pos": 7.4,
      "prev": {
       "clicks": 0,
-      "impr": 35,
+      "impr": 36,
       "ctr": 0.0,
-      "pos": 5.4
+      "pos": 5.5
      }
     },
     {
@@ -9256,24 +9250,11 @@
      "pos": 49.0
     },
     {
-     "q": "can i take birth control pills after intercourse",
+     "q": "can you be on the pill and get pregnant",
      "clicks": 0,
      "impr": 2,
      "ctr": 0.0,
-     "pos": 3.5,
-     "prev": {
-      "clicks": 0,
-      "impr": 2,
-      "ctr": 0.0,
-      "pos": 6.5
-     }
-    },
-    {
-     "q": "can u get pregnant on the pill",
-     "clicks": 0,
-     "impr": 2,
-     "ctr": 0.0,
-     "pos": 42.0
+     "pos": 51.5
     },
     {
      "q": "birth control pills prevent ovulation",
@@ -9290,9 +9271,22 @@
      "pos": 10.0,
      "prev": {
       "clicks": 0,
-      "impr": 6,
+      "impr": 5,
       "ctr": 0.0,
-      "pos": 8.5
+      "pos": 8.4
+     }
+    },
+    {
+     "q": "can i get pregnant while taking levofem",
+     "clicks": 0,
+     "impr": 1,
+     "ctr": 0.0,
+     "pos": 9.0,
+     "prev": {
+      "clicks": 0,
+      "impr": 10,
+      "ctr": 0.0,
+      "pos": 10.9
      }
     }
    ],
@@ -9324,13 +9318,6 @@
    "label": "mounjaro vs wegovy",
    "live": "2026-09-23",
    "series": [
-    {
-     "d": "2026-09-22",
-     "clicks": 9,
-     "impr": 780,
-     "ctr": 1.15,
-     "pos": 14.5
-    },
     {
      "d": "2026-09-23",
      "clicks": 4,
@@ -9960,83 +9947,77 @@
      "impr": 418,
      "ctr": 0.0,
      "pos": 41.1
+    },
+    {
+     "d": "2026-12-22",
+     "clicks": 0,
+     "impr": 430,
+     "ctr": 0.0,
+     "pos": 38.6
     }
    ],
    "queries": [
     {
      "q": "wegovy vs mounjaro doses",
      "clicks": 2,
-     "impr": 123,
-     "ctr": 1.6,
-     "pos": 15.4,
+     "impr": 119,
+     "ctr": 1.7,
+     "pos": 14.7,
      "prev": {
       "clicks": 3,
-      "impr": 153,
-      "ctr": 2.0,
-      "pos": 11.7
+      "impr": 156,
+      "ctr": 1.9,
+      "pos": 12.4
      }
     },
     {
      "q": "wegovy dosage vs mounjaro",
      "clicks": 2,
-     "impr": 38,
-     "ctr": 5.3,
-     "pos": 3.5,
+     "impr": 40,
+     "ctr": 5.0,
+     "pos": 3.8,
      "prev": {
       "clicks": 1,
-      "impr": 32,
-      "ctr": 3.1,
-      "pos": 6.8
-     }
-    },
-    {
-     "q": "mounjaro vs wegovy doses",
-     "clicks": 2,
-     "impr": 12,
-     "ctr": 16.7,
-     "pos": 1.5,
-     "prev": {
-      "clicks": 0,
-      "impr": 23,
-      "ctr": 0.0,
-      "pos": 2.1
+      "impr": 31,
+      "ctr": 3.2,
+      "pos": 7.0
      }
     },
     {
      "q": "wegovy vs mounjaro",
      "clicks": 1,
-     "impr": 571,
+     "impr": 578,
      "ctr": 0.2,
-     "pos": 59.5,
+     "pos": 59.6,
      "prev": {
       "clicks": 0,
-      "impr": 967,
+      "impr": 945,
       "ctr": 0.0,
-      "pos": 25.6
+      "pos": 25.9
      }
     },
     {
      "q": "wegovy and mounjaro dose comparison",
      "clicks": 1,
-     "impr": 78,
+     "impr": 76,
      "ctr": 1.3,
-     "pos": 10.2,
+     "pos": 10.4,
      "prev": {
       "clicks": 0,
-      "impr": 70,
+      "impr": 69,
       "ctr": 0.0,
-      "pos": 3.2
+      "pos": 3.3
      }
     },
     {
      "q": "wegovy vs mounjaro dosage",
      "clicks": 1,
-     "impr": 73,
+     "impr": 72,
      "ctr": 1.4,
      "pos": 3.1,
      "prev": {
       "clicks": 1,
-      "impr": 264,
+      "impr": 265,
       "ctr": 0.4,
       "pos": 1.7
      }
@@ -10044,27 +10025,27 @@
     {
      "q": "mounjaro vs wegovy dosage chart",
      "clicks": 1,
-     "impr": 36,
-     "ctr": 2.8,
-     "pos": 17.6,
+     "impr": 35,
+     "ctr": 2.9,
+     "pos": 18.0,
      "prev": {
       "clicks": 0,
       "impr": 48,
       "ctr": 0.0,
-      "pos": 15.1
+      "pos": 15.0
      }
     },
     {
      "q": "wegovy doses vs mounjaro",
      "clicks": 1,
-     "impr": 32,
-     "ctr": 3.1,
-     "pos": 3.9,
+     "impr": 33,
+     "ctr": 3.0,
+     "pos": 3.8,
      "prev": {
       "clicks": 2,
-      "impr": 40,
-      "ctr": 5.0,
-      "pos": 1.8
+      "impr": 38,
+      "ctr": 5.3,
+      "pos": 1.7
      }
     },
     {
@@ -10094,6 +10075,19 @@
      }
     },
     {
+     "q": "mounjaro vs wegovy doses",
+     "clicks": 1,
+     "impr": 11,
+     "ctr": 9.1,
+     "pos": 1.5,
+     "prev": {
+      "clicks": 1,
+      "impr": 23,
+      "ctr": 4.3,
+      "pos": 2.0
+     }
+    },
+    {
      "q": "mounjaro 2.5 mg vs wegovy",
      "clicks": 1,
      "impr": 8,
@@ -10109,9 +10103,9 @@
     {
      "q": "mounjaro 2.5 vs wegovy 0.25",
      "clicks": 1,
-     "impr": 7,
-     "ctr": 14.3,
-     "pos": 4.1,
+     "impr": 8,
+     "ctr": 12.5,
+     "pos": 4.4,
      "prev": {
       "clicks": 0,
       "impr": 15,
@@ -10122,28 +10116,22 @@
     {
      "q": "0.5 wegovy equivalent to mounjaro",
      "clicks": 0,
-     "impr": 33,
+     "impr": 30,
      "ctr": 0.0,
-     "pos": 2.4,
+     "pos": 2.5,
      "prev": {
       "clicks": 0,
-      "impr": 19,
+      "impr": 20,
       "ctr": 0.0,
-      "pos": 2.0
+      "pos": 1.4
      }
     },
     {
-     "q": "1.7 mg wegovy equivalent to mounjaro",
+     "q": "0.25 wegovy equivalent to mounjaro",
      "clicks": 0,
-     "impr": 9,
+     "impr": 8,
      "ctr": 0.0,
-     "pos": 1.0,
-     "prev": {
-      "clicks": 0,
-      "impr": 7,
-      "ctr": 0.0,
-      "pos": 1.0
-     }
+     "pos": 2.2
     },
     {
      "q": "0.5mg wegovy equivalent to mounjaro",
@@ -10187,13 +10175,6 @@
    "label": "wegovy pills vs mounjaro",
    "live": "2026-09-23",
    "series": [
-    {
-     "d": "2026-09-22",
-     "clicks": 11,
-     "impr": 587,
-     "ctr": 1.87,
-     "pos": 18.8
-    },
     {
      "d": "2026-09-23",
      "clicks": 16,
@@ -10823,31 +10804,38 @@
      "impr": 169,
      "ctr": 0.0,
      "pos": 54.6
+    },
+    {
+     "d": "2026-12-22",
+     "clicks": 0,
+     "impr": 151,
+     "ctr": 0.0,
+     "pos": 43.3
     }
    ],
    "queries": [
     {
      "q": "wegovy pill vs mounjaro",
      "clicks": 2,
-     "impr": 601,
+     "impr": 591,
      "ctr": 0.3,
-     "pos": 6.6,
+     "pos": 7.0,
      "prev": {
-      "clicks": 14,
-      "impr": 646,
-      "ctr": 2.2,
-      "pos": 2.5
+      "clicks": 13,
+      "impr": 655,
+      "ctr": 2.0,
+      "pos": 2.6
      }
     },
     {
      "q": "wegovy pill vs mounjaro injection",
      "clicks": 1,
-     "impr": 95,
+     "impr": 93,
      "ctr": 1.1,
      "pos": 4.5,
      "prev": {
       "clicks": 8,
-      "impr": 253,
+      "impr": 250,
       "ctr": 3.2,
       "pos": 1.8
      }
@@ -10855,14 +10843,14 @@
     {
      "q": "wegovy pills vs mounjaro",
      "clicks": 1,
-     "impr": 39,
-     "ctr": 2.6,
-     "pos": 3.7,
+     "impr": 36,
+     "ctr": 2.8,
+     "pos": 3.6,
      "prev": {
-      "clicks": 1,
-      "impr": 51,
-      "ctr": 2.0,
-      "pos": 2.1
+      "clicks": 0,
+      "impr": 52,
+      "ctr": 0.0,
+      "pos": 2.2
      }
     },
     {
@@ -10872,9 +10860,9 @@
      "ctr": 5.0,
      "pos": 2.6,
      "prev": {
-      "clicks": 4,
-      "impr": 42,
-      "ctr": 9.5,
+      "clicks": 3,
+      "impr": 41,
+      "ctr": 7.3,
       "pos": 1.8
      }
     },
@@ -10899,7 +10887,7 @@
      "pos": 85.2,
      "prev": {
       "clicks": 0,
-      "impr": 34,
+      "impr": 32,
       "ctr": 0.0,
       "pos": 73.2
      }
@@ -10907,22 +10895,22 @@
     {
      "q": "difference between wegovy and mounjaro",
      "clicks": 0,
-     "impr": 23,
+     "impr": 19,
      "ctr": 0.0,
-     "pos": 79.2,
+     "pos": 79.7,
      "prev": {
       "clicks": 0,
-      "impr": 36,
+      "impr": 40,
       "ctr": 0.0,
-      "pos": 52.5
+      "pos": 54.9
      }
     },
     {
      "q": "compare wegovy and mounjaro",
      "clicks": 0,
-     "impr": 19,
+     "impr": 17,
      "ctr": 0.0,
-     "pos": 76.5,
+     "pos": 75.0,
      "prev": {
       "clicks": 0,
       "impr": 35,
@@ -10933,12 +10921,12 @@
     {
      "q": "apa yang ditunjukkan studi surmount-5 tentang mounjaro dibanding wegovy",
      "clicks": 0,
-     "impr": 8,
+     "impr": 7,
      "ctr": 0.0,
-     "pos": 8.1,
+     "pos": 8.0,
      "prev": {
       "clicks": 0,
-      "impr": 2,
+      "impr": 3,
       "ctr": 0.0,
       "pos": 9.0
      }
@@ -10951,9 +10939,9 @@
      "pos": 5.5,
      "prev": {
       "clicks": 2,
-      "impr": 30,
-      "ctr": 6.7,
-      "pos": 3.0
+      "impr": 26,
+      "ctr": 7.7,
+      "pos": 3.2
      }
     },
     {
@@ -10977,9 +10965,9 @@
      "pos": 81.8,
      "prev": {
       "clicks": 0,
-      "impr": 10,
+      "impr": 8,
       "ctr": 0.0,
-      "pos": 52.6
+      "pos": 47.2
      }
     },
     {
@@ -11032,13 +11020,6 @@
    "label": "switching mounjaro to wegovy pill",
    "live": "2026-09-23",
    "series": [
-    {
-     "d": "2026-09-22",
-     "clicks": 10,
-     "impr": 590,
-     "ctr": 1.69,
-     "pos": 13.8
-    },
     {
      "d": "2026-09-23",
      "clicks": 6,
@@ -11668,6 +11649,13 @@
      "impr": 52,
      "ctr": 0.0,
      "pos": 48.3
+    },
+    {
+     "d": "2026-12-22",
+     "clicks": 0,
+     "impr": 46,
+     "ctr": 0.0,
+     "pos": 59.2
     }
    ],
    "queries": [
@@ -11679,17 +11667,17 @@
      "pos": 78.4,
      "prev": {
       "clicks": 0,
-      "impr": 119,
+      "impr": 117,
       "ctr": 0.0,
-      "pos": 51.1
+      "pos": 51.0
      }
     },
     {
      "q": "changing from mounjaro to wegovy",
      "clicks": 0,
-     "impr": 42,
+     "impr": 46,
      "ctr": 0.0,
-     "pos": 65.8,
+     "pos": 67.3,
      "prev": {
       "clicks": 0,
       "impr": 29,
@@ -11711,19 +11699,6 @@
      }
     },
     {
-     "q": "asda switching from mounjaro to wegovy",
-     "clicks": 0,
-     "impr": 16,
-     "ctr": 0.0,
-     "pos": 69.6,
-     "prev": {
-      "clicks": 0,
-      "impr": 13,
-      "ctr": 0.0,
-      "pos": 34.9
-     }
-    },
-    {
      "q": "can i switch from wegovy to mounjaro",
      "clicks": 0,
      "impr": 16,
@@ -11731,9 +11706,9 @@
      "pos": 83.3,
      "prev": {
       "clicks": 0,
-      "impr": 78,
+      "impr": 76,
       "ctr": 0.0,
-      "pos": 62.9
+      "pos": 63.0
      }
     },
     {
@@ -11747,6 +11722,19 @@
       "impr": 12,
       "ctr": 0.0,
       "pos": 24.3
+     }
+    },
+    {
+     "q": "asda switching from mounjaro to wegovy",
+     "clicks": 0,
+     "impr": 14,
+     "ctr": 0.0,
+     "pos": 69.8,
+     "prev": {
+      "clicks": 0,
+      "impr": 15,
+      "ctr": 0.0,
+      "pos": 39.4
      }
     },
     {
@@ -11842,9 +11830,9 @@
      "pos": 89.0,
      "prev": {
       "clicks": 0,
-      "impr": 15,
+      "impr": 13,
       "ctr": 0.0,
-      "pos": 46.3
+      "pos": 44.1
      }
     },
     {
@@ -11883,13 +11871,6 @@
    "label": "how to take wegovy pills",
    "live": "2026-09-23",
    "series": [
-    {
-     "d": "2026-09-22",
-     "clicks": 5,
-     "impr": 332,
-     "ctr": 1.51,
-     "pos": 5.6
-    },
     {
      "d": "2026-09-23",
      "clicks": 5,
@@ -12519,6 +12500,13 @@
      "impr": 77,
      "ctr": 0.0,
      "pos": 22.7
+    },
+    {
+     "d": "2026-12-22",
+     "clicks": 0,
+     "impr": 80,
+     "ctr": 0.0,
+     "pos": 20.8
     }
    ],
    "queries": [
@@ -12536,29 +12524,29 @@
      }
     },
     {
+     "q": "can i fast on wegovy",
+     "clicks": 0,
+     "impr": 23,
+     "ctr": 0.0,
+     "pos": 7.1,
+     "prev": {
+      "clicks": 0,
+      "impr": 37,
+      "ctr": 0.0,
+      "pos": 1.9
+     }
+    },
+    {
      "q": "can i drink water while fasting for wegovy pill",
      "clicks": 0,
-     "impr": 24,
+     "impr": 22,
      "ctr": 0.0,
      "pos": 1.0,
      "prev": {
       "clicks": 0,
-      "impr": 29,
+      "impr": 31,
       "ctr": 0.0,
       "pos": 1.2
-     }
-    },
-    {
-     "q": "can i fast on wegovy",
-     "clicks": 0,
-     "impr": 24,
-     "ctr": 0.0,
-     "pos": 6.5,
-     "prev": {
-      "clicks": 0,
-      "impr": 36,
-      "ctr": 0.0,
-      "pos": 1.8
      }
     },
     {
@@ -12704,13 +12692,6 @@
    "label": "wegovy side effects",
    "live": "2026-09-23",
    "series": [
-    {
-     "d": "2026-09-22",
-     "clicks": 7,
-     "impr": 497,
-     "ctr": 1.41,
-     "pos": 22.8
-    },
     {
      "d": "2026-09-23",
      "clicks": 8,
@@ -13340,46 +13321,53 @@
      "impr": 194,
      "ctr": 0.0,
      "pos": 17.6
+    },
+    {
+     "d": "2026-12-22",
+     "clicks": 0,
+     "impr": 128,
+     "ctr": 0.0,
+     "pos": 26.2
     }
    ],
    "queries": [
     {
      "q": "wegovy acid reflux",
      "clicks": 3,
-     "impr": 215,
+     "impr": 210,
      "ctr": 1.4,
-     "pos": 4.4,
+     "pos": 4.5,
      "prev": {
-      "clicks": 8,
-      "impr": 211,
-      "ctr": 3.8,
+      "clicks": 7,
+      "impr": 213,
+      "ctr": 3.3,
       "pos": 2.0
      }
     },
     {
      "q": "does wegovy cause heartburn",
      "clicks": 2,
-     "impr": 119,
+     "impr": 115,
      "ctr": 1.7,
-     "pos": 3.9,
+     "pos": 4.2,
      "prev": {
-      "clicks": 4,
-      "impr": 158,
-      "ctr": 2.5,
+      "clicks": 3,
+      "impr": 161,
+      "ctr": 1.9,
       "pos": 2.7
      }
     },
     {
      "q": "acid reflux wegovy",
      "clicks": 1,
-     "impr": 168,
+     "impr": 171,
      "ctr": 0.6,
-     "pos": 4.4,
+     "pos": 4.3,
      "prev": {
       "clicks": 3,
-      "impr": 159,
+      "impr": 160,
       "ctr": 1.9,
-      "pos": 3.3
+      "pos": 3.4
      }
     },
     {
@@ -13390,43 +13378,43 @@
      "pos": 4.2,
      "prev": {
       "clicks": 1,
-      "impr": 102,
+      "impr": 103,
       "ctr": 1.0,
-      "pos": 2.6
-     }
-    },
-    {
-     "q": "does wegovy give you heartburn",
-     "clicks": 1,
-     "impr": 78,
-     "ctr": 1.3,
-     "pos": 3.2,
-     "prev": {
-      "clicks": 1,
-      "impr": 120,
-      "ctr": 0.8,
-      "pos": 1.6
+      "pos": 2.7
      }
     },
     {
      "q": "wegovy acid reflux at night",
      "clicks": 1,
-     "impr": 77,
-     "ctr": 1.3,
+     "impr": 72,
+     "ctr": 1.4,
      "pos": 6.6,
      "prev": {
       "clicks": 0,
-      "impr": 67,
+      "impr": 71,
       "ctr": 0.0,
       "pos": 6.1
      }
     },
     {
+     "q": "does wegovy give you heartburn",
+     "clicks": 1,
+     "impr": 70,
+     "ctr": 1.4,
+     "pos": 3.3,
+     "prev": {
+      "clicks": 1,
+      "impr": 125,
+      "ctr": 0.8,
+      "pos": 1.6
+     }
+    },
+    {
      "q": "is heartburn a side effect of wegovy",
      "clicks": 1,
-     "impr": 47,
-     "ctr": 2.1,
-     "pos": 4.7,
+     "impr": 46,
+     "ctr": 2.2,
+     "pos": 4.8,
      "prev": {
       "clicks": 2,
       "impr": 68,
@@ -13442,9 +13430,9 @@
      "pos": 6.5,
      "prev": {
       "clicks": 0,
-      "impr": 38,
+      "impr": 37,
       "ctr": 0.0,
-      "pos": 3.8
+      "pos": 3.6
      }
     },
     {
@@ -13455,22 +13443,9 @@
      "pos": 6.6,
      "prev": {
       "clicks": 1,
-      "impr": 19,
-      "ctr": 5.3,
-      "pos": 3.5
-     }
-    },
-    {
-     "q": "reflux with wegovy",
-     "clicks": 1,
-     "impr": 10,
-     "ctr": 10.0,
-     "pos": 5.4,
-     "prev": {
-      "clicks": 0,
-      "impr": 6,
-      "ctr": 0.0,
-      "pos": 2.0
+      "impr": 18,
+      "ctr": 5.6,
+      "pos": 3.7
      }
     },
     {
@@ -13478,10 +13453,10 @@
      "clicks": 0,
      "impr": 86,
      "ctr": 0.0,
-     "pos": 4.5,
+     "pos": 4.7,
      "prev": {
       "clicks": 1,
-      "impr": 68,
+      "impr": 67,
       "ctr": 1.5,
       "pos": 2.7
      }
@@ -13504,12 +13479,12 @@
      "clicks": 0,
      "impr": 19,
      "ctr": 0.0,
-     "pos": 5.1,
+     "pos": 4.7,
      "prev": {
       "clicks": 0,
-      "impr": 8,
+      "impr": 9,
       "ctr": 0.0,
-      "pos": 6.4
+      "pos": 6.7
      }
     },
     {
@@ -13537,6 +13512,19 @@
       "ctr": 0.0,
       "pos": 8.2
      }
+    },
+    {
+     "q": "acid reflux wegovy pill",
+     "clicks": 0,
+     "impr": 8,
+     "ctr": 0.0,
+     "pos": 9.0,
+     "prev": {
+      "clicks": 1,
+      "impr": 6,
+      "ctr": 16.7,
+      "pos": 1.3
+     }
     }
    ],
    "health": {
@@ -13563,6 +13551,6 @@
    }
   }
  ],
- "as_of": "2026-12-24",
+ "as_of": "2026-12-25",
  "criteria": "health-advice pages, avg pos 5.0-15.0, >= 300 impressions/28d, top 5 by impressions"
 }
