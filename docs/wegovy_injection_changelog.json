@@ -458,5 +458,20 @@
     "source": "auto"
    }
   ]
+ },
+ {
+  "date": "2026-12-26",
+  "changes": [
+   {
+    "type": "structure",
+    "text": "Section added: “Weight Loss Calculators”",
+    "source": "auto"
+   },
+   {
+    "type": "content",
+    "text": "Body copy +303 words (4,125 → 4,428)",
+    "source": "auto"
+   }
+  ]
  }
 ]

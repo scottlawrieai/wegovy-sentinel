@@ -145,16 +145,6 @@
   ]
  },
  {
-  "date": "2026-11-24",
-  "changes": [
-   {
-    "type": "content",
-    "text": "Body copy +33 words (5,976 → 6,009)",
-    "source": "auto"
-   }
-  ]
- },
- {
   "date": "2026-11-26",
   "changes": [
    {
@@ -600,6 +590,16 @@
    {
     "type": "structure",
     "text": "H3 sub-headings 21 → 20",
+    "source": "auto"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-26",
+  "changes": [
+   {
+    "type": "content",
+    "text": "Body copy −50 words (3,040 → 2,990)",
     "source": "auto"
    }
   ]

@@ -303,5 +303,25 @@
     "source": "auto"
    }
   ]
+ },
+ {
+  "date": "2026-12-26",
+  "changes": [
+   {
+    "type": "content",
+    "text": "Body copy +984 words (4,729 → 5,713)",
+    "source": "auto"
+   },
+   {
+    "type": "structure",
+    "text": "H3 sub-headings 35 → 36",
+    "source": "auto"
+   },
+   {
+    "type": "content",
+    "text": "Topic coverage gained: NICE guidance",
+    "source": "auto"
+   }
+  ]
  }
 ]
