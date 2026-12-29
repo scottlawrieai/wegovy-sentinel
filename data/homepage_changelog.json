@@ -1,15 +1,5 @@
 [
  {
-  "date": "2026-11-26",
-  "changes": [
-   {
-    "type": "content",
-    "text": "Body copy +114 words (1,103 → 1,217)",
-    "source": "auto"
-   }
-  ]
- },
- {
   "date": "2026-11-27",
   "changes": [
    {
@@ -205,6 +195,21 @@
    {
     "type": "content",
     "text": "Body copy +121 words (1,053 → 1,174)",
+    "source": "auto"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-29",
+  "changes": [
+   {
+    "type": "content",
+    "text": "Body copy −31 words (1,174 → 1,143)",
+    "source": "auto"
+   },
+   {
+    "type": "content",
+    "text": "Topic coverage gained: medication questionnaire",
     "source": "auto"
    }
   ]
