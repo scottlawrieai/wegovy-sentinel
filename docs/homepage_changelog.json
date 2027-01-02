@@ -1,15 +1,5 @@
 [
  {
-  "date": "2026-11-30",
-  "changes": [
-   {
-    "type": "content",
-    "text": "Body copy +55 words (1,096 → 1,151)",
-    "source": "auto"
-   }
-  ]
- },
- {
   "date": "2026-12-02",
   "changes": [
    {
@@ -205,6 +195,16 @@
    {
     "type": "content",
     "text": "Topic coverage lost: medication questionnaire",
+    "source": "auto"
+   }
+  ]
+ },
+ {
+  "date": "2027-01-02",
+  "changes": [
+   {
+    "type": "content",
+    "text": "Body copy −29 words (1,094 → 1,065)",
     "source": "auto"
    }
   ]
